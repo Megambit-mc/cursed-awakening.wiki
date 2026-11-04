@@ -1,0 +1,31 @@
+# FAQ
+
+**Does it work on Forge or NeoForge?**
+No, only on **Fabric** 1.21.1.
+
+**Does it need to be on the server?**
+Yes: on the server and on every client.
+
+**I have no technique. Why?**
+It depends on your origin. A sorcerer awakens it at level 5 (Normal), 3 (Talented) or 1 (Prodigy). A **Vessel** needs to receive a host spirit (for example, by eating one of Sukuna's fingers). An **energy Heavenly Restriction** has no technique on purpose: in exchange it has a huge body. Check your origin in **K → Profile**.
+
+**How do I get a Domain Expansion?**
+Reach **Special Grade** with **Mastery M10**. The Maximum Technique needs G1 and M7. See [Progression](Progression).
+
+**I can't use my technique after a domain.**
+That's **technique burnout**. Wait, land a Black Flash or use **Restore Technique** (hold C for 1 s). See [Burnout and Brain Damage](Burnout-and-Brain-Damage).
+
+**The keys clash with another mod.**
+Change them in *Options → Controls → JJK*. The **Guide** tab of the K screen shows the ones you have.
+
+**Is it in my language?**
+English and Spanish; it follows Minecraft's language. If you'd like to translate it, post an idea in [Discussions](https://github.com/Megambit-mc/cursed-awakening/discussions).
+
+**Will techniques wreck my world?**
+Some destroy terrain. Turn it off with `/gamerule jjkTerrainDamage false`. Domains always restore what they cover. See the [Server Guide](Server-Guide).
+
+**Can I put it in a modpack?**
+Yes. Ideally the modpack downloads it from the official [CurseForge](https://www.curseforge.com/minecraft/mc-mods/megambits-jjkcraft) page, so everyone gets the right version.
+
+**I found a bug. What do I do?**
+[Open an issue](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose) with the template and attach `logs/latest.log`.
