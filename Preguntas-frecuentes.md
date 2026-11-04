@@ -25,7 +25,7 @@ En español e inglés; sigue el idioma de Minecraft. Si quieres traducirlo a otr
 Algunas destruyen terreno. Se desactiva con `/gamerule jjkTerrainDamage false`. Los dominios restauran siempre lo que ocupan. Ver [Guía para servidores](Guia-para-servidores).
 
 **¿Puedo meterlo en un modpack?**
-Sí. Lo ideal es que el modpack descargue el mod desde la página oficial de [CurseForge](https://www.curseforge.com/minecraft/mc-mods/megambits-jjkcraft), así siempre llega la versión correcta.
+Sí. Lo ideal es que el modpack descargue el mod desde la página oficial de [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) o de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk), así siempre llega la versión correcta.
 
 **Encontré un error. ¿Qué hago?**
 [Abre un issue](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose) con la plantilla y adjunta `logs/latest.log`.

@@ -25,7 +25,7 @@ English and Spanish; it follows Minecraft's language. If you'd like to translate
 Some destroy terrain. Turn it off with `/gamerule jjkTerrainDamage false`. Domains always restore what they cover. See the [Server Guide](Server-Guide).
 
 **Can I put it in a modpack?**
-Yes. Ideally the modpack downloads it from the official [CurseForge](https://www.curseforge.com/minecraft/mc-mods/megambits-jjkcraft) page, so everyone gets the right version.
+Yes. Ideally the modpack downloads it from the official [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) or [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page, so everyone gets the right version.
 
 **I found a bug. What do I do?**
 [Open an issue](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose) with the template and attach `logs/latest.log`.

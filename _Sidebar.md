@@ -20,4 +20,5 @@
 ---
 [🐛 Report a bug · Reportar](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose)
 [💡 Ideas](https://github.com/Megambit-mc/cursed-awakening/discussions)
-[📥 CurseForge](https://www.curseforge.com/minecraft/mc-mods/megambits-jjkcraft)
+[📥 CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk)
+[📥 Modrinth](https://modrinth.com/mod/cursed-awakening-jjk)
