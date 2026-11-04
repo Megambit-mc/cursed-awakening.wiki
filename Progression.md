@@ -51,7 +51,7 @@ The **K → Technique** tab shows the next ability you can unlock and what's mis
 
 ## Cursed energy (CE)
 - Your **max CE** grows with level and Production; **regeneration**, with Control and Production. **Sleeping** refills all your CE.
-- Each ability costs a fixed part plus a small percentage of your max CE; Control and Mastery lower it.
+- Each ability has a CE cost that Control and Mastery lower. 🆕 1.6: it also costs 0.8% of your max CE, so an ability weighs about the same at every grade (around 30–45 CE).
 - At 0 you get **energy burnout**: see [Burnout and Brain Damage](Burnout-and-Brain-Damage).
 
 ## Effort and Suppression

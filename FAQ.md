@@ -1,5 +1,8 @@
 # FAQ
 
+**What's the current version?**
+**1.5.0 — The Awakening Update** (Nov 2, 2026). **1.6.0 — The Arsenal Update** is in development. See [Versions](Versions).
+
 **Does it work on Forge or NeoForge?**
 No, only on **Fabric** 1.21.1.
 
@@ -26,6 +29,9 @@ Some destroy terrain. Turn it off with `/gamerule jjkTerrainDamage false`. Domai
 
 **Can I put it in a modpack?**
 Yes. Ideally the modpack downloads it from the official [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) or [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page, so everyone gets the right version.
+
+**Are there commands?**
+Only for operators, for testing and running a server: see [Commands](Commands).
 
 **I found a bug. What do I do?**
 [Open an issue](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose) with the template and attach `logs/latest.log`.

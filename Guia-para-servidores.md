@@ -16,19 +16,8 @@ El mod va **en el servidor y en todos los clientes**, con Fabric API. Mod Menu y
 - El servidor manda su balance a cada jugador al entrar, así la pantalla K muestra las cifras del servidor.
 - En un mundo de un jugador también se puede cambiar desde **K → Ajustes → Balance del mod** (o el botón *Configurar* de Mod Menu). En un servidor dedicado esa pantalla es de solo lectura.
 
-## Comandos (`/ce`, solo operadores)
-| Comando | Para qué |
-|---|---|
-| `/ce stats`, `/ce setstat <stat>\|all <valor>` | Ver y cambiar stats |
-| `/ce level`, `/ce exp`, `/ce grade [set]`, `/ce mastery [set\|add]` | Nivel, EXP, grado y Maestría |
-| `/ce technique awaken\|set <id>\|list` | Técnica innata |
-| `/ce origin sorcerer\|heavenly\|vessel`, `/ce host …`, `/ce fingers [0-20]` | Origen, anfitrión y dedos de Sukuna |
-| `/ce species <id>`, `/ce trait add\|remove <id>` | Especie y rasgos |
-| `/ce get\|set\|add` | Energía maldita |
-| `/ce npc <técnica> [grado] [maestría]` | Invocar un hechicero NPC de prueba |
-| `/ce quest`, `/ce quest skip\|reset` | Misiones del Instituto |
-| `/ce config reload` | Recargar `config/jjk.json` |
-| `/ce balance sim` | Simulador de balance: escribe en `jjk_balance/` cuántos golpes hacen falta para matar entre perfiles típicos |
+## Comandos
+Todos empiezan por `/ce`, son **solo para operadores** y actúan sobre quien los escribe. Sirven para probar (nivel, grado, técnica, origen, NPC de prueba…) y para el servidor (`/ce config reload`, `/ce balance sim`). La lista completa, con los identificadores de técnicas, anfitriones y rasgos, está en **[Comandos](Comandos)**.
 
 ## PvP
 Con el PvP del servidor desactivado, los jugadores (también los que son Maldición) no se pueden dañar entre sí.

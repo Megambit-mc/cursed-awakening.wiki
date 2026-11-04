@@ -1,5 +1,8 @@
 # Preguntas frecuentes
 
+**¿Qué versión es la actual?**
+La **1.5.0 — The Awakening Update** (2 nov 2026). La **1.6.0 — The Arsenal Update** está en desarrollo. Ver [Versiones](Versiones).
+
 **¿Funciona en Forge o NeoForge?**
 No, solo en **Fabric** 1.21.1.
 
@@ -26,6 +29,9 @@ Algunas destruyen terreno. Se desactiva con `/gamerule jjkTerrainDamage false`. 
 
 **¿Puedo meterlo en un modpack?**
 Sí. Lo ideal es que el modpack descargue el mod desde la página oficial de [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) o de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk), así siempre llega la versión correcta.
+
+**¿Hay comandos?**
+Solo para operadores, para probar y administrar: ver [Comandos](Comandos).
 
 **Encontré un error. ¿Qué hago?**
 [Abre un issue](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose) con la plantilla y adjunta `logs/latest.log`.

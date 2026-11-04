@@ -1,15 +1,15 @@
 # Controles
 
-Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **Guía** de la pantalla K muestra siempre tus teclas actuales.
+Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **Guía** de la pantalla K muestra siempre tus teclas actuales. Lo marcado con 🆕 1.6 llega en la próxima versión ([Versiones](Versiones)).
 
 ## Teclas
 | Tecla | Acción |
 |---|---|
 | **V** | Usar la habilidad seleccionada: pulsar, mantener para **cargar** (hasta ×2 de potencia) o mantener activa, según la habilidad |
 | **G** / **Shift + G** | Un toque: siguiente / anterior habilidad |
-| **G mantenida + rueda** | Recorre la lista (arriba = anterior, abajo = siguiente). Al pasar del final salta a la otra lista. Mientras mantienes G, la rueda no cambia el objeto de la mano y el HUD muestra 3 habilidades a cada lado |
+| **G mantenida + rueda** 🆕 1.6 | Recorre la lista (arriba = anterior, abajo = siguiente). Al pasar del final salta a la otra lista. Mientras mantienes G, la rueda no cambia el objeto de la mano y el HUD muestra 3 habilidades a cada lado |
 | **Z** | Un toque: cambiar de lista, **Técnica ↔ Artes** |
-| **Z mantenida** | La otra lista solo mientras la mantienes: **Z + V** usa un Arte sin salir de tu técnica. Al soltar vuelves a la de antes sin cortar lo que lanzaste |
+| **Z mantenida** 🆕 1.6 | La otra lista solo mientras la mantienes: **Z + V** usa un Arte sin salir de tu técnica. Al soltar vuelves a la de antes sin cortar lo que lanzaste |
 | **R** | Reforzamiento (encender / apagar) |
 | **C** (mantener) | Técnica Inversa sobre ti. **En agotamiento**, mantener 1 s = Restaurar técnica |
 | **Shift + C** (mantener) | Técnica Inversa sobre el jugador o mascota que miras |

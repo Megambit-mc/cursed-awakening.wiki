@@ -16,19 +16,8 @@ The mod goes **on the server and on every client**, with Fabric API. Mod Menu an
 - The server sends its balance to each player on join, so the K screen shows the server's numbers.
 - In singleplayer you can also edit it from **K → Settings → Mod balance** (or Mod Menu's *Configure* button). On a dedicated server that screen is read-only.
 
-## Commands (`/ce`, operators only)
-| Command | What for |
-|---|---|
-| `/ce stats`, `/ce setstat <stat>\|all <value>` | View and change stats |
-| `/ce level`, `/ce exp`, `/ce grade [set]`, `/ce mastery [set\|add]` | Level, EXP, grade and Mastery |
-| `/ce technique awaken\|set <id>\|list` | Innate technique |
-| `/ce origin sorcerer\|heavenly\|vessel`, `/ce host …`, `/ce fingers [0-20]` | Origin, host and Sukuna's fingers |
-| `/ce species <id>`, `/ce trait add\|remove <id>` | Species and traits |
-| `/ce get\|set\|add` | Cursed energy |
-| `/ce npc <technique> [grade] [mastery]` | Spawn a test sorcerer NPC |
-| `/ce quest`, `/ce quest skip\|reset` | Jujutsu High missions |
-| `/ce config reload` | Reload `config/jjk.json` |
-| `/ce balance sim` | Balance simulator: writes to `jjk_balance/` how many hits it takes to kill between typical profiles |
+## Commands
+They all start with `/ce`, are **for operators only** and act on whoever types them. They're for testing (level, grade, technique, origin, test NPCs…) and for the server (`/ce config reload`, `/ce balance sim`). The full list, with the ids for techniques, hosts and traits, is in **[Commands](Commands)**.
 
 ## PvP
 With server PvP off, players (Curse players included) can't damage each other.

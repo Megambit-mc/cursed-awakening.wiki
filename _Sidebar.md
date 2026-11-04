@@ -6,6 +6,8 @@
 - [Progression](Progression)
 - [Burnout and Brain Damage](Burnout-and-Brain-Damage)
 - [Server Guide](Server-Guide)
+- [Commands](Commands)
+- [Versions](Versions)
 - [FAQ](FAQ)
 
 **🇪🇸 Español**
@@ -15,6 +17,8 @@
 - [Progresión](Progresion)
 - [Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebral)
 - [Guía para servidores](Guia-para-servidores)
+- [Comandos](Comandos)
+- [Versiones](Versiones)
 - [Preguntas frecuentes](Preguntas-frecuentes)
 
 ---
