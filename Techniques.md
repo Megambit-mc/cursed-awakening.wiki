@@ -34,7 +34,7 @@ Some abilities do something else if you use them **while holding Shift**, with n
 - **Ten Shadows:** Shift + your base shikigami brings out its **fusion** (Divine Dogs → Totality, Toad → Winged Toads, Nue → Giant Nue, Tiger Funeral or Round Deer → Agito).
 - **Shrine:** crouching, **Cleave** cuts in an area; with Shift, **Malevolent Shrine** opens as an open domain (Barrier 60).
 - **Limitless:** with Shift, a 0.2-second **Unlimited Void**.
-- **Idle Transfiguration:** mace arm, shrinking and the 0.2-second domain.
+- **Idle Transfiguration:** mace arm, shrinking and the 0.2-second domain (🆕 1.7: with its own 60 s cooldown, half the cost and 5 s of technique burnout).
 - **Construction:** Liquid Metal as a **jet** *(original)*.
 - **Disaster Tides:** with the domain open, you teleport where you look.
 - Piloted **Mega Mechamaru**: Shift + ability key fires the Ultimate Cannon.

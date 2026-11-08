@@ -4,7 +4,7 @@
 
 ## Common rules
 - **Upkeep:** they drain CE per second while out (up to −50% with Control). **The longer they're out, the more they cost:** +50% per minute (triple at 4 min). Putting them away and back doesn't reset the clock unless they stay stored for 1 min.
-- **They grow with you:** their health rises with your level and Control (up to ×3) and their hits carry part of your technique power. High-health ones (Mahoraga, Agito, Max Elephant…) inherit less toughness, so a strong technique takes them down in a couple of hits.
+- **They grow with you:** their health rises with your level and Control (up to ×3) and their hits carry part of your technique power. 🆕 1.7: high-health ones (over 200: Mahoraga, Agito, Max Elephant, Rika, Geto's curses…) inherit less toughness, so a strong technique takes them down in a couple of hits.
 - **Burnout:** the ones you brought out before **stay out** when your technique burns out (for example when closing your domain); you just can't summon more until it ends.
 - **They follow you:** if they fall behind they run faster; stuck for 3 s, they slip back to your side through the shadows. They vanish if you get more than 64 blocks away.
 - **Infinity** stops their physical effects (tongue, holding, knocking down, pushing…).
@@ -52,7 +52,7 @@ Toad, Ox, Deer, Tiger, Elephant, Great Serpent and Mahoraga have to be **tamed**
 | Summon | Technique | Notes |
 |---|---|---|
 | **Rika** | Copy | Phase 1: no time limit or upkeep, but **wild** (attacks whatever is nearby). Phase 2: 5 min and a CE store. 🆕 1.7: in phase 2 she only attacks whoever attacks or threatens Yuta and nearby curses |
-| **Geto's curses** | Cursed Spirit Manipulation | You absorb weakened curses and bring them out with Release. 🆕 1.7: no limit on storage or curses out, they grow with your power, crouch + Release brings out a batch and a nearby curse takes 40% of each hit for you |
+| **Geto's curses** | Cursed Spirit Manipulation | You absorb weakened curses and bring them out with Release. 🆕 1.7: no limit on storage or curses out, they grow with your power, crouch + Release brings out a batch and a nearby curse takes 40% of each hit for you. Absorb while looking at one of yours sends it back to storage (crouching, all of them); in the menu, Uzumaki with the weakest or the strongest and "Recall all" |
 | **Puppets** | Cursed Corpse | See [Puppets](Puppets) |
 | **Ryu** | Auspicious Beasts | Stays as a shikigami |
 | **Crows** | Black Bird Manipulation | Three crows that dive at your enemy |
