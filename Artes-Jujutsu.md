@@ -1,0 +1,69 @@
+# Artes Jujutsu
+
+Las **Artes Jujutsu** son las habilidades universales: no dependen de tu técnica innata y las usa cualquier hechicero, jugador o NPC, con las mismas reglas. Están en la lista **Artes** (cambias con **Z**, o mantén **Z** y pulsa **V** para usar una sin salir de tu técnica) y en **K → Artes**.
+
+**Regla de escalado:** la energía pegada al cuerpo o al arma sube con **Reforzamiento**; la que sale del cuerpo, con **Output**.
+
+## Cuerpo y combate
+| Arte | Uso | Pide | Qué hace |
+|---|---|---|---|
+| **Reforzamiento** | R | Hechicero | Más velocidad, salto y daño, menos daño recibido. Ver [Energía maldita](Energia-maldita) |
+| **Imbuir arma** | Pasiva | G4 | Con Reforzamiento y espada, hacha, tridente o maza: +10-50 % de daño y daña a espíritus G2+ |
+| **Lanzamiento imbuido** | Pasiva | G4 | Flechas y tridentes con más daño, atraviesan 2 enemigos más y cuentan como energía maldita |
+| **Puño Divergente** | Pasiva | G3, Reforzamiento 40 | Cada golpe deja un segundo impacto de energía 0,3 s después (15-45 % del daño) |
+| **Guardia de CE** | B (mantener) | G4 | Bloquea el 40-75 % del daño frontal |
+| **Destello Negro** · **La Zona** | Al golpear | Reforzamiento | Ver [Destello Negro](Destello-Negro) |
+| **Disparo de CE** | V (carga) | Nivel 5 | Proyectil de energía; escala con carga y Output |
+| **Estallido de aura** | V | G3 | Empuja y daña alrededor e interrumpe la carga enemiga. 40 CE, 20 s |
+| **Esfuerzo** · **Supresión** | Alt + rueda | — · G3, Control 30 | Ver [Energía maldita](Energia-maldita) |
+
+## Técnica
+| Arte | Uso | Pide | Qué hace |
+|---|---|---|---|
+| **Revelación de técnica** | V | G4 | Explicas tu técnica en el chat a los jugadores cercanos: +25 % de potencia 30 s. 20 CE, 3 min |
+| **Encantamiento** | Agachado + V | G2 | Cargar agachado y quieto el doble del tiempo: +40 % de potencia. Moverte o recibir daño lo rompe; los jugadores cercanos reciben un aviso y ven runas |
+| **Votos Vinculantes** | K → Votos | G3 | Ver [Votos](Votos) |
+
+## Percepción
+| Arte | Uso | Pide | Qué hace |
+|---|---|---|---|
+| **Sensing** | X (mantener) | Hechicero | Ves las presencias a 8-64 bloques y lees su energía |
+| **Lectura de flujo** | Pasiva | Sensing 40 | Un ▲ sobre quien está cargando una técnica |
+
+Más en [Percepción](Percepcion).
+
+## Curación (Técnica Inversa)
+| Arte | Uso | Pide | Qué hace |
+|---|---|---|---|
+| **RCT propia** | C (mantener) | RCT 15 | Te curas; cara (8 CE por punto de vida) y con desgaste |
+| **Purga** | Pasiva | RCT 25 | Con la RCT encendida, quita un efecto negativo por segundo (5 CE) |
+| **RCT externa** | Shift + C | RCT 60, G2 | Curas al jugador o mascota que miras (gasto ×2); a una maldición la **daña** |
+| **Restaurar técnica I / II** | C 1 s en Burnout | I: RCT 60, Control 40, G1 · II: RCT 100, Control 80, GE | Corta el agotamiento de técnica |
+
+Todo esto se explica en [Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebral).
+
+## Defensas de dominio y barreras
+| Arte | Uso | Pide | Qué hace |
+|---|---|---|---|
+| **Velo** | V | G3, Barrera 10 | Cúpula negra que encierra y esconde. 40 CE |
+| **Canasta de Mimbre Hueca** | V | G3, Barrera 10 | Anula el golpe garantizado; quieto y sin atacar. 3 CE/s |
+| **Dominio Simple** | V | G2, Barrera 25 | Anula el golpe garantizado y corta a quien entra. 6 CE/s |
+| **Emoción de Pétalos Caídos** | Automática | G1, Barrera 40 | Anula el golpe garantizado y contraataca. 10 CE/s |
+| **Amplificación de Dominio** | V | GE, Control 60 | −50 % de daño de técnica recibido; tus golpes atraviesan el Infinito y la Guardia. Sin técnica innata mientras dura. 12 CE/s |
+
+Cómo funcionan dentro de un dominio enemigo: [Dominios](Dominios).
+
+## Artes del cuerpo (Restricción Celestial de energía)
+Sin CE, la Restricción Celestial de energía tiene sus propias Artes, gratis:
+| Arte | Pide | Qué hace |
+|---|---|---|
+| **Esquiva sobrehumana** | G4 | Salto rápido hacia delante (agachado, atrás) con un instante de invulnerabilidad. 3 s |
+| **Golpe de cuerpo entero** | G3 | Tu siguiente golpe pega mucho más y lanza lejos. 10 s |
+| **Sentidos agudos** | G2 | Brillan 10 s las presencias hostiles a 24 bloques. 30 s |
+
+## Aprender Artes antes
+El **Pergamino antiguo** (se encuentra en cofres y lo sueltan maldiciones fuertes) te enseña un Arte al azar que aún no conoces **sin su requisito** de grado o stats. Ver [Objetos](Objetos).
+
+## Ver también
+- [Energía maldita](Energia-maldita) · [Destello Negro](Destello-Negro) · [Dominios](Dominios) · [Votos](Votos)
+- [Percepción](Percepcion) · [Técnicas](Tecnicas) · [Controles](Controles)

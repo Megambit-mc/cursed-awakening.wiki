@@ -2,30 +2,39 @@
 
 | Version | Status | Date |
 |---|---|---|
-| **1.5.0 — The Awakening Update** | ✅ **Released** (the one you download) | Nov 2, 2026 |
-| **1.6.0 — The Arsenal Update** | 🛠️ **In development** (working title) | — |
-| 1.7.0 | 📋 Planned: missions and story | — |
+| **1.7.0 — The Cursed Update** | 🛠️ **In development** | — |
+| **1.6.0 — The Arsenal Update** | ✅ **Released** (the one you download) | Nov 6, 2026 |
+| 1.5.0 — The Awakening Update | Previous | Nov 2, 2026 |
+| 1.8 | 📋 Planned: missions, story and factions | — |
 
-Download: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) · [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk). The full list of changes for each version is in the [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md). What's left for each version is in the [milestones](https://github.com/Megambit-mc/cursed-awakening/milestones).
+**Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). The [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page is **under review**: until it's approved it says "Project not found". The full list of changes is in the [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) and what's left, in the [milestones](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
-> In this wiki, anything marked **🆕 1.6** isn't in the released version yet: it comes with 1.6.
+> In this wiki, anything marked **🆕 1.7** isn't in the released version yet: it comes with 1.7.
 
-## 1.5.0 — The Awakening Update (released)
-The visual update: the mod gets its own look and sound.
-- **Requires Minecraft 1.21.1** (was 1.21); worlds carry over.
-- **Your character moves when using techniques:** cast gestures, a charging pose, hand signs and Domain mudras, flying with wings.
-- **Domain Expansion seal** when the dome closes, and signature effects for the most iconic techniques (Hollow Purple, Fuga with its fire arrow, Black Flash…).
-- **Their own bodies** for Rika, Mahoraga, every Ten Shadows shikigami, Agito, the disaster curses (Jogo, Hanami, Dagon and Mahito in all his forms) and the transfigured humans.
-- **40 cursed spirits** redone by grade, with new types, and the **Inventory Worm**, a treasure curse that runs away.
-- **Disaster curses reworked** true to Shibuya: Mahito stores transfigured humans, Dagon floods the battlefield, Hanami and Jogo with new techniques.
-- **New HUD and K screen** in an ink-and-manga style, with technique emblems on the icons.
+> **If you played 1.4 or 1.5:** the game crashed when joining a world because a library was missing from the mod. It's fixed since 1.6.0.
 
-## 1.6.0 — The Arsenal Update (in development)
-Weapons and combat. What's done so far, subject to change before release:
-- **Every weapon in the mod redone in 3D** at real-life size and **new weapons from the series:** Maki's naginata, Megumi's Black Sword and short blade, Miwa's katana, Mai's revolver, Kamo's bow, Momo's broom and Nobara's nails.
-- **Faster ability switching, no new keys:** hold G + scroll to browse the list, and hold Z to use your Arts for a moment (see [Controls](Controls)).
-- **Bosses fight in three phases** with signature moves; **Dagon is born from a cocoon**; Mahito uses all his forms.
-- **New CE economy:** every technique also costs a small part of your max CE, so abilities matter at every grade.
-- **Construction for Yorozu** (Liquid Metal Shield, Insect Armor) and **Ten Shadows** additions (Divine Dogs track curses, tamed Mahoraga stays).
-- **Mega Mechamaru in Absolute Mode,** pilotable; Panda with his own model and forms; sorcerer NPCs with their own skins.
-- **New items:** Maki's glasses, Gojo's blindfold, Gakuganji's guitar, the Death Painting and more.
+## 1.7.0 — The Cursed Update (in development)
+More curses, more world and more for Cursed Spirit Manipulation. What's done so far, subject to change:
+- **[Curse gestation](Gestation):** the Exorcism Record (K → Record tab), Cursed Residue, CE Tanks that work as a group, the Gestation Altar, the Curse Orb and the **companion curse**.
+- **[Curse domains](Domains):** the Smallpox Deity, Kurourushi, Tamamo-no-Mae, Akuro-o and Ganesha open their own domain, decorated inside.
+- **[World](World):** six **cursed biomes**, nests with a Residue Core, Sugisawa High School, Yasohachi Bridge, Eishu Reformatory, cemeteries, hospitals, the Nine Foxes Shrine and the **disaster curses' lairs**.
+- **[Spawning](Spawning):** more Grade 4 and 3 curses (in daylight too) and pack nests.
+- **[Maki Zen'in](Bosses)** appears in the world and guards the Zen'in Clan Estate.
+- **A stronger Geto:** no limit on storage or curses out, and they grow with him; batches with Shift + Release; a curse shield; he swallows Curse Orbs. His relic is renamed **Orb of a Thousand Curses**.
+- **Balance:** summons with a lot of health (Mahoraga, Agito, Rika, Geto's curses…) are no longer nearly indestructible; Mahoraga's Wheel adapts to Infinity; Mahito's 0.2-second domain has its own cooldown.
+- **Fixes:** weapons held the wrong way (Mei Mei's axe, the Black Sword, the Split Soul Katana in the off hand, Mai's revolver icon), fewer Spanish texts with the game in English and less chat spam when joining a world.
+
+## 1.6.0 — The Arsenal Update (released Nov 6)
+Weapons and combat:
+- **Every weapon redone in 3D** at real-life size and **new weapons from the series:** Maki's naginata, Megumi's Black Sword and short blade, Miwa's katana, Mai's revolver, Kamo's bow, Momo's broom and Nobara's nails.
+- **Bosses in three phases** with announced signature moves, and a new boss: **Awakened Maki Zen'in**. Dagon is born from a cocoon; Mahito uses all his forms.
+- **New AI:** sorcerer NPCs have personalities, combos and lines; curses have a temperament (pack, stalker, coward…) and warn you before their special attacks.
+- **Faster ability switching, no new keys:** hold G + scroll and hold Z ([Controls](Controls)).
+- **Cleaner HUD:** automatic mode, a target card in a corner, statuses by priority and K → Settings in 4 pages.
+- **Sensing reads energy reserves** of what you look at ([Perception](Perception)).
+- **New CE economy** (each ability also costs 0.8% of your max CE), stronger Maximum Techniques and longer low-grade fights.
+- **Ten Shadows:** fusions with Shift, tracking Divine Dogs, tamed Mahoraga stays. **Construction** for Yorozu. Pilotable **Mega Mechamaru** in Absolute Mode. Panda with his own model and forms.
+- **New items:** Maki's glasses, Gojo's blindfold, Gakuganji's guitar, the Death Painting, the Enemy Fragment; Jujutsu High sorcerers carry their tools.
+
+## 1.5.0 — The Awakening Update (Nov 2)
+The visual update: character animations, the Domain Expansion seal, signature effects for the iconic techniques, their own bodies for Rika, Mahoraga, the shikigami and the disaster curses, 40 curses redone and the ink-style HUD.

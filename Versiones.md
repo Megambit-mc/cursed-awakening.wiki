@@ -2,30 +2,39 @@
 
 | Versión | Estado | Fecha |
 |---|---|---|
-| **1.5.0 — The Awakening Update** | ✅ **Publicada** (la que se descarga) | 2 nov 2026 |
-| **1.6.0 — The Arsenal Update** | 🛠️ **En desarrollo** (nombre provisional) | — |
-| 1.7.0 | 📋 Planeada: misiones e historia | — |
+| **1.7.0 — The Cursed Update** | 🛠️ **En desarrollo** | — |
+| **1.6.0 — The Arsenal Update** | ✅ **Publicada** (la que se descarga) | 6 nov 2026 |
+| 1.5.0 — The Awakening Update | Anterior | 2 nov 2026 |
+| 1.8 | 📋 Planeada: misiones, historia y facciones | — |
 
-Descarga: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) · [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk). La lista completa de cambios de cada versión está en el [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) (en inglés). Lo que falta para cada versión, en los [hitos](https://github.com/Megambit-mc/cursed-awakening/milestones).
+**Descarga:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). La página de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) está **en revisión**: hasta que la aprueben dice «Project not found». La lista completa de cambios está en el [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) (en inglés) y lo que falta, en los [hitos](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
-> En esta wiki, lo marcado con **🆕 1.6** todavía no está en la versión publicada: llega con la 1.6.
+> En esta wiki, lo marcado con **🆕 1.7** todavía no está en la versión publicada: llega con la 1.7.
 
-## 1.5.0 — The Awakening Update (publicada)
-La actualización visual: el mod gana aspecto y sonido propios.
-- **Pide Minecraft 1.21.1** (antes 1.21); los mundos se conservan.
-- **Tu personaje se mueve al usar técnicas:** gestos al lanzar, pose de carga, sellos de mano y mudras de dominio, vuelo con alas.
-- **Sello de la Expansión de Dominio** al cerrarse la cúpula, y efectos propios para las técnicas más famosas (Vacío Púrpura, Fuga con su flecha de fuego, Destello Negro…).
-- **Cuerpos propios** para Rika, Mahoraga, todos los shikigamis de Diez Sombras, Agito, las catástrofes (Jogo, Hanami, Dagon y Mahito con todas sus formas) y los humanos transfigurados.
-- **40 espíritus malditos** rehechos por grado, con nuevos tipos, y el **Gusano de Inventario**, una maldición tesoro que huye.
-- **Catástrofes rehechas** fieles a Shibuya: Mahito guarda humanos transfigurados, Dagon inunda el campo, Hanami y Jogo con técnicas nuevas.
-- **HUD y pantalla K nuevos** al estilo tinta y manga, con emblemas de técnica en los iconos.
+> **Si jugaste la 1.4 o la 1.5:** el juego se cerraba al entrar a un mundo porque faltaba una librería dentro del mod. Está arreglado desde la 1.6.0.
 
-## 1.6.0 — The Arsenal Update (en desarrollo)
-Armas y combate. Lo que ya está hecho, sujeto a cambios antes de publicarse:
-- **Todas las armas del mod rehechas en 3D** a escala real y **armas nuevas de la serie:** la naginata de Maki, la Espada Negra y la hoja corta de Megumi, la katana de Miwa, el revólver de Mai, el arco de Kamo, la escoba de Momo y los clavos de Nobara.
-- **Cambiar de habilidad más rápido, sin teclas nuevas:** G mantenida + rueda para recorrer la lista, y Z mantenida para usar las Artes un momento (ver [Controles](Controles)).
-- **Jefes en tres fases** con movimientos propios; **Dagon nace de un capullo**; Mahito usa todas sus formas.
-- **Nueva economía de CE:** cada técnica cuesta además una pequeña parte de tu CE máxima, para que las habilidades pesen en todos los grados.
-- **Construcción para Yorozu** (Escudo de Metal Líquido, Armadura de Insecto) y novedades de **Diez Sombras** (los Perros rastrean maldiciones, Mahoraga domado se queda).
-- **Mega Mechamaru en Modo Absoluto,** pilotable; Panda con su modelo y sus formas; skins propias para los hechiceros NPC.
-- **Objetos nuevos:** las gafas de Maki, la venda de Gojo, la guitarra de Gakuganji, la Pintura de la Muerte y más.
+## 1.7.0 — The Cursed Update (en desarrollo)
+Más maldiciones, más mundo y más para la Manipulación de Espíritus Malditos. Lo hecho hasta ahora, sujeto a cambios:
+- **[Gestación de maldiciones](Gestacion):** el Registro de exorcismos (pestaña K → Registro), el Residuo maldito, los Tanques de CE que trabajan en grupo, el Altar de Gestación, el Orbe de Maldición y la **maldición acompañante**.
+- **[Dominios de maldiciones](Dominios):** el Dios de la Viruela, Kurourushi, Tamamo-no-Mae, Akuro-o y Ganesha despliegan su propio dominio, con decorado dentro.
+- **[Mundo](Mundo):** seis **biomas malditos**, nidos con un Núcleo de residuos, la Escuela Sugisawa, el Puente Yasohachi, el Reformatorio Eishū, cementerios, hospitales, el Santuario de los Nueve Zorros y las **guaridas de las catástrofes**.
+- **[Aparición](Aparicion):** más maldiciones de Grado 4 y 3 (también de día) y nidos de manada.
+- **[Maki Zen'in](Jefes)** aparece en el mundo y guarda la Mansión del clan Zen'in.
+- **Geto, más fuerte:** almacén y maldiciones fuera sin límite, que crecen con él; tandas con Mayús + Liberar; escudo de maldiciones; se traga los Orbes de Maldición. Su reliquia pasa a llamarse **Orbe de las Mil Maldiciones**.
+- **Balance:** las invocaciones con mucha vida (Mahoraga, Agito, Rika, las maldiciones de Geto…) ya no son casi indestructibles; la Rueda de Mahoraga se adapta al Infinito; el dominio de 0,2 s de Mahito tiene su propio enfriamiento.
+- **Arreglos:** armas que se agarraban mal (hacha de Mei Mei, Espada Negra, Partealmas en la mano izquierda, icono del revólver de Mai), menos textos en español con el juego en inglés y menos mensajes al entrar a un mundo.
+
+## 1.6.0 — The Arsenal Update (publicada el 6 nov)
+Armas y combate:
+- **Todas las armas rehechas en 3D** a escala real y **armas nuevas de la serie:** la naginata de Maki, la Espada Negra y la hoja corta de Megumi, la katana de Miwa, el revólver de Mai, el arco de Kamo, la escoba de Momo y los clavos de Nobara.
+- **Jefes en tres fases** con ataques firma anunciados, y un jefe nuevo: **Maki Zen'in despertada**. Dagon nace de un capullo; Mahito usa todas sus formas.
+- **IA nueva:** los hechiceros NPC tienen personalidad, combos y frases; las maldiciones, un temperamento (manada, acechadora, cobarde…) y avisan antes de sus ataques especiales.
+- **Cambiar de habilidad más rápido, sin teclas nuevas:** G mantenida + rueda y Z mantenida ([Controles](Controles)).
+- **HUD más limpio:** modo automático, ficha del objetivo en una esquina, estados por prioridad y K → Ajustes en 4 páginas.
+- **El Sensing lee las reservas de energía** de lo que miras ([Percepción](Percepcion)).
+- **Nueva economía de CE** (cada habilidad cuesta además un 0,8 % de tu CE máxima), Técnicas Máximas más fuertes y peleas de grado bajo más largas.
+- **Diez Sombras:** fusiones con Mayús, Perros que rastrean, Mahoraga domado que se queda. **Construcción** para Yorozu. **Mega Mechamaru** pilotable en Modo Absoluto. Panda con su modelo y sus formas.
+- **Objetos nuevos:** gafas de Maki, venda de Gojo, guitarra de Gakuganji, Pintura de la Muerte, fragmento del enemigo; los hechiceros del Instituto llevan sus herramientas.
+
+## 1.5.0 — The Awakening Update (2 nov)
+La actualización visual: animaciones del personaje, sello de la Expansión de Dominio, efectos propios para las técnicas famosas, cuerpos propios para Rika, Mahoraga, los shikigamis y las catástrofes, 40 maldiciones rehechas y el HUD al estilo tinta.

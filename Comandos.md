@@ -84,6 +84,14 @@ Lo que va entre `< >` es obligatorio; lo que va entre `[ ]`, opcional; `a|b` = u
 
 **Rasgos:** `six_eyes` (Seis Ojos), `electric` (Energía eléctrica), `rough` (Energía áspera), `great_output` (Gran Output), `immense_reserve` (Reserva inmensa), `lineage_gojo`, `lineage_zenin`, `lineage_inumaki`, `lineage_kamo` (linajes).
 
+## Registro de exorcismos 🆕 1.7
+| Comando | Qué hace |
+|---|---|
+| `/ce exorcism` | Muestra tu Registro de exorcismos |
+| `/ce exorcism add <maldición>` | Apunta un tipo de maldición en tu Registro (el comando sugiere los nombres) |
+| `/ce exorcism all` | Apunta todas |
+| `/ce exorcism clear` | Vacía tu Registro |
+
 ## Pruebas y misiones
 | Comando | Qué hace |
 |---|---|

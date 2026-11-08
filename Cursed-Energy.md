@@ -1,0 +1,59 @@
+# Cursed Energy
+
+**Cursed energy (CE)** fuels everything: techniques, Arts, Reinforcement, defenses, summons and domains. It's shown in the HUD's CE bar, in your energy color.
+
+## Your reserve
+| | How it's calculated |
+|---|---|
+| **Max CE** | What you rolled at birth (200–300) + 25 per level + 50 per **Production** point (cap 20,000) |
+| **Regeneration** | 0.5 + 0.05 per **Control** point + 0.2 per **Production** point, every second |
+| **Full refill** | **Sleeping** through the night |
+
+- Some traits change your reserve: **Immense Reserve** ×2, **Simurian** ×2.5 and **body Heavenly Restriction** ×1.5. **Energy Heavenly Restriction** has no CE at all (see [Origins](Origins)).
+- Food and items that give CE back: Onigiri +40, Dango +25, Sorcerer's Ration +15, Charged Fragment +30. The **Charged Amethyst Crystal** is a battery: it stores up to 200 and gives it back (see [Items](Items)).
+
+## What an ability costs
+**Cost = (base cost + 0.8% of your max CE) × Control discount (up to −40%) × Mastery (−3% per rank) × Effort × Zone**
+
+- So an average ability costs **about 30–45 CE at every grade**.
+- **Reinforcement**, **summons** with upkeep and **domains** also drain a little more per second the bigger your reserve. At Special Grade, regeneration no longer pays for everything on its own, unless you built heavily for energy.
+- **Six Eyes**: everything costs half. **Great Output**: +20% cost. **Amethyst Catalyst**: your next ability costs half.
+- The CE bar shows what the selected ability would cost, **in red** if you can't afford it.
+- **Charging** (hold **V**): up to 3 s (less with Mastery), from ×1 to ×2 power.
+- At 0 you get **energy burnout**: see [Burnout and Brain Damage](Burnout-and-Brain-Damage).
+
+## Reinforcement (R)
+You coat your body in energy. It scales with the **Reinforcement** stat.
+
+| Gives you | Costs you |
+|---|---|
+| +20–100% speed, +30–200% jump, +2–10 damage and +10–250% damage, up to −30% damage taken, no fall damage. Moving doesn't use hunger | 4–8 CE/s (up to −75% with Control). With the full **Jujutsu High uniform**, −10% |
+
+- With Reinforcement on you earn **20% more EXP** and can land a [Black Flash](Black-Flash).
+- Running out of CE with it on: 3 s of energy burnout.
+
+## CE Guard (hold B)
+You raise an energy barrier in front of you.
+- Blocks **40 to 75% of frontal damage** (120° cone) and costs **3 CE per point blocked**. You move 40% slower.
+- Without CE it **breaks**: 3 s of energy burnout. Against **Rough Energy** it costs ×1.5.
+
+**Order of defenses:** technique (Infinity) → CE Guard → Reinforcement. A domain's **sure-hit** skips the technique and the Guard (see [Domains](Domains)).
+
+## Effort and Suppression
+With **Alt + scroll** (or **↑ / ↓**) you choose how much strength you use, from 10 to 100%.
+- Effort scales your body, Reinforcement, RCT and ability damage. CE cost is multiplied by (0.25 + 0.75 × Effort).
+- It does **not** change your max health, Black Flash, Sensing or EXP.
+- Holding back makes you feel **smaller** to other people's Sensing ([Perception](Perception)).
+
+**Suppression** = Effort at **0%** (from Grade 3 with Control 30): your energy is hidden from anyone whose Sensing is equal to or lower than your Control. In exchange you can't use techniques, Arts or Reinforcement, your own Sensing is halved and it takes 1 s to reactivate when you come out.
+
+## Cursed energy and damage
+- Spirits of **Grade 2 and above resist physical damage**: G2 −75%, G1 −90%, Special Grade −95%.
+- Counts as cursed energy: techniques, Arts, shikigami, cursed tools, bare-handed hits with Reinforcement and weapons with **Weapon Imbuing**.
+
+## Energy color
+At birth you roll one of 12 colors. It tints auras, projectiles, the Guard, the CE bar and what others perceive with Sensing. Change it in **K → Profile** for 100 stat points.
+
+## See also
+- [Progression](Progression) · [Jujutsu Arts](Jujutsu-Arts) · [Black Flash](Black-Flash)
+- [Burnout and Brain Damage](Burnout-and-Brain-Damage) · [Perception](Perception) · [Controls](Controls)

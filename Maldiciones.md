@@ -1,0 +1,68 @@
+# Maldiciones
+
+Los **espíritus malditos** son los enemigos del mod: nacen del miedo de la gente, aparecen por todo el Overworld y exorcizarlos es como subes de nivel y de grado.
+
+## Grados
+| Grado | Vida base | EXP | Notas |
+|---|---|---|---|
+| **Grado 4** | 66 | 80 (las pequeñas, 40) | Van en grupo |
+| **Grado 3** | 105 | 250 | |
+| **Grado 2** | 157 | 900 | Resisten un 75 % el daño físico |
+| **Grado 1** | 222 | 3500 | Resisten un 90 % el daño físico; **Dominio Simple** pasivo *(inventado)*: el golpe garantizado no les afecta |
+| **Grado Especial** | 300 | 12 000 | Resisten un 95 %; despliegan el **◆ Vientre Maldito** |
+
+- Contra G2 o más hace falta **energía maldita**: técnicas, Artes, Reforzamiento a puño limpio, herramientas malditas o armas imbuidas ([Energía maldita](Energia-maldita)).
+- Si ayudaste a matar una maldición y estabas a 64 bloques o menos, ganas el 60 % de su EXP y la muerte cuenta para tu grado.
+- **Vientre Maldito:** cuando tienen a su presa a 8 bloques o menos; 5 de daño garantizado por segundo y Lentitud II. Se para con las defensas de dominio ([Dominios](Dominios)).
+
+## Dónde aparecen
+- **De noche o a oscuras**, en el Overworld, como cualquier monstruo. De día, mucho menos.
+- Las de grado alto solo cerca (64 bloques) de un jugador con grado suficiente: **G2** junto a jugadores G4+, **G1** junto a G3+, **Grado Especial** junto a G2+.
+- Algunas tienen su sitio: la **Mano del Desagüe** junto al agua, el **Ahogado del Río** dentro del agua, la **Polilla Maldita** de noche, el **Ahorcado Maldito** bajo techos y árboles, la **Gran Ave Maldita** a cielo abierto.
+- 🆕 1.7: más maldiciones de Grado 4 y 3 (también de día), nidos de manada, **seis biomas malditos** donde nacen muchas más, **nidos con un Núcleo de residuos** y lugares guardados (Escuela Sugisawa, Puente Yasohachi, Reformatorio Eishū…). Todo en [Aparición](Aparicion) y [Mundo](Mundo).
+
+## Comportamiento
+Cada maldición tiene un **temperamento**:
+| Temperamento | Qué hace | Ejemplos |
+|---|---|---|
+| **Manada** | Al encontrar presa o recibir daño llama a las de su especie | Cabeza de Mosca, Polilla, Rastrera |
+| **Acechadora** | Se queda quieta mientras la miras de frente; ataca cuando le das la espalda | Araña de los Techos, Ojo Flotante, Boca Rajada |
+| **Cobarde** | Con poca vida huye, se recupera y vuelve | Escupidora, Rana Maldita |
+| **Carroñera** | Prefiere presas heridas; a una sana la ronda sin atacar | Maldición de la Boca, Gran Ave |
+| **Glotona** | Caza animales y devora a su presa para curarse | Muchos Brazos, Kurourushi |
+| **Territorial** | Defiende el sitio donde nació | Portador del Dedo, Mole Aplastante, Gashadokuro |
+
+- **Avisan antes de atacar:** se paran mirándote, destellan con su aura y suenan. Si te apartas, fallan.
+- Muchas tienen ataques propios: el **Lengüetazo** de la Rana, la **Madriguera** del Gusano, el **Agarre** de Muchos Brazos, la **Mirada** del Ojo Flotante, el **Tijeretazo** de la Boca Rajada…
+- **Con técnica propia:** el **Dios de la Viruela** encierra en un ataúd (rómpelo a golpes o con una defensa de dominio), el **Dragón Arcoíris** embiste, **Kurourushi** invoca cucarachas, **Eso y Kechizu** pudren con su sangre (si uno muere, el otro enloquece) y **Ganesha** lanza todo por los aires.
+- El **Gusano de Inventario** nunca ataca: huye y se entierra a los 30 s. Si lo matas, suelta una herramienta maldita.
+
+## Botín
+| Qué | Quién lo suelta |
+|---|---|
+| **Herramienta maldita** al azar | Grado Especial 8 %, Grado 1 3 %, Gusano de Inventario siempre |
+| **Pergamino** (antiguo o de stat) | Grado Especial 15 %, Grado 1 5 %, catástrofes 30 % |
+| **Núcleo de alma** (para [Títeres](Titeres)) | G2 10 %, G1 20 %, Grado Especial 40 % (matadas por un jugador) |
+| 🆕 1.7 **Residuo maldito** (para la [Gestación](Gestacion)) | G4 50 %, G3 70 % (1-2), G2 25 % |
+| **Dedo de Sukuna** | Portador del Dedo 50 %, Grado Especial 10 % |
+| **Reliquias de anfitrión** | Grado Especial 3 %, catástrofes 20 % |
+
+## Catástrofes
+Las cuatro **maldiciones catástrofe** son subjefes de Grado Especial con su técnica completa (Maestría 10) y su dominio. No usan RCT: se regeneran gastando CE, y la RCT externa las daña.
+| Catástrofe | Técnica | Dónde aparece | Rasgo |
+|---|---|---|---|
+| **Jogo** | Llamas del Desastre | Portales en ruinas (también en el Nether) · 🆕 1.7 su cráter en las Laderas Volcánicas | Inmune al fuego; sus golpes queman |
+| **Hanami** | Plantas del Desastre | Templos de la jungla · 🆕 1.7 su árbol hueco en el Bosque Primigenio | No retrocede; se regenera si no arde |
+| **Dagon** | Mareas del Desastre | Arrecifes de océanos cálidos, si estás en el agua o en barca · 🆕 1.7 su ruina sumergida en el Arrecife del Desastre | Nace de un **capullo**: eclosiona a los 45 s o al perder el 20 % de vida |
+| **Mahito** | Mutación Pasiva | Cabañas de bruja, de noche · 🆕 1.7 sus alcantarillas, a cualquier hora | Solo la energía maldita le hace daño de verdad; usa todas sus formas |
+
+- Solo aparecen cerca de jugadores de **Grado 2 o más**, como mucho una cada 5 días de juego por sitio, y vigilan su sitio.
+- **Botín:** 50 % un dedo de Sukuna, reliquias de anfitrión, objetos de su elemento, pergaminos y el botín de Grado Especial.
+- Geto puede absorberlas. 🆕 1.7: con Uzumaki se pueden descomponer en una **Técnica Extraída**.
+
+## Ser una maldición
+Puedes nacer o renacer como **Maldición** (ver [Orígenes](Origenes)): las maldiciones del mundo no te atacan y asciendes matando hechiceros.
+
+## Ver también
+- [Jefes](Jefes) · [Dominios](Dominios) · [Invocaciones](Invocaciones) · [Objetos](Objetos)
+- [Percepción](Percepcion) · [Progresión](Progresion) · [Orígenes](Origenes)

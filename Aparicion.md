@@ -1,0 +1,62 @@
+# Aparición: cuándo y dónde sale cada cosa
+
+Cómo aparecen las maldiciones, los hechiceros NPC, las catástrofes y los jefes. Lo marcado **🆕 1.7** llega con la 1.7 (en desarrollo).
+
+## Maldiciones
+Nacen como cualquier monstruo del Overworld (comparten el límite de monstruos del juego). Cada intento pasa estos filtros:
+1. **Nunca en Pacífico.**
+2. **Su sitio:** algunas solo junto al agua o dentro de ella, de noche, bajo techo (cuevas, bosques cerrados, casas) o a cielo abierto. La mayoría, en cualquier sitio.
+3. **Luz:** a oscuras o de noche, siempre. De día, mucho menos: las de Grado 4 y 3 un 25 % de las veces (🆕 1.7; antes 12 %) y las demás un 12 %.
+4. **Tu grado:** las de Grado 4 y 3 salen siempre; las de **Grado 2**, si hay cerca (64 bloques) un hechicero de Grado 4 o más; las de **Grado 1**, de Grado 3 o más; las de **Grado Especial**, de Grado 2 o más. Un novato no se encuentra un Gashadokuro.
+5. **Límite por zona:** no nacen si ya hay muchas maldiciones a 48 bloques: 8 de día y 20 de noche (🆕 1.7; antes 5 y 16).
+
+**🆕 1.7: más maldiciones pequeñas.** Las de Grado 4 y 3 salen un 50 % más a menudo en todo el mundo, y las que van en **manada** (Cabeza de Mosca, Polilla, Rastrera, Cucaracha, el espíritu de Grado 4) a veces nacen con **un nido entero** de su especie alrededor (2-4 más).
+
+**Grupos:** algunas nacen juntas (Cabezas de Mosca y Polillas de 3 a 5, Ojos Flotantes de 2 a 4…), y las de manada llaman a las suyas cuando te encuentran o las hieres.
+
+**🆕 1.7: biomas malditos.** En los seis biomas nuevos nacen muchas más (el doble pueden juntarse a la vez):
+| Bioma | Qué nace más |
+|---|---|
+| **Tierra Maldita** | **Todas, el triple y también de día**; sobre todo Rastreras, Ojos Flotantes, Bocas, Ahorcados, Muchos Brazos y Gashadokuro |
+| **Ciénaga de Residuos** | Mano del Desagüe, Rana, Ahogado del Río, Calamar y Gusano; raros Eso y Kechizu |
+| **Bosque de Cedros** | Polilla, Paraguas y Ahorcado; rara Tamamo-no-Mae |
+| **Bosque Primigenio** | Cucarachas (solo aquí nacen solas), Ciempiés, Araña de los Techos y Ko-Guy; raro Kurourushi |
+| **Laderas Volcánicas** | Mole Aplastante y Gran Ave; raro Akuro-o |
+| **Arrecife del Desastre** | Ahogado del Río y Calamar |
+
+Lo que necesita cada una (de noche, en el agua, tu grado) sigue mandando: las Polillas del Bosque de Cedros solo salen de noche y Tamamo-no-Mae solo con un hechicero de Grado 2 cerca. Ver [Mundo](Mundo).
+
+**No aparecen solas:** las catástrofes (abajo), las que invocan otras (las cucarachas de Kurourushi), las maldiciones de Geto y la acompañante de la [gestación](Gestacion).
+
+## Hechiceros NPC
+- Cada 30 s, por cada jugador en el Overworld, hay un 12 % de que aparezca uno en la superficie, a 24-40 bloques. Como mucho 2 alrededor: en la práctica, **uno cada ~4 min**.
+- **Grado:** el tuyo ± 1 (sin grado, ves de Grado 4).
+- **Bando:** mitad del **Instituto** (cazan maldiciones, renegados y jugadores Maldición; a ti no te atacan salvo que les pegues) y mitad **renegados** (atacan a todos). Algunos renegados son de especie Maldición (☠ en el nombre).
+- Llevan una técnica al azar, su **personalidad**, rasgos y, si su técnica la tiene, su arma (Nanami, Mei Mei, Yuta, Nobara, Megumi).
+- Desaparecen cuando nadie está cerca.
+
+## Catástrofes
+No nacen al azar: **despiertan en su sitio** cuando se acerca un jugador de **Grado 2 o más** (a 24 bloques), a los pocos segundos de llegar. Cada sitio no vuelve a despertar la suya en **5 días de juego**.
+| Catástrofe | Sus sitios |
+|---|---|
+| **Jogo** | Portales en ruinas (también en el Nether) · 🆕 1.7 su **cráter** en las Laderas Volcánicas |
+| **Hanami** | Templos de la jungla · 🆕 1.7 su **árbol hueco** en el Bosque Primigenio |
+| **Mahito** | Cabañas de bruja, de noche · 🆕 1.7 sus **alcantarillas**, a cualquier hora |
+| **Dagon** | Océanos cálidos (si estás en el agua o en barca, poco probable) · 🆕 1.7 su **ruina sumergida** en el Arrecife del Desastre |
+
+Al despertar avisan a los jugadores cercanos y **vigilan su sitio** (no se alejan más de 28 bloques). Dagon nace como **capullo** y Mahito trae 8 humanos transfigurados.
+
+## Jefes
+Solo existen para el **Grado Especial**. Hay dos formas de encontrarlos:
+- **Errantes:** cada minuto, un 2 % por jugador de Grado Especial en el Overworld: **uno cada ~50 min** de media. Después, ese jugador no se encuentra otro en 3 días de juego. Aparece a 24-36 bloques, avisa a todos y **va a por él**.
+
+  | De día | De noche |
+  |---|---|
+  | Yuta (35 %), 🆕 1.7 Maki (16 %), Gojo (el resto) | Kenjaku (25 %), Toji (11 %), Geto (32 %), Sukuna (32 %) |
+- **Guardianes:** cada jefe tiene su estructura con un **Altar del jefe**. Un jugador de Grado Especial a 10 bloques despierta a su guardián, más fuerte. Ver [Jefes](Jefes).
+
+## Para servidores
+Todo esto se ajusta en `config/jjk.json` (secciones `Spirits`, `Sorcerer`, `Catastrophe` y `Boss`): probabilidades, distancias, topes y apagar la aparición natural de hechiceros, catástrofes o jefes. Ver [Guía para servidores](Guia-para-servidores).
+
+## Ver también
+- [Mundo](Mundo) · [Maldiciones](Maldiciones) · [Jefes](Jefes) · [Gestación](Gestacion)

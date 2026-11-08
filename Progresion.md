@@ -51,7 +51,7 @@ La pestaña **K → Técnica** muestra arriba la siguiente habilidad que puedes 
 
 ## Energía maldita (CE)
 - Tu **CE máxima** crece con el nivel y la Producción; la **regeneración**, con el Control y la Producción. **Dormir** recarga toda la CE.
-- Cada habilidad tiene un costo de CE que el Control y la Maestría rebajan. 🆕 1.6: además cuesta un 0,8 % de tu CE máxima, así que una habilidad pesa más o menos lo mismo en todos los grados (unos 30-45 CE).
+- Cada habilidad tiene un costo de CE que el Control y la Maestría rebajan. Además cuesta un 0,8 % de tu CE máxima, así que una habilidad pesa más o menos lo mismo en todos los grados (unos 30-45 CE).
 - Si llegas a 0 entras en **agotamiento de energía**: ver [Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebral).
 
 ## Esfuerzo y Supresión
