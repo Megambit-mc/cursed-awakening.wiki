@@ -59,7 +59,19 @@ With no CE, energy Heavenly Restriction has its own free Arts:
 |---|---|---|
 | **Superhuman Dodge** | G4 | Quick leap forward (crouching, backwards) with a moment of invulnerability. 3 s |
 | **Full-Body Strike** | G3 | Your next hit hits much harder and knocks far. 10 s |
-| **Keen Senses** | G2 | Hostile presences within 24 blocks glow for 10 s. 30 s |
+| **Keen Senses** | G2 | Hostile presences within 24 blocks glow for 10 s. 30 s (🆕 1.7: removed; the Restriction uses its senses with X) |
+
+🆕 1.7: seven new Body Arts, all without CE. Superhuman Dodge goes farther the more Physical you have.
+| Art | Requires | What it does |
+|---|---|---|
+| **No Presence** (passive) | G4 | Crouch still for 2 s and enemies chasing you lose you; your first hit from there deals double |
+| **Throw Weapon** | G3 | Throw the weapon in your hand (32 blocks). It comes back if you hold the Infinite Chain in your other hand; otherwise it stays where it lands. 3 s |
+| **Curse Camouflage** | G3 | With the **Inventory Worm** in your other hand, hit Fly Heads to store them (up to 30). Using it releases several as allies for 10 s: they fight beside you and draw your pursuers; the survivors return to the worm. 20 s |
+| **Afterimages** | G2 | A dash that hits everything in your path and leaves a decoy for 3 s. 8 s |
+| **Deflect** | G2 | With a weapon, a moment on guard: sends projectiles back and parries the next hit with a counter. With the **Inverted Spear of Heaven**, technique orbs too, and they come back **with their technique** at whoever threw them (a deflected Red explodes on its caster). 5 s |
+| **Hunter's Mark** *(original)* | G2 | Mark whoever you look at: +15% damage against them and a red column over them only you can see, until they die. 10 s |
+| **Wind Strike** *(original)* | G1 | A punch that sends a pressure wave in a line (14 blocks). 8 s |
+| **Awakening** | SG | 20 s at your limit: more Power and speed, Afterimages with no cooldown and hits that knock back and slow. Then fatigue for 30 s. 5 min |
 
 ## Learning Arts early
 The **Ancient Scroll** (found in chests and dropped by strong curses) teaches you a random Art you don't know yet **without its grade or stat requirement**. See [Items](Items).

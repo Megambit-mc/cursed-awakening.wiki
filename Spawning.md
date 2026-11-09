@@ -12,7 +12,18 @@ They spawn like any Overworld monster (they share the game's monster cap). Each 
 
 **🆕 1.7: more small curses.** Grade 4 and 3 curses spawn 50% more often everywhere, and **pack** curses (Fly Head, Cursed Moth, Crawling Curse, Cursed Cockroach, the Grade 4 spirit) sometimes spawn with **a whole nest** of their kind around them (2–4 more).
 
-**Groups:** some spawn together (Fly Heads and Moths 3 to 5, Floating Eyes 2 to 4…), and pack curses call their kind when they find you or get hurt.
+**Groups:** some spawn together, and pack curses call their kind when they find you or get hurt.
+
+**🆕 1.7: swarms grow with your grade.** Fly Head, Cursed Moth, Crawling Curse, Cockroach, Squid, Centipede, the Grade 4 spirit and Floating Eye spawn in groups based on the grade of the nearest sorcerer:
+| Your grade | Fly Heads and Moths | The rest |
+|---|---|---|
+| Ungraded or Grade 4 | 1–3 | 1–2 |
+| Grade 3 | 2–5 | 2–4 |
+| Grade 2 | 5–9 | 4–6 |
+| Grade 1 | 7–12 | 6–8 |
+| Special Grade | up to 12 | 8–12 |
+
+At most 16 per group (12 for flying ones). The extras that join because of your grade give **half EXP** and **drop no Cursed Residue**.
 
 **🆕 1.7: cursed biomes.** The six new biomes spawn many more (twice as many can gather at once):
 | Biome | What spawns more |
@@ -26,7 +37,9 @@ They spawn like any Overworld monster (they share the game's monster cap). Each 
 
 What each curse needs (night, water, your grade) still applies: Cedar Forest moths only come out at night and Tamamo-no-Mae only with a Grade 2 sorcerer nearby. See [World](World).
 
-**They don't spawn on their own:** disaster curses (below), curses summoned by others (Kurourushi's cockroaches), Geto's curses and the [gestation](Gestation) companion.
+🆕 1.7: the new Grade 1 curses (Ubusunagami, Geto's Semi-Grade 1 Curse and the Head Necklace Curse) and the **Finger Bearer**, now Special Grade, also spawn on their own.
+
+**They don't spawn on their own:** the Eishu Cursed Womb (only in the Reformatory), disaster curses (below), curses summoned by others (Kurourushi's cockroaches), Geto's curses and the [gestation](Gestation) companion.
 
 ## Sorcerer NPCs
 - Every 30 s, for each player in the Overworld, there's a 12% chance one appears on the surface, 24–40 blocks away. At most 2 around: in practice, **one every ~4 min**.

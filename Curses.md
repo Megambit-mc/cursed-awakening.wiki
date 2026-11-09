@@ -11,6 +11,7 @@
 | **Grade 1** | 222 | 3,500 | Resist 90% of physical damage; passive **Simple Domain** *(original)*: the sure-hit doesn't affect them |
 | **Special Grade** | 300 | 12,000 | Resist 95%; they open the **◆ Cursed Womb** |
 
+- 🆕 1.7: when you're **two grades above** a curse or NPC sorcerer (50 Power), your hits are no longer capped per hit: a Special Grade sorcerer exorcises Grade 4 to Grade 2 curses **in one blow**. Players and bosses keep the limit.
 - Against G2 and above you need **cursed energy**: techniques, Arts, bare-handed Reinforcement, cursed tools or imbued weapons ([Cursed Energy](Cursed-Energy)).
 - If you helped kill a curse and were within 64 blocks, you get 60% of its EXP and the kill counts for your grade.
 - **Cursed Womb:** when their prey is within 8 blocks; 5 sure-hit damage per second and Slowness II. Domain defenses stop it ([Domains](Domains)).
@@ -20,6 +21,17 @@
 - High-grade ones only near (64 blocks) a player of high enough grade: **G2** near G4+ players, **G1** near G3+, **Special Grade** near G2+.
 - Some have their own place: the **Drain Hand** near water, the **River Drowned** in water, the **Cursed Moth** at night, the **Cursed Hanged Man** under roofs and trees, the **Great Cursed Bird** under open sky.
 - 🆕 1.7: more Grade 4 and 3 curses (in daylight too), pack nests, **six cursed biomes** where many more spawn, **nests with a Residue Core** and guarded places (Sugisawa High School, Yasohachi Bridge, Eishu Reformatory…). All in [Spawning](Spawning) and [World](World).
+
+## 🆕 1.7: new curses and changes
+- **Four curses from the series** that were missing:
+  - **Eishu Cursed Womb:** it sits still, beating louder and louder; if you don't exorcise it within about **3 minutes**, it matures into a **Finger Bearer**. It guards the Eishu Reformatory ([World](World)).
+  - **Ubusunagami** (Grade 1): the land god from *Hidden Inventory*; it sometimes haunts roadside shrines.
+  - **Geto's Semi-Grade 1 Curse** (Grade 1, from *Jujutsu Kaisen 0*): Geto NPCs always carry it.
+  - **Head Necklace Curse** (Grade 1; *original name*): a grey giant about 6.5 blocks tall with one green eye on its head and a necklace of heads; it shows up in cursed cemeteries.
+- The **Finger Bearer** becomes a (low) **Special Grade** curse, as in the anime.
+- The **Cursed Ray** is now Grade 3 and the **Hostage Curse** is tougher and slower.
+- **Swarms grow with your grade:** pack curses come alone or in small groups for beginners and in swarms of up to 12–16 for Grade 1 and Special Grade sorcerers; the extras that join because of your grade give half EXP and drop no residue ([Spawning](Spawning)).
+- **New looks** for many curses, closer to the anime: Rainbow Dragon, Eso, Kechizu, Smallpox Deity, Tamamo-no-Mae (no longer a fox: a coral kimono), Kurourushi (two forms), Inventory Worm, Centipede, Ko-Guy, Squid, Ray, Akuro-o, Ganesha, Fly Head, the Giant School Curse and several with their own colours instead of grey.
 
 ## Behavior
 Each curse has a **temperament**:

@@ -23,12 +23,12 @@ Casas de madera abandonadas, almacenes de piedra o santuarios del camino derruid
 ## Lugares de maldiciones
 | Lugar | Dónde | Qué hay |
 |---|---|---|
-| **Santuario del camino** *(inventado)* | Bosques de cedros y otros bosques, praderas | Un templete con un torii pequeño y un cofre de ofrendas (a veces un Talismán de sello) |
-| **Escuela Sugisawa** | Llanuras, praderas, bosques y sabana | Maldiciones dentro de noche y, en la azotea, la **Maldición Gigante del Instituto** atraída por un dedo de Sukuna sellado (5 % en el cofre de la azotea) |
+| **Santuario del camino** *(inventado)* | Bosques de cedros y otros bosques, praderas | Un templete con un torii pequeño y un cofre de ofrendas (a veces un Talismán de sello); a veces lo ronda **Ubusunagami** |
+| **Escuela Sugisawa** | Llanuras, praderas, bosques y sabana | Maldiciones dentro de noche y, en la azotea, la **Maldición Gigante del Instituto** atraída por un dedo de Sukuna sellado: el cofre de la azotea **siempre tiene un dedo**, como en el episodio 1 |
 | **Hospital abandonado** *(inventado)* | Tierra templada y Tierra Maldita | Las maldiciones de ciudad: Boca Rajada, Maldición del Hombro, Rehén, Ojo Flotante |
-| **Cementerio maldito** *(inventado)* | Bosque oscuro, taigas, llanuras, Tierra Maldita, Bosque de Cedros | Tumbas, un mausoleo con cofre, Ahorcados y Polillas; lo guarda un **Gashadokuro** |
+| **Cementerio maldito** *(inventado)* | Bosque oscuro, taigas, llanuras, Tierra Maldita, Bosque de Cedros | Tumbas, un mausoleo con cofre, Ahorcados y Polillas; lo guarda un **Gashadokuro** y puede aparecer la **Maldición del Collar de Cabezas** |
 | **Puente Yasohachi** | Sobre ríos | Lo guarda **Eso**, que trae a su hermano Kechizu |
-| **Reformatorio Eishū** | Tierra templada y Tierra Maldita | Filas de celdas iguales; lo guarda el **Portador del Dedo**, con un **dedo de Sukuna seguro** en el cofre |
+| **Reformatorio Eishū** | Tierra templada y Tierra Maldita | Filas de celdas iguales; lo guarda el **Útero Maldito de Eishū**: exorcízalo en 3 minutos o nace un **Portador del Dedo** de Grado Especial. **Dedo de Sukuna seguro** en el cofre |
 | **Altar de sellado** *(inventado)* | Tierra templada, Bosque de Cedros, Tierra Maldita | Un pilar envuelto en talismanes con un dedo de Sukuna arriba; alrededor se juntan maldiciones de Grado 3 y 2 |
 
 ## Lugares de Grado Especial

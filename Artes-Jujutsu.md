@@ -59,7 +59,19 @@ Sin CE, la Restricción Celestial de energía tiene sus propias Artes, gratis:
 |---|---|---|
 | **Esquiva sobrehumana** | G4 | Salto rápido hacia delante (agachado, atrás) con un instante de invulnerabilidad. 3 s |
 | **Golpe de cuerpo entero** | G3 | Tu siguiente golpe pega mucho más y lanza lejos. 10 s |
-| **Sentidos agudos** | G2 | Brillan 10 s las presencias hostiles a 24 bloques. 30 s |
+| **Sentidos agudos** | G2 | Brillan 10 s las presencias hostiles a 24 bloques. 30 s (🆕 1.7: se quita; la Restricción usa sus sentidos con X) |
+
+🆕 1.7: siete Artes del cuerpo nuevas, todas sin CE. La Esquiva sobrehumana llega más lejos cuanto más Físico tienes.
+| Arte | Pide | Qué hace |
+|---|---|---|
+| **Sin presencia** (pasiva) | G4 | Agachado y quieto 2 s, los enemigos que te perseguían te pierden; tu primer golpe desde ahí hace el doble |
+| **Lanzar arma** | G3 | Lanzas el arma de la mano (32 bloques). Vuelve si llevas la Cadena Infinita en la otra mano; si no, se queda donde cae. 3 s |
+| **Camuflaje entre maldiciones** | G3 | Con el **Gusano de Inventario** en la otra mano, golpea Cabezas de Mosca para guardarlas (hasta 30). Al usarlo sueltas varias como aliadas 10 s: pelean a tu lado y atraen a tus perseguidores; las que quedan vuelven al gusano. 20 s |
+| **Imágenes residuales** | G2 | Carrera que golpea a todo lo que hay en el camino y deja un señuelo 3 s. 8 s |
+| **Desvío** | G2 | Con un arma, un instante en guardia: devuelve los proyectiles y para el siguiente golpe con un contraataque. Con la **Lanza Invertida del Cielo**, también las esferas de técnica, que vuelven **con su técnica** contra quien las lanzó (un Rojo devuelto explota en su dueño). 5 s |
+| **Marca del cazador** *(inventada)* | G2 | Marcas a quien miras: +15 % de daño contra él y una columna roja sobre él que solo ves tú, hasta que muere. 10 s |
+| **Golpe de viento** *(inventado)* | G1 | Puñetazo que lanza una onda de presión en línea (14 bloques). 8 s |
+| **Despertar** | GE | 20 s al límite: más Poder y velocidad, Imágenes residuales sin enfriamiento y golpes que empujan y frenan. Después, cansancio 30 s. 5 min |
 
 ## Aprender Artes antes
 El **Pergamino antiguo** (se encuentra en cofres y lo sueltan maldiciones fuertes) te enseña un Arte al azar que aún no conoces **sin su requisito** de grado o stats. Ver [Objetos](Objetos).

@@ -52,7 +52,7 @@ Toad, Ox, Deer, Tiger, Elephant, Great Serpent and Mahoraga have to be **tamed**
 | Summon | Technique | Notes |
 |---|---|---|
 | **Rika** | Copy | Phase 1: no time limit or upkeep, but **wild** (attacks whatever is nearby). Phase 2: 5 min and a CE store. 🆕 1.7: in phase 2 she only attacks whoever attacks or threatens Yuta and nearby curses |
-| **Geto's curses** | Cursed Spirit Manipulation | You absorb weakened curses and bring them out with Release. 🆕 1.7: no limit on storage or curses out, they grow with your power, crouch + Release brings out a batch and a nearby curse takes 40% of each hit for you. Absorb while looking at one of yours sends it back to storage (crouching, all of them); in the menu, Uzumaki with the weakest or the strongest and "Recall all" |
+| **Geto's curses** | Cursed Spirit Manipulation | You absorb weakened curses and bring them out with Release. 🆕 1.7: no limit on storage or curses out, they grow with your power, crouch + Release brings out a batch and a nearby curse takes 40% of each hit for you. Absorb while looking at one of yours sends it back to storage (crouching, all of them); the menu (crouch + Absorb with no curses out) picks Uzumaki with the weakest or the strongest and has "Recall all" |
 | **Puppets** | Cursed Corpse | See [Puppets](Puppets) |
 | **Ryu** | Auspicious Beasts | Stays as a shikigami |
 | **Crows** | Black Bird Manipulation | Three crows that dive at your enemy |

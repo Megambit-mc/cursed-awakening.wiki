@@ -46,7 +46,8 @@ Rasgo innato rarísimo (0,5 % al nacer; ×4 con el Linaje Gojo; también se obti
 | Qué | Cómo ayuda |
 |---|---|
 | **Perros Divinos** (Diez Sombras) | Mientras están fuera ves las maldiciones a 48 bloques a través de las paredes, sin Sensing |
-| **Sentidos agudos** (Restricción Celestial de energía, G2) | Brillan 10 s las presencias hostiles a 24 bloques |
+| **Sentidos agudos** (Restricción Celestial de energía, G2) | Brillan 10 s las presencias hostiles a 24 bloques (🆕 1.7: se quita) |
+| 🆕 1.7 **Sentidos del cuerpo** (Restricción Celestial de energía, **X** mantenida) | Sin CE, ves el contorno de lo que hay cerca (8 bloques + más con el Físico, hasta 48) a través de paredes: las **personas** en blanco y **lo demás** en rojo. No te engañan la Supresión ni la ropa de renegado. Sin lectura de reservas |
 | **Gafas de Maki** | Las maldiciones a 32 bloques brillan, sin CE (más lejos con Restricción Celestial) |
 | **Gafas de visión maldita** | Las maldiciones a 24 bloques brillan |
 | **Campana de cobre** | Suena si hay una maldición de Grado 2 o más a 32 bloques: más alto cuanto más grado |

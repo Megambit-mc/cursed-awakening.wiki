@@ -11,6 +11,7 @@ Los **espíritus malditos** son los enemigos del mod: nacen del miedo de la gent
 | **Grado 1** | 222 | 3500 | Resisten un 90 % el daño físico; **Dominio Simple** pasivo *(inventado)*: el golpe garantizado no les afecta |
 | **Grado Especial** | 300 | 12 000 | Resisten un 95 %; despliegan el **◆ Vientre Maldito** |
 
+- 🆕 1.7: con **dos grados de ventaja** (50 de Poder) sobre una maldición o un hechicero NPC, tus golpes ya no tienen límite por golpe: un Grado Especial exorciza maldiciones de Grado 4 a Grado 2 **de un golpe**. Contra jugadores y jefes el límite sigue.
 - Contra G2 o más hace falta **energía maldita**: técnicas, Artes, Reforzamiento a puño limpio, herramientas malditas o armas imbuidas ([Energía maldita](Energia-maldita)).
 - Si ayudaste a matar una maldición y estabas a 64 bloques o menos, ganas el 60 % de su EXP y la muerte cuenta para tu grado.
 - **Vientre Maldito:** cuando tienen a su presa a 8 bloques o menos; 5 de daño garantizado por segundo y Lentitud II. Se para con las defensas de dominio ([Dominios](Dominios)).
@@ -20,6 +21,17 @@ Los **espíritus malditos** son los enemigos del mod: nacen del miedo de la gent
 - Las de grado alto solo cerca (64 bloques) de un jugador con grado suficiente: **G2** junto a jugadores G4+, **G1** junto a G3+, **Grado Especial** junto a G2+.
 - Algunas tienen su sitio: la **Mano del Desagüe** junto al agua, el **Ahogado del Río** dentro del agua, la **Polilla Maldita** de noche, el **Ahorcado Maldito** bajo techos y árboles, la **Gran Ave Maldita** a cielo abierto.
 - 🆕 1.7: más maldiciones de Grado 4 y 3 (también de día), nidos de manada, **seis biomas malditos** donde nacen muchas más, **nidos con un Núcleo de residuos** y lugares guardados (Escuela Sugisawa, Puente Yasohachi, Reformatorio Eishū…). Todo en [Aparición](Aparicion) y [Mundo](Mundo).
+
+## 🆕 1.7: maldiciones nuevas y cambios
+- **Cuatro maldiciones de la serie** que faltaban:
+  - **Útero Maldito de Eishū:** se queda quieto latiendo cada vez más fuerte; si no lo exorcizas en unos **3 minutos**, madura en un **Portador del Dedo**. Guarda el Reformatorio Eishū ([Mundo](Mundo)).
+  - **Ubusunagami** (Grado 1): el dios de la tierra de *Inventario oculto*; a veces ronda los santuarios del camino.
+  - **Maldición Semigrado 1 de Geto** (Grado 1, de *Jujutsu Kaisen 0*): los Geto NPC siempre la llevan.
+  - **Maldición del Collar de Cabezas** (Grado 1; *nombre inventado*): un gigante gris de unos 6,5 bloques con un ojo verde en la cabeza y un collar de cabezas; aparece en los cementerios malditos.
+- El **Portador del Dedo** pasa a ser de **Grado Especial** (bajo), como en el anime.
+- La **Raya Maldita** pasa a Grado 3 y la **Maldición Rehén** es más dura y lenta.
+- **Enjambres según tu grado:** las maldiciones de manada vienen solas o en grupos pequeños a los novatos y en enjambres de hasta 12-16 a los de Grado 1 y Especial; las que se suman por tu grado dan la mitad de EXP y no sueltan residuo ([Aparición](Aparicion)).
+- **Aspecto nuevo** para muchas maldiciones, más fieles al anime: Dragón Arcoíris, Eso, Kechizu, Dios de la Viruela, Tamamo-no-Mae (ya no es un zorro: kimono coral), Kurourushi (dos formas), Gusano de Inventario, Ciempiés, Ko-Guy, Calamar, Raya, Akuro-o, Ganesha, Cabeza de Mosca, la Maldición Gigante del Instituto y varias con colores propios en vez de gris.
 
 ## Comportamiento
 Cada maldición tiene un **temperamento**:

@@ -12,7 +12,18 @@ Nacen como cualquier monstruo del Overworld (comparten el límite de monstruos d
 
 **🆕 1.7: más maldiciones pequeñas.** Las de Grado 4 y 3 salen un 50 % más a menudo en todo el mundo, y las que van en **manada** (Cabeza de Mosca, Polilla, Rastrera, Cucaracha, el espíritu de Grado 4) a veces nacen con **un nido entero** de su especie alrededor (2-4 más).
 
-**Grupos:** algunas nacen juntas (Cabezas de Mosca y Polillas de 3 a 5, Ojos Flotantes de 2 a 4…), y las de manada llaman a las suyas cuando te encuentran o las hieres.
+**Grupos:** algunas nacen juntas, y las de manada llaman a las suyas cuando te encuentran o las hieres.
+
+**🆕 1.7: los enjambres crecen con tu grado.** Cabeza de Mosca, Polilla, Rastrera, Cucaracha, Calamar, Ciempiés, el espíritu de Grado 4 y Ojo Flotante nacen en grupos según el grado del hechicero más cercano:
+| Tu grado | Cabezas de Mosca y Polillas | Las demás |
+|---|---|---|
+| Sin grado o Grado 4 | 1-3 | 1-2 |
+| Grado 3 | 2-5 | 2-4 |
+| Grado 2 | 5-9 | 4-6 |
+| Grado 1 | 7-12 | 6-8 |
+| Grado Especial | hasta 12 | 8-12 |
+
+Como mucho 16 por grupo (12 las que vuelan). Las que se suman por tu grado dan **la mitad de EXP** y **no sueltan Residuo maldito**.
 
 **🆕 1.7: biomas malditos.** En los seis biomas nuevos nacen muchas más (el doble pueden juntarse a la vez):
 | Bioma | Qué nace más |
@@ -26,7 +37,9 @@ Nacen como cualquier monstruo del Overworld (comparten el límite de monstruos d
 
 Lo que necesita cada una (de noche, en el agua, tu grado) sigue mandando: las Polillas del Bosque de Cedros solo salen de noche y Tamamo-no-Mae solo con un hechicero de Grado 2 cerca. Ver [Mundo](Mundo).
 
-**No aparecen solas:** las catástrofes (abajo), las que invocan otras (las cucarachas de Kurourushi), las maldiciones de Geto y la acompañante de la [gestación](Gestacion).
+🆕 1.7: también nacen solas las nuevas de Grado 1 (Ubusunagami, la Semigrado 1 de Geto y la del Collar de Cabezas) y el **Portador del Dedo**, ahora de Grado Especial.
+
+**No aparecen solas:** el Útero Maldito de Eishū (solo en el Reformatorio), las catástrofes (abajo), las que invocan otras (las cucarachas de Kurourushi), las maldiciones de Geto y la acompañante de la [gestación](Gestacion).
 
 ## Hechiceros NPC
 - Cada 30 s, por cada jugador en el Overworld, hay un 12 % de que aparezca uno en la superficie, a 24-40 bloques. Como mucho 2 alrededor: en la práctica, **uno cada ~4 min**.

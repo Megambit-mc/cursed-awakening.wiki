@@ -23,12 +23,12 @@ Abandoned wooden houses, stone warehouses or ruined roadside shrines, with a **c
 ## Curse places
 | Place | Where | What's there |
 |---|---|---|
-| **Roadside shrine** *(original)* | Cedar and other forests, meadows | A small shrine with a little torii and an offering chest (sometimes a Seal Talisman) |
-| **Sugisawa High School** | Plains, meadows, forests and savanna | Curses inside at night and, on the roof, the **Giant School Curse** drawn by a sealed Sukuna's finger (5% in the rooftop chest) |
+| **Roadside shrine** *(original)* | Cedar and other forests, meadows | A small shrine with a little torii and an offering chest (sometimes a Seal Talisman); **Ubusunagami** sometimes haunts it |
+| **Sugisawa High School** | Plains, meadows, forests and savanna | Curses inside at night and, on the roof, the **Giant School Curse** drawn by a sealed Sukuna's finger: the rooftop chest **always has a finger**, like episode 1 |
 | **Abandoned hospital** *(original)* | Temperate land and Cursed Wasteland | The urban curses: Slit-Mouthed Woman, Shoulder Curse, Hostage Curse, Floating Eye |
-| **Cursed cemetery** *(original)* | Dark forest, taigas, plains, Cursed Wasteland, Cedar Forest | Graves, a mausoleum with a chest, Hanged Men and Moths; guarded by a **Gashadokuro** |
+| **Cursed cemetery** *(original)* | Dark forest, taigas, plains, Cursed Wasteland, Cedar Forest | Graves, a mausoleum with a chest, Hanged Men and Moths; guarded by a **Gashadokuro**, and the **Head Necklace Curse** may show up |
 | **Yasohachi Bridge** | Over rivers | Guarded by **Eso**, who brings his brother Kechizu |
-| **Eishu Reformatory** | Temperate land and Cursed Wasteland | Rows of identical cells; guarded by the **Finger Bearer**, with a **guaranteed Sukuna's finger** in the chest |
+| **Eishu Reformatory** | Temperate land and Cursed Wasteland | Rows of identical cells; guarded by the **Eishu Cursed Womb**: exorcise it within 3 minutes or a Special Grade **Finger Bearer** hatches. **Guaranteed Sukuna's finger** in the chest |
 | **Sealing altar** *(original)* | Temperate land, Cedar Forest, Cursed Wasteland | A pillar wrapped in talismans with a Sukuna's finger on top; Grade 3–2 curses gather around it |
 
 ## Special Grade places

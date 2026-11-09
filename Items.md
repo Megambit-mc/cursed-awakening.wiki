@@ -55,7 +55,7 @@ Higuruma's **Executioner's Sword** glows in the dark (in your hand, on the groun
 | **Cursed Plate** | Absorbs 50% of technique damage with its charge |
 | **Maki's Glasses** · **Curse Sight Goggles** | Nearby curses glow |
 | **Gojo's Blindfold** | With the Six Eyes, everything costs 10% less |
-| **Backpack** · **Tool Pouch** *(original)* | 27 slots that travel with you · weapons without using your hotbar |
+| **Backpack** · **Tool Pouch** *(original)* | 27 slots that travel with you · weapons without using your hotbar (🆕 1.7: more slots as you rank up, 3 to 7, Heavenly Restriction 5 to 9; in your off hand it only swaps weapons while sneaking) |
 | **Grappling Hook** | Launches you toward a block within 24 blocks |
 
 ## Consumables and rituals

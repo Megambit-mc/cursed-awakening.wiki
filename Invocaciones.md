@@ -52,7 +52,7 @@ Sapo, Buey, Ciervo, Tigre, Elefante, Gran Serpiente y Mahoraga hay que **domarlo
 | Invocación | Técnica | Notas |
 |---|---|---|
 | **Rika** | Copia | Fase 1: sin límite ni mantenimiento, pero **salvaje** (ataca lo que tenga cerca). Fase 2: 5 min y almacén de CE. 🆕 1.7: en fase 2 solo ataca a quien ataca o amenaza a Yuta y a las maldiciones cercanas |
-| **Maldiciones de Geto** | Espíritus Malditos | Absorbes maldiciones debilitadas y las sacas con Liberar. 🆕 1.7: almacén y maldiciones fuera sin límite, crecen con tu poder, Liberar agachado saca una tanda y una cercana te cubre el 40 % de cada golpe. Absorber mirando a una tuya la devuelve al almacén (agachado, todas); en el menú, Uzumaki con las débiles o las fuertes y «Retirar todas» |
+| **Maldiciones de Geto** | Espíritus Malditos | Absorbes maldiciones debilitadas y las sacas con Liberar. 🆕 1.7: almacén y maldiciones fuera sin límite, crecen con tu poder, Liberar agachado saca una tanda y una cercana te cubre el 40 % de cada golpe. Absorber mirando a una tuya la devuelve al almacén (agachado, todas); el menú (agachado + Absorber sin maldiciones fuera) elige Uzumaki con las débiles o las fuertes y tiene «Retirar todas» |
 | **Títeres** | Manipulación de Cadáveres | Ver [Títeres](Titeres) |
 | **Ryu** | Bestias Auspiciosas | Se queda como shikigami |
 | **Cuervos** | Manipulación de Cuervos | Tres cuervos que se lanzan contra tu enemigo |

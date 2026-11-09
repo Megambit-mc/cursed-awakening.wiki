@@ -46,7 +46,8 @@ An extremely rare innate trait (0.5% at birth; ×4 with the Gojo lineage; you ca
 | What | How it helps |
 |---|---|
 | **Divine Dogs** (Ten Shadows) | While they're out you see curses within 48 blocks through walls, no Sensing needed |
-| **Keen Senses** (energy Heavenly Restriction, G2) | Hostile presences within 24 blocks glow for 10 s |
+| **Keen Senses** (energy Heavenly Restriction, G2) | Hostile presences within 24 blocks glow for 10 s (🆕 1.7: removed) |
+| 🆕 1.7 **Body senses** (energy Heavenly Restriction, hold **X**) | Without CE, you see the outline of what's nearby (8 blocks + more with Physical, up to 48) through walls: **people** in white and **everything else** in red. Suppression and renegade clothes don't fool you. No reserve reading |
 | **Maki's Glasses** | Curses within 32 blocks glow, no CE needed (farther with Heavenly Restriction) |
 | **Curse Sight Goggles** | Curses within 24 blocks glow |
 | **Copper Bell** | Rings if there's a Grade 2+ curse within 32 blocks: louder the higher the grade |

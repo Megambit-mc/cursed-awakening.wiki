@@ -20,9 +20,13 @@ Más maldiciones, más mundo y más para la Manipulación de Espíritus Malditos
 - **[Mundo](Mundo):** seis **biomas malditos**, nidos con un Núcleo de residuos, la Escuela Sugisawa, el Puente Yasohachi, el Reformatorio Eishū, cementerios, hospitales, el Santuario de los Nueve Zorros y las **guaridas de las catástrofes**.
 - **[Aparición](Aparicion):** más maldiciones de Grado 4 y 3 (también de día) y nidos de manada.
 - **[Maki Zen'in](Jefes)** aparece en el mundo y guarda la Mansión del clan Zen'in.
+- **[Restricción Celestial de energía](Origenes) rehecha:** Cuerpo celestial sin CE, Físico que sube solo hasta 300, sentidos con X, regeneración, sin daño por caída, cruza los Velos y **7 Artes del cuerpo** nuevas ([Artes Jujutsu](Artes-Jujutsu)). Toji y Maki también las usan.
+- **La Vasija nace con energía maldita** y las reliquias de anfitrión salen todas con la misma probabilidad.
+- **[Maldiciones](Maldiciones):** cuatro de la serie que faltaban (Útero Maldito de Eishū, Ubusunagami, la Semigrado 1 de Geto y la del Collar de Cabezas), el Portador del Dedo pasa a Grado Especial, **enjambres que crecen con tu grado** y aspecto nuevo para muchas.
+- **Poder abrumador:** con dos grados de ventaja exorcizas de un golpe a las maldiciones débiles.
 - **Geto, más fuerte:** almacén y maldiciones fuera sin límite, que crecen con él; tandas con Mayús + Liberar; escudo de maldiciones; se traga los Orbes de Maldición. Su reliquia pasa a llamarse **Orbe de las Mil Maldiciones**.
 - **Balance:** las invocaciones con mucha vida (Mahoraga, Agito, Rika, las maldiciones de Geto…) ya no son casi indestructibles; la Rueda de Mahoraga se adapta al Infinito; el dominio de 0,2 s de Mahito tiene su propio enfriamiento.
-- **Arreglos:** armas que se agarraban mal (hacha de Mei Mei, Espada Negra, Partealmas en la mano izquierda, icono del revólver de Mai), menos textos en español con el juego en inglés y menos mensajes al entrar a un mundo.
+- **Arreglos:** armas que se agarraban mal (hacha de Mei Mei, Espada Negra, Partealmas en la mano izquierda, icono del revólver de Mai), menos textos en español con el juego en inglés, menos mensajes al entrar a un mundo, las maldiciones grandes ya no desaparecen al borde de la pantalla y la pantalla ya no se estira al ir muy rápido.
 
 ## 1.6.0 — The Arsenal Update (publicada el 6 nov)
 Armas y combate:

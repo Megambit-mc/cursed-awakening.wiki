@@ -20,9 +20,13 @@ More curses, more world and more for Cursed Spirit Manipulation. What's done so 
 - **[World](World):** six **cursed biomes**, nests with a Residue Core, Sugisawa High School, Yasohachi Bridge, Eishu Reformatory, cemeteries, hospitals, the Nine Foxes Shrine and the **disaster curses' lairs**.
 - **[Spawning](Spawning):** more Grade 4 and 3 curses (in daylight too) and pack nests.
 - **[Maki Zen'in](Bosses)** appears in the world and guards the Zen'in Clan Estate.
+- **[Energy Heavenly Restriction](Origins) reworked:** Celestial Body without CE, Physical that rises on its own up to 300, senses with X, regeneration, no fall damage, walks through Veils and **7 new Body Arts** ([Jujutsu Arts](Jujutsu-Arts)). Toji and Maki use them too.
+- **Vessels are born with cursed energy** and host relics are all equally likely.
+- **[Curses](Curses):** four missing ones from the series (Eishu Cursed Womb, Ubusunagami, Geto's Semi-Grade 1 Curse and the Head Necklace Curse), the Finger Bearer becomes Special Grade, **swarms that grow with your grade** and new looks for many.
+- **Overwhelming power:** two grades above, you exorcise weak curses in one blow.
 - **A stronger Geto:** no limit on storage or curses out, and they grow with him; batches with Shift + Release; a curse shield; he swallows Curse Orbs. His relic is renamed **Orb of a Thousand Curses**.
 - **Balance:** summons with a lot of health (Mahoraga, Agito, Rika, Geto's curses…) are no longer nearly indestructible; Mahoraga's Wheel adapts to Infinity; Mahito's 0.2-second domain has its own cooldown.
-- **Fixes:** weapons held the wrong way (Mei Mei's axe, the Black Sword, the Split Soul Katana in the off hand, Mai's revolver icon), fewer Spanish texts with the game in English and less chat spam when joining a world.
+- **Fixes:** weapons held the wrong way (Mei Mei's axe, the Black Sword, the Split Soul Katana in the off hand, Mai's revolver icon), fewer Spanish texts with the game in English, less chat spam when joining a world, big curses no longer vanish at the edge of the screen and the screen no longer stretches when moving very fast.
 
 ## 1.6.0 — The Arsenal Update (released Nov 6)
 Weapons and combat:

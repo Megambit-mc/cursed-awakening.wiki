@@ -40,6 +40,8 @@ Los **jefes** son los hechiceros más fuertes de la serie: usan las mismas técn
 | **Yuta Okkotsu** | Copia | Fase 2: Rika completa 90 s (después queda agotado); copia la primera habilidad que te ve usar. Cierra con **Rayo de Amor Puro** | **Katana de Yuta** + **Anillo de Rika** |
 | **Maki Zen'in despertada** | Ninguna (Restricción Celestial) | Guarda tu daño en el **Hueso de Dragón** y lo suelta en una embestida anunciada. Fase 2: **Katana Partealmas**. Fase final, más rápida | **Hueso de Dragón**, **Katana Partealmas** y **Gafas de Maki** |
 
+🆕 1.7: **Toji y Maki** usan las nuevas Artes del cuerpo: lanzan una copia de su arma desde lejos (nunca a quemarropa), te atraviesan con Imágenes residuales, paran con Desvío y lanzan Golpes de viento. Desvían las flechas y, cuando Toji lleva la **Lanza Invertida**, a veces te devuelve tus esferas de técnica (Azul, Rojo…) con su técnica (más o menos la mitad de las veces, como mucho una cada 15 s).
+
 Cuando Geto o Kenjaku mueren, sus maldiciones con técnica **escapan salvajes**.
 
 ## Reliquias de jefe

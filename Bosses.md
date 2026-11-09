@@ -40,6 +40,8 @@
 | **Yuta Okkotsu** | Copy | Phase 2: full Rika for 90 s (then he's exhausted); copies the first ability he sees you use. Finishes with **Pure Love Beam** | **Yuta's katana** + **Rika's Ring** |
 | **Awakened Maki Zen'in** | None (Heavenly Restriction) | Stores your damage in the **Dragon-Bone** and releases it in an announced charge. Phase 2: **Split Soul Katana**. Final phase, faster | **Dragon-Bone**, **Split Soul Katana** and **Maki's Glasses** |
 
+🆕 1.7: **Toji and Maki** use the new Body Arts: they throw a copy of their weapon from range (never point-blank), dash through you with Afterimages, parry with Deflect and fire Wind Strikes. They deflect arrows and, when Toji holds the **Inverted Spear**, he sometimes sends your technique orbs (Blue, Red…) back at you with their technique (about half the time, at most once every 15 s).
+
 When Geto or Kenjaku die, their curses with techniques **escape into the wild**.
 
 ## Boss relics
