@@ -11,7 +11,7 @@ With **Cursed Corpse** (Masamichi Yaga's technique, shared by Mechamaru and Pand
 | **Yaga Doll** | 4 wool | 50 | A small plush doll |
 | **Combat Puppet** | Doll core + 6 iron + 4 redstone | 150 | Mechamaru: armor 8 and a CE cannon every 3 s |
 | **Abrupt Mutated Cursed Corpse** | Doll core + 3 **Soul Cores** | 300 | Panda, with three cores |
-| **Mega Mechamaru** | Combat core + netherite block | 500 + a full **CE Tank** within 6 blocks | The giant puppet |
+| **Ultimate Mechamaru** | Combat core + netherite block | 500 + a full **CE Tank** within 6 blocks | The giant puppet |
 
 **Soul Cores** drop from Grade 2 (10%), Grade 1 (20%) and Special Grade (40%) curses killed by a player ([Curses](Curses)).
 
@@ -26,7 +26,7 @@ With **Cursed Corpse** (Masamichi Yaga's technique, shared by Mechamaru and Pand
 - **Recipe:** iron, glass and amethyst.
 - Stores up to **1,000 CE**. Right-click to give it 100 of your CE; crouch + right-click to see how much it holds.
 - Your puppets within 16 blocks **draw from the tank** instead of your CE. **Only puppets use it.**
-- You need a full one next to the Workbench to make Mega Mechamaru's core.
+- You need a full one next to the Workbench to make the Mechamaru Ultimate Mode Core.
 
 ## The abilities
 | Ability | Requires | What it does |
@@ -37,7 +37,7 @@ With **Cursed Corpse** (Masamichi Yaga's technique, shared by Mechamaru and Pand
 | **Core Swap** | G3·M4 | The mutated corpse switches to its next core |
 | **Empower Puppets** | G2·M5 | Strength II, Speed II and Resistance I for all of them; the mutated corpse also goes into Gorilla mode. 40 CE |
 | **★ Puppet Army** *(original)* | G1·M7 | 6 more dolls for 30 s with Strength I |
-| **★ Mega Mechamaru** | G1·M8 | The giant puppet (needs its core) |
+| **★ Ultimate Mechamaru** | G1·M8 | The giant puppet (needs its core) |
 | **◆ Puppeteer's Workshop** *(original)* | SG·M10 | Strings bind the victims every 2 s; your dolls gain Strength I |
 
 ## The Mutated Corpse and its cores
@@ -47,7 +47,7 @@ With **Cursed Corpse** (Masamichi Yaga's technique, shared by Mechamaru and Pand
 | **Gorilla** | Strength II, slower and bigger; its hits go through the Guard and Infinity |
 | **Triceratops** *(original)* | Resistance II, Speed I and a charge that knocks far |
 
-## Mega Mechamaru: Absolute Mode
+## Ultimate Mechamaru: Absolute Mode
 - It stands **15 blocks** tall, climbs 3-block steps and fights for **30 s**; it stomps and fires its **Ultimate Cannon** (a huge 45-block beam) every 4 s.
 - **Piloting it:** right-click to climb into the cockpit in its head; WASD moves it where you look. The ability key (whatever is selected) throws an area **punch** and **Shift + ability key** fires the **Ultimate Cannon**. Crouch to get off.
 - While you pilot it, **the puppet takes the damage aimed at you**.

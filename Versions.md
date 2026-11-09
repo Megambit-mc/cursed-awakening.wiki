@@ -37,7 +37,7 @@ Weapons and combat:
 - **Cleaner HUD:** automatic mode, a target card in a corner, statuses by priority and K → Settings in 4 pages.
 - **Sensing reads energy reserves** of what you look at ([Perception](Perception)).
 - **New CE economy** (each ability also costs 0.8% of your max CE), stronger Maximum Techniques and longer low-grade fights.
-- **Ten Shadows:** fusions with Shift, tracking Divine Dogs, tamed Mahoraga stays. **Construction** for Yorozu. Pilotable **Mega Mechamaru** in Absolute Mode. Panda with his own model and forms.
+- **Ten Shadows:** fusions with Shift, tracking Divine Dogs, tamed Mahoraga stays. **Construction** for Yorozu. Pilotable **Ultimate Mechamaru** in Absolute Mode. Panda with his own model and forms.
 - **New items:** Maki's glasses, Gojo's blindfold, Gakuganji's guitar, the Death Painting, the Enemy Fragment; Jujutsu High sorcerers carry their tools.
 
 ## 1.5.0 — The Awakening Update (Nov 2)

@@ -37,7 +37,7 @@ Some abilities do something else if you use them **while holding Shift**, with n
 - **Idle Transfiguration:** mace arm, shrinking and the 0.2-second domain (🆕 1.7: with its own 60 s cooldown, half the cost and 5 s of technique burnout).
 - **Construction:** Liquid Metal as a **jet** *(original)*.
 - **Disaster Tides:** with the domain open, you teleport where you look.
-- Piloted **Mega Mechamaru**: Shift + ability key fires the Ultimate Cannon.
+- Piloted **Ultimate Mechamaru**: Shift + ability key fires the Ultimate Cannon.
 
 ## Switching abilities
 | Key | What it does |
