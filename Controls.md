@@ -34,7 +34,7 @@ All keys can be changed in *Options → Controls → JJK*. The **Guide** tab of 
 |---|---|
 | **Stats** | Your 9 stats with the **+** button (Shift = 5, Ctrl = 10), what each point gives and your punch damage |
 | **Hunt** | Requirements for the next grade, your kills and the current mission |
-| **Record** 🆕 1.7 | Your Exorcism Record: curses by grade and which ones you can gestate ([Gestation](Gestation)) |
+| **Record** | Your Exorcism Record: curses by grade and which ones you can gestate ([Gestation](Gestation)) |
 | **Technique** | Your Mastery and every ability with its numbers, requirements and how it scales |
 | **Arts** | Every Jujutsu Art and its status |
 | **Vows** | Seal and break Binding Vows |

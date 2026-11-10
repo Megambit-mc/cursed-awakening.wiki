@@ -55,7 +55,7 @@ La **Espada del Verdugo** de Higuruma brilla en la oscuridad (en la mano, en el 
 | **Coraza maldita** | Absorbe el 50 % del daño de técnica con su carga |
 | **Gafas de Maki** · **Gafas de visión maldita** | Las maldiciones cercanas brillan |
 | **Venda de Gojo** | Con los Seis Ojos, todo cuesta un 10 % menos |
-| **Mochila** · **Funda de herramientas** *(inventada)* | 27 huecos que van contigo · armas sin ocupar la barra rápida (🆕 1.7: más huecos al ascender, de 3 a 7, con Restricción de 5 a 9; en la otra mano solo cambia de arma agachado) |
+| **Mochila** · **Funda de herramientas** *(inventada)* | 27 huecos que van contigo · armas sin ocupar la barra rápida (más huecos al ascender, de 3 a 7, con Restricción de 5 a 9; en la otra mano solo cambia de arma agachado) |
 | **Garfio** | Te lanza hacia un bloque a 24 bloques |
 
 ## Consumibles y rituales
@@ -64,7 +64,7 @@ La **Espada del Verdugo** de Higuruma brilla en la oscuridad (en la mano, en el 
 - **Pergaminos:** de Arte (EXP), **antiguo** (un Arte sin requisitos) y **de stat** (+4 puntos). Están en cofres (la biblioteca de la fortaleza, un 25 %) y en maldiciones fuertes.
 - Al empezar recibes un **kit de inicio** con mochila, el Manual del Instituto, onigiri, vendas y talismanes.
 
-## Gestación 🆕 1.7
+## Gestación
 | Objeto | Para qué |
 |---|---|
 | **Residuo maldito** | Lo sueltan las maldiciones de Grado 4-2 y los Núcleos de residuos; material de la gestación |

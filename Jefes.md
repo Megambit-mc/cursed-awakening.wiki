@@ -12,15 +12,15 @@ Los **jefes** son los hechiceros más fuertes de la serie: usan las mismas técn
 | **Laboratorio del útero** | Kenjaku | Enterrado bajo tierra; una caseta en la superficie lleva hasta él |
 | **Dojo Zen'in** | Toji Fushiguro | Llanuras y sabanas |
 | **Ruinas de Shinjuku** | Yuta Okkotsu | Llanuras, bosques y praderas |
-| 🆕 1.7 **Mansión del clan Zen'in** | Maki Zen'in despertada | Llanuras, praderas, bosques, cerezos, Bosque de Cedros y sabana |
+| **Mansión del clan Zen'in** | Maki Zen'in despertada | Llanuras, praderas, bosques, cerezos, Bosque de Cedros y sabana |
 
-- El altar solo despierta con un jugador de **Grado Especial** a 10 bloques o menos; a los demás les avisa de lo que les falta.
+- Un jugador de **Grado Especial** despierta al guardián con **clic derecho al altar**, cuando esté listo. A los demás les avisa de lo que les falta (una vez al entrar en su zona y otra al salir).
 - El **guardián** es el jefe con **×1,5 de vida y ×1,2 de daño**. Si no queda ningún jugador a 48 bloques durante 30 s, se retira.
 - Al vencerlo aparece un **cofre** junto al altar (pergaminos, una herramienta maldita, fragmentos cargados, gemas…; Gojo y Sukuna con extras) y el altar **descansa 7 días** de juego.
 
-**Aparición natural:** solo junto a jugadores de **Grado Especial** en el Overworld (cada minuto, 2 % por jugador). De día viene Gojo o Yuta (🆕 1.7: o Maki); de noche, Kenjaku, Toji, Geto o Sukuna. El mismo jugador no se encuentra otro hasta pasados 3 días de juego, y van a por él.
+**Aparición natural:** solo junto a jugadores de **Grado Especial** en el Overworld (cada minuto, 2 % por jugador). De día viene Gojo, Yuta o Maki; de noche, Kenjaku, Toji, Geto o Sukuna. El mismo jugador no se encuentra otro hasta pasados 3 días de juego, y van a por él.
 
-**Maki Zen'in despertada:** en la 1.6 solo sale con su huevo de aparición. 🆕 1.7: aparece sola **de día** (a veces en lugar de Gojo) y guarda la **Mansión del clan Zen'in** *(inventada)*: recinto amurallado con salón, patio de grava, estanque, campo de entrenamiento y el **almacén del clan** (cofre de herramientas malditas). Al vencer a su guardiana, un cofre lleno de armas Zen'in. Ver [Mundo](Mundo).
+**Maki Zen'in despertada** aparece sola **de día** (a veces en lugar de Gojo) y guarda la **Mansión del clan Zen'in** *(inventada)*: recinto amurallado con salón, patio de grava, estanque, campo de entrenamiento y el **almacén del clan** (cofre de herramientas malditas). Al vencer a su guardiana, un cofre lleno de armas Zen'in. Ver [Mundo](Mundo).
 
 ## Cómo pelean
 - **Tres fases:** la fase 2 empieza por debajo del 66 % de vida y la **fase final** por debajo del 33 %. En cada cambio recuperan toda la CE, se curan un poco y se quedan 1,5 s quietos e invulnerables.
@@ -34,13 +34,13 @@ Los **jefes** son los hechiceros más fuertes de la serie: usan las mismas técn
 |---|---|---|---|
 | **Satoru Gojo** | Ilimitado + Seis Ojos | Fase 1 con la venda; en la fase 2 se la quita (camiseta negra y pantalón gris, como contra Sukuna): sin Vacío Púrpura ni Vacío Infinito (salvo si abres un dominio). Fase final: **Vacío Púrpura al 200 %**. Tras su dominio o el Púrpura el Infinito cae unos segundos | **Seis Ojos** + **Venda de Gojo** |
 | **Ryomen Sukuna** | Santuario + Diez Sombras (en el cuerpo de Megumi) | Marca dónde estás y cae un rayo de **Kamutoke** 1 s después: muévete. Aprende el **Corte que Divide el Mundo** tras ver girar 2 veces la rueda de Mahoraga (o en la fase final). Fase 2: **forma Heian**. Cierra con **Fuga** | **Kamutoke** + 3-5 dedos + **Corazón del Rey de las Maldiciones** |
-| **Suguru Geto** | Espíritus Malditos | Pelea con la **Nube Juguetona**; fase 2 con el Desfile Nocturno. Fase final: **Uzumaki Máximo**, más fuerte cuantas más maldiciones le queden: mátalas antes | **Orbe de las Mil Maldiciones** 🆕 1.7 (antes «Orbe de Maldición de Geto») |
+| **Suguru Geto** | Espíritus Malditos | Pelea con la **Nube Juguetona**; fase 2 con el Desfile Nocturno. Fase final: **Uzumaki Máximo**, más fuerte cuantas más maldiciones le queden: mátalas antes | **Orbe de las Mil Maldiciones** (antes «Orbe de Maldición de Geto») |
 | **Kenjaku** | Espíritus Malditos + Antigravedad | Abre la fase 2 con **Profusión del Útero**: rompe su núcleo, ★ el Útero *(inventado)*, para derrumbarlo. También cierra con Uzumaki Máximo | **Reino Prisión** |
 | **Toji Fushiguro** | Ninguna (Restricción Celestial) | Sin CE: invisible al Sensing y los dominios no lo reconocen. Cambia a la **Lanza Invertida del Cielo** contra el Infinito. Fase 2: tira de quien vuela con la cadena. Contra un jugador de Diez Sombras, casi muerto, se rinde | **Lanza Invertida del Cielo** + **Gusano de Inventario** (con la Nube Juguetona y la Cadena Infinita dentro) |
 | **Yuta Okkotsu** | Copia | Fase 2: Rika completa 90 s (después queda agotado); copia la primera habilidad que te ve usar. Cierra con **Rayo de Amor Puro** | **Katana de Yuta** + **Anillo de Rika** |
 | **Maki Zen'in despertada** | Ninguna (Restricción Celestial) | Guarda tu daño en el **Hueso de Dragón** y lo suelta en una embestida anunciada. Fase 2: **Katana Partealmas**. Fase final, más rápida | **Hueso de Dragón**, **Katana Partealmas** y **Gafas de Maki** |
 
-🆕 1.7: **Toji y Maki** usan las nuevas Artes del cuerpo: lanzan una copia de su arma desde lejos (nunca a quemarropa), te atraviesan con Imágenes residuales, paran con Desvío y lanzan Golpes de viento. Desvían las flechas y, cuando Toji lleva la **Lanza Invertida**, a veces te devuelve tus esferas de técnica (Azul, Rojo…) con su técnica (más o menos la mitad de las veces, como mucho una cada 15 s).
+**Toji y Maki** usan las Artes del cuerpo: lanzan una copia de su arma desde lejos (nunca a quemarropa), te atraviesan con Imágenes residuales, paran con Desvío y lanzan Golpes de viento. Desvían las flechas y, cuando Toji lleva la **Lanza Invertida**, a veces te devuelve tus esferas de técnica (Azul, Rojo…) con su técnica (más o menos la mitad de las veces, como mucho una cada 15 s).
 
 Cuando Geto o Kenjaku mueren, sus maldiciones con técnica **escapan salvajes**.
 

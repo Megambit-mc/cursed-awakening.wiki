@@ -61,7 +61,7 @@ The **Veil** (G3, Barrier 10, 40 CE) **is not a domain**: a dome of black blocks
 
 Every technique has its own: see [Techniques](Techniques).
 
-## Curse domains 🆕 1.7
+## Curse domains
 Named Special Grade curses have **their own domain** *(original)*, decorated inside; the generic one keeps the **Cursed Womb**.
 | Domain | Curse | Inside |
 |---|---|---|

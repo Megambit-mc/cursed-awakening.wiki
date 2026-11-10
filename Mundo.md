@@ -1,6 +1,6 @@
-# Mundo: biomas y lugares malditos 🆕 1.7
+# Mundo: biomas y lugares malditos
 
-> **Llega con la 1.7 «The Cursed Update»** (en desarrollo). Los biomas y las estructuras **solo aparecen en chunks nuevos**: en un mundo viejo, explora zonas que no hayas visitado. Lo marcado *inventado* no sale en la serie.
+> Llegó con la 1.7 «The Cursed Update». Los biomas y las estructuras **solo aparecen en chunks nuevos**: en un mundo viejo, explora zonas que no hayas visitado. Lo marcado *inventado* no sale en la serie.
 
 Las maldiciones nacen del miedo de la gente, y cada bioma maldito es un miedo. En ellos nacen muchas más maldiciones (ver [Aparición](Aparicion)).
 
@@ -30,6 +30,8 @@ Casas de madera abandonadas, almacenes de piedra o santuarios del camino derruid
 | **Puente Yasohachi** | Sobre ríos | Lo guarda **Eso**, que trae a su hermano Kechizu |
 | **Reformatorio Eishū** | Tierra templada y Tierra Maldita | Filas de celdas iguales; lo guarda el **Útero Maldito de Eishū**: exorcízalo en 3 minutos o nace un **Portador del Dedo** de Grado Especial. **Dedo de Sukuna seguro** en el cofre |
 | **Altar de sellado** *(inventado)* | Tierra templada, Bosque de Cedros, Tierra Maldita | Un pilar envuelto en talismanes con un dedo de Sukuna arriba; alrededor se juntan maldiciones de Grado 3 y 2 |
+
+**Los guardianes** (Gashadokuro, Eso, la Maldición Gigante de Sugisawa, Tamamo-no-Mae…) solo aparecen si hay cerca un jugador de grado suficiente, igual que en la aparición normal: los de Grado 2 con un Grado 4 o más, los de Grado 1 con un Grado 3 o más y los de Grado Especial con un Grado 2 o más. Un novato puede explorar el santuario de un Grado Especial sin despertarlo.
 
 ## Lugares de Grado Especial
 | Lugar | Dónde | Qué hay |

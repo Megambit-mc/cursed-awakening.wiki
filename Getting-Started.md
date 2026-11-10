@@ -22,8 +22,8 @@ The first time you join a world, the mod rolls who you are. The chat sums it up 
 | **Normal Sorcerer** | 45% | Cursed energy (CE), every Art and an innate technique that awakens at **level 5** |
 | **Talented Sorcerer** | 20% | Better aptitudes; the technique awakens at **level 3** |
 | **Prodigy Sorcerer** | 10% | The best aptitudes; the technique awakens at **level 1** |
-| **Potential Vessel** | 20% | Born with no CE or technique (🆕 1.7: born with CE, no technique). Grows by receiving a **host spirit** (Sukuna, Ryu Ishigori, Uraume, the Angel, Yorozu, Uro, Kenjaku or Kashimo) that lends you its technique… and sometimes takes over |
-| **Heavenly Restriction** | 5% | Two kinds: **energy** (like Toji: no CE or technique, but a huge body, invisible to Sensing, and domain sure-hits don't recognize you; 🆕 1.7: reworked, see [Origins](Origins)) or **body** (like Mechamaru: a sorcerer with a frail body in exchange for much more CE and range) |
+| **Potential Vessel** | 20% | Born with cursed energy but no technique. Grows by receiving a **host spirit** (Sukuna, Ryu Ishigori, Uraume, the Angel, Yorozu, Uro, Kenjaku or Kashimo) that lends you its technique… and sometimes takes over |
+| **Heavenly Restriction** | 5% | Two kinds: **energy** (like Toji: no CE or technique, but a huge body, invisible to Sensing, and domain sure-hits don't recognize you; see [Origins](Origins)) or **body** (like Mechamaru: a sorcerer with a frail body in exchange for much more CE and range) |
 
 You can also be born with **traits** (Six Eyes, Electric Energy, Immense Reserve, a lineage like Gojo or Zen'in…) and a hidden **latent potential** that awakens later. A few are born as the **Curse** species.
 

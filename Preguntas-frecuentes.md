@@ -1,7 +1,7 @@
 # Preguntas frecuentes
 
 **¿Qué versión es la actual?**
-La **1.6.0 — The Arsenal Update** (6 nov 2026), en CurseForge (Modrinth sigue en revisión). La **1.7.0 — The Cursed Update** está en desarrollo. Ver [Versiones](Versiones).
+La **1.7.0 — The Cursed Update** (9 nov 2026), en CurseForge (Modrinth sigue en revisión). Ver [Versiones](Versiones).
 
 **¿Funciona en Forge o NeoForge?**
 No, solo en **Fabric** 1.21.1.
@@ -34,7 +34,7 @@ Sí. Lo ideal es que el modpack descargue el mod desde la página oficial de [Cu
 Solo para operadores, para probar y administrar: ver [Comandos](Comandos).
 
 **El juego se cerraba al entrar a un mundo (1.4 o 1.5).**
-Faltaba una librería dentro del mod. Actualiza a la 1.6.0.
+Faltaba una librería dentro del mod. Actualiza a la última versión.
 
 **Encontré un error. ¿Qué hago?**
 [Abre un issue](https://github.com/Megambit-mc/cursed-awakening/issues/new/choose) con la plantilla y adjunta `logs/latest.log`.

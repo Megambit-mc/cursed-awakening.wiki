@@ -22,8 +22,8 @@ La primera vez que entras a un mundo, el mod sortea quién eres. El chat te lo r
 | **Hechicero Normal** | 45 % | Energía maldita (CE), todas las Artes y una técnica innata que despierta al **nivel 5** |
 | **Hechicero Talentoso** | 20 % | Mejores aptitudes; la técnica despierta al **nivel 3** |
 | **Hechicero Prodigio** | 10 % | Las mejores aptitudes; la técnica despierta al **nivel 1** |
-| **Vasija Potencial** | 20 % | Nace sin CE ni técnica (🆕 1.7: nace con CE, sin técnica). Progresa recibiendo a un **espíritu anfitrión** (Sukuna, Ryu Ishigori, Uraume, el Ángel, Yorozu, Uro, Kenjaku o Kashimo) que le presta su técnica… y a veces toma el control |
-| **Restricción Celestial** | 5 % | Dos tipos: **de energía** (como Toji: sin CE ni técnica, pero un cuerpo enorme, invisible al Sensing y el golpe garantizado de los dominios no la reconoce; 🆕 1.7: rehecha, ver [Orígenes](Origenes)) o **de cuerpo** (como Mechamaru: un hechicero con el cuerpo frágil a cambio de mucha más CE y alcance) |
+| **Vasija Potencial** | 20 % | Nace con energía maldita pero sin técnica. Progresa recibiendo a un **espíritu anfitrión** (Sukuna, Ryu Ishigori, Uraume, el Ángel, Yorozu, Uro, Kenjaku o Kashimo) que le presta su técnica… y a veces toma el control |
+| **Restricción Celestial** | 5 % | Dos tipos: **de energía** (como Toji: sin CE ni técnica, pero un cuerpo enorme, invisible al Sensing y el golpe garantizado de los dominios no la reconoce; ver [Orígenes](Origenes)) o **de cuerpo** (como Mechamaru: un hechicero con el cuerpo frágil a cambio de mucha más CE y alcance) |
 
 Además puedes nacer con **rasgos** (Seis Ojos, Energía eléctrica, Reserva inmensa, un linaje como Gojo o Zenin…) y con un **potencial latente** oculto que despierta más adelante. Unos pocos nacen de especie **Maldición**.
 

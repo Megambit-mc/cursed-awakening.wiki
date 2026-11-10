@@ -1,6 +1,6 @@
-# World: Cursed Biomes and Places 🆕 1.7
+# World: Cursed Biomes and Places
 
-> **Coming in 1.7 "The Cursed Update"** (in development). Biomes and structures **only appear in new chunks**: in an old world, explore areas you haven't visited. Anything marked *original* isn't in the series.
+> Added in 1.7 "The Cursed Update". Biomes and structures **only appear in new chunks**: in an old world, explore areas you haven't visited. Anything marked *original* isn't in the series.
 
 Curses are born from human fear, and each cursed biome is a fear. Far more curses are born in them (see [Spawning](Spawning)).
 
@@ -30,6 +30,8 @@ Abandoned wooden houses, stone warehouses or ruined roadside shrines, with a **c
 | **Yasohachi Bridge** | Over rivers | Guarded by **Eso**, who brings his brother Kechizu |
 | **Eishu Reformatory** | Temperate land and Cursed Wasteland | Rows of identical cells; guarded by the **Eishu Cursed Womb**: exorcise it within 3 minutes or a Special Grade **Finger Bearer** hatches. **Guaranteed Sukuna's finger** in the chest |
 | **Sealing altar** *(original)* | Temperate land, Cedar Forest, Cursed Wasteland | A pillar wrapped in talismans with a Sukuna's finger on top; Grade 3–2 curses gather around it |
+
+**Guardians** (Gashadokuro, Eso, the Giant School Curse, Tamamo-no-Mae…) only appear when a player of a high enough grade is nearby, like natural spawns: Grade 2 ones with a Grade 4+ player, Grade 1 with Grade 3+ and Special Grade with Grade 2+. A newcomer can explore a Special Grade shrine without waking it.
 
 ## Special Grade places
 | Place | Where | What's there |

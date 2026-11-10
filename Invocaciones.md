@@ -4,7 +4,7 @@ Las **invocaciones** luchan a tu lado: los shikigamis de las **Diez Sombras**, R
 
 ## Reglas comunes
 - **Mantenimiento:** gastan CE por segundo mientras están fuera (hasta −50 % con Control). **Cuanto más tiempo fuera, más caro:** +50 % por minuto (a los 4 min, el triple). Guardarlas y sacarlas no reinicia el reloj salvo que pasen 1 min guardadas.
-- **Crecen contigo:** su vida sube con tu nivel y tu Control (hasta ×3) y sus golpes llevan parte de tu potencia de técnica. 🆕 1.7: las de mucha vida (más de 200: Mahoraga, Agito, Elefante, Rika, las maldiciones de Geto…) heredan menos dureza, así que una técnica fuerte las tumba en un par de golpes.
+- **Crecen contigo:** su vida sube con tu nivel y tu Control (hasta ×3) y sus golpes llevan parte de tu potencia de técnica. Las de mucha vida (más de 200: Mahoraga, Agito, Elefante, Rika, las maldiciones de Geto…) heredan menos dureza, así que una técnica fuerte las tumba en un par de golpes.
 - **Agotamiento:** las que sacaste antes **siguen fuera** cuando tu técnica se agota (por ejemplo al cerrar tu dominio); solo no puedes sacar más hasta que pase.
 - **Te siguen:** si se quedan atrás corren más; atascadas 3 s, vuelven a tu lado por la sombra. Se disipan si te alejas más de 64 bloques.
 - **El Infinito** para sus efectos físicos (lengua, sujetar, derribar, empujar…).
@@ -43,16 +43,16 @@ Sapo, Buey, Ciervo, Tigre, Elefante, Gran Serpiente y Mahoraga hay que **domarlo
 - Desde la 1.6: no agota tu técnica, es más rápido, **rompe bloques** de camino a su objetivo, hereda las adaptaciones de tu Rueda y, adaptado del todo a un dominio enemigo, **lo rompe**.
 - **Domado** es un interruptor: lucha mientras pagues su mantenimiento (30 CE/s, el más caro de la técnica). Úsalo otra vez para devolverlo a la sombra.
 - **Ritual abierto:** ataca a todo lo cercano y cualquiera puede ayudar. Su poder es el 70 % del tuyo, como mínimo uno muy alto: casi imposible antes de Grado Especial.
-- 🆕 1.7: adaptado del todo a una técnica, solo recibe su daño reducido, **sin sus efectos** (ni la atracción del Azul ni el empuje del Rojo).
+- Adaptado del todo a una técnica, solo recibe su daño reducido, **sin sus efectos** (ni la atracción del Azul ni el empuje del Rojo).
 
 **Rueda de Mahoraga** (manifestación parcial, GE·M9, 60 CE + 10 CE/s): flota sobre tu cabeza; cada 8 de daño de un tipo, −15 % (máx. 3 giros, −45 %). No sirve contra el golpe garantizado y se olvida al apagarla. No se puede usar con Mahoraga fuera.
-- 🆕 1.7: se adapta al Infinito: cada golpe que el Infinito para la hace girar; con 3 giros tus golpes, técnicas y efectos lo atraviesan. Con 3 giros contra una técnica, también eres inmune a sus efectos.
+- Se adapta al Infinito: cada golpe que el Infinito para la hace girar; con 3 giros tus golpes, técnicas y efectos lo atraviesan. Con 3 giros contra una técnica, también eres inmune a sus efectos.
 
 ## Otras invocaciones
 | Invocación | Técnica | Notas |
 |---|---|---|
-| **Rika** | Copia | Fase 1: sin límite ni mantenimiento, pero **salvaje** (ataca lo que tenga cerca). Fase 2: 5 min y almacén de CE. 🆕 1.7: en fase 2 solo ataca a quien ataca o amenaza a Yuta y a las maldiciones cercanas |
-| **Maldiciones de Geto** | Espíritus Malditos | Absorbes maldiciones debilitadas y las sacas con Liberar. 🆕 1.7: almacén y maldiciones fuera sin límite, crecen con tu poder, Liberar agachado saca una tanda y una cercana te cubre el 40 % de cada golpe. Absorber mirando a una tuya la devuelve al almacén (agachado, todas); el menú (agachado + Absorber sin maldiciones fuera) elige Uzumaki con las débiles o las fuertes y tiene «Retirar todas» |
+| **Rika** | Copia | Fase 1: sin límite ni mantenimiento, pero **salvaje** (ataca lo que tenga cerca). Fase 2: 5 min y almacén de CE. En fase 2 solo ataca a quien ataca o amenaza a Yuta y a las maldiciones cercanas |
+| **Maldiciones de Geto** | Espíritus Malditos | Absorbes maldiciones debilitadas y las sacas con Liberar. Almacén y maldiciones fuera sin límite, crecen con tu poder, Liberar agachado saca una tanda y una cercana te cubre el 40 % de cada golpe. Absorber mirando a una tuya la devuelve al almacén (agachado, todas); el menú (agachado + Absorber sin maldiciones fuera) elige Uzumaki con las débiles o las fuertes y tiene «Retirar todas» |
 | **Títeres** | Manipulación de Cadáveres | Ver [Títeres](Titeres) |
 | **Ryu** | Bestias Auspiciosas | Se queda como shikigami |
 | **Cuervos** | Manipulación de Cuervos | Tres cuervos que se lanzan contra tu enemigo |

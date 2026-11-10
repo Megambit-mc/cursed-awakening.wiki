@@ -2,19 +2,18 @@
 
 | Version | Status | Date |
 |---|---|---|
-| **1.7.0 — The Cursed Update** | 🛠️ **In development** | — |
-| **1.6.0 — The Arsenal Update** | ✅ **Released** (the one you download) | Nov 6, 2026 |
+| **1.7.0 — The Cursed Update** | ✅ **Released** (the one you download) | Nov 9, 2026 |
+| 1.6.0 — The Arsenal Update | Previous | Nov 6, 2026 |
 | 1.5.0 — The Awakening Update | Previous | Nov 2, 2026 |
+| 1.7.1 — The Bestiary Update | 📋 In design: more curses and behaviours | — |
 | 1.8 | 📋 Planned: missions, story and factions | — |
 
 **Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). The [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page is **under review**: until it's approved it says "Project not found". The full list of changes is in the [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) and what's left, in the [milestones](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
-> In this wiki, anything marked **🆕 1.7** isn't in the released version yet: it comes with 1.7.
-
 > **If you played 1.4 or 1.5:** the game crashed when joining a world because a library was missing from the mod. It's fixed since 1.6.0.
 
-## 1.7.0 — The Cursed Update (in development)
-More curses, more world and more for Cursed Spirit Manipulation. What's done so far, subject to change:
+## 1.7.0 — The Cursed Update (released Nov 9)
+More curses, more world and more for Cursed Spirit Manipulation:
 - **[Curse gestation](Gestation):** the Exorcism Record (K → Record tab), Cursed Residue, CE Tanks that work as a group, the Gestation Altar, the Curse Orb and the **companion curse**.
 - **[Curse domains](Domains):** the Smallpox Deity, Kurourushi, Tamamo-no-Mae, Akuro-o and Ganesha open their own domain, decorated inside.
 - **[World](World):** six **cursed biomes**, nests with a Residue Core, Sugisawa High School, Yasohachi Bridge, Eishu Reformatory, cemeteries, hospitals, the Nine Foxes Shrine and the **disaster curses' lairs**.
@@ -24,6 +23,8 @@ More curses, more world and more for Cursed Spirit Manipulation. What's done so 
 - **Vessels are born with cursed energy** and host relics are all equally likely.
 - **[Curses](Curses):** four missing ones from the series (Eishu Cursed Womb, Ubusunagami, Geto's Semi-Grade 1 Curse and the Head Necklace Curse), the Finger Bearer becomes Special Grade, **swarms that grow with your grade** and new looks for many.
 - **Overwhelming power:** two grades above, you exorcise weak curses in one blow.
+- **Easier first minutes:** Grade 4 and 3 curses without toughness, with ranged attacks at most every 10 s; flying ones stay close to the ground (unless they're reaching you).
+- **Guardians by grade:** structure guardians only appear with a player of a high enough grade nearby, and a boss structure's guardian wakes with a **right-click on the altar**.
 - **A stronger Geto:** no limit on storage or curses out, and they grow with him; batches with Shift + Release; a curse shield; he swallows Curse Orbs. His relic is renamed **Orb of a Thousand Curses**.
 - **Balance:** summons with a lot of health (Mahoraga, Agito, Rika, Geto's curses…) are no longer nearly indestructible; Mahoraga's Wheel adapts to Infinity; Mahito's 0.2-second domain has its own cooldown.
 - **Fixes:** weapons held the wrong way (Mei Mei's axe, the Black Sword, the Split Soul Katana in the off hand, Mai's revolver icon), fewer Spanish texts with the game in English, less chat spam when joining a world, big curses no longer vanish at the edge of the screen and the screen no longer stretches when moving very fast.

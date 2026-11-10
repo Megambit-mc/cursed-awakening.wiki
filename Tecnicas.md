@@ -34,7 +34,7 @@ Algunas habilidades hacen otra cosa si las usas **con Mayús (Shift) pulsado**, 
 - **Diez Sombras:** Mayús + tu shikigami base saca su **fusión** (Perros Divinos → Totalidad, Sapo → Sapo Alado, Nue → Nue Gigante, Funeral del Tigre o Ciervo Redondo → Agito).
 - **Santuario:** agachado, **Partir** corta en área; con Mayús, el **Santuario Malévolo** sale abierto (Barrera 60).
 - **Ilimitado:** con Mayús, **Vacío Infinito** de 0,2 s.
-- **Mutación Pasiva:** brazo maza, encogerse y dominio de 0,2 s (🆕 1.7: con su propio enfriamiento de 60 s, la mitad de costo y 5 s de técnica agotada).
+- **Mutación Pasiva:** brazo maza, encogerse y dominio de 0,2 s (con su propio enfriamiento de 60 s, la mitad de costo y 5 s de técnica agotada).
 - **Construcción:** Metal Líquido en **chorro** *(inventado)*.
 - **Mareas del Desastre:** con el dominio desplegado, te teletransportas donde miras.
 - **Mega Mechamaru** pilotado: Mayús + tecla dispara el Cañón Definitivo.

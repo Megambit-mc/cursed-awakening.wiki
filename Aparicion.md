@@ -1,20 +1,20 @@
 # Aparición: cuándo y dónde sale cada cosa
 
-Cómo aparecen las maldiciones, los hechiceros NPC, las catástrofes y los jefes. Lo marcado **🆕 1.7** llega con la 1.7 (en desarrollo).
+Cómo aparecen las maldiciones, los hechiceros NPC, las catástrofes y los jefes.
 
 ## Maldiciones
 Nacen como cualquier monstruo del Overworld (comparten el límite de monstruos del juego). Cada intento pasa estos filtros:
 1. **Nunca en Pacífico.**
 2. **Su sitio:** algunas solo junto al agua o dentro de ella, de noche, bajo techo (cuevas, bosques cerrados, casas) o a cielo abierto. La mayoría, en cualquier sitio.
-3. **Luz:** a oscuras o de noche, siempre. De día, mucho menos: las de Grado 4 y 3 un 25 % de las veces (🆕 1.7; antes 12 %) y las demás un 12 %.
+3. **Luz:** a oscuras o de noche, siempre. De día, mucho menos: las de Grado 4 y 3 un 25 % de las veces y las demás un 12 %.
 4. **Tu grado:** las de Grado 4 y 3 salen siempre; las de **Grado 2**, si hay cerca (64 bloques) un hechicero de Grado 4 o más; las de **Grado 1**, de Grado 3 o más; las de **Grado Especial**, de Grado 2 o más. Un novato no se encuentra un Gashadokuro.
-5. **Límite por zona:** no nacen si ya hay muchas maldiciones a 48 bloques: 8 de día y 20 de noche (🆕 1.7; antes 5 y 16).
+5. **Límite por zona:** no nacen si ya hay muchas maldiciones a 48 bloques: 8 de día y 20 de noche.
 
-**🆕 1.7: más maldiciones pequeñas.** Las de Grado 4 y 3 salen un 50 % más a menudo en todo el mundo, y las que van en **manada** (Cabeza de Mosca, Polilla, Rastrera, Cucaracha, el espíritu de Grado 4) a veces nacen con **un nido entero** de su especie alrededor (2-4 más).
+**Más maldiciones pequeñas.** Las de Grado 4 y 3 salen un 50 % más a menudo en todo el mundo, y las que van en **manada** (Cabeza de Mosca, Polilla, Rastrera, Cucaracha, el espíritu de Grado 4) a veces nacen con **un nido entero** de su especie alrededor (2-4 más).
 
 **Grupos:** algunas nacen juntas, y las de manada llaman a las suyas cuando te encuentran o las hieres.
 
-**🆕 1.7: los enjambres crecen con tu grado.** Cabeza de Mosca, Polilla, Rastrera, Cucaracha, Calamar, Ciempiés, el espíritu de Grado 4 y Ojo Flotante nacen en grupos según el grado del hechicero más cercano:
+**Los enjambres crecen con tu grado.** Cabeza de Mosca, Polilla, Rastrera, Cucaracha, Calamar, Ciempiés, el espíritu de Grado 4 y Ojo Flotante nacen en grupos según el grado del hechicero más cercano:
 | Tu grado | Cabezas de Mosca y Polillas | Las demás |
 |---|---|---|
 | Sin grado o Grado 4 | 1-3 | 1-2 |
@@ -25,7 +25,7 @@ Nacen como cualquier monstruo del Overworld (comparten el límite de monstruos d
 
 Como mucho 16 por grupo (12 las que vuelan). Las que se suman por tu grado dan **la mitad de EXP** y **no sueltan Residuo maldito**.
 
-**🆕 1.7: biomas malditos.** En los seis biomas nuevos nacen muchas más (el doble pueden juntarse a la vez):
+**Biomas malditos.** En los seis biomas nuevos nacen muchas más (el doble pueden juntarse a la vez):
 | Bioma | Qué nace más |
 |---|---|
 | **Tierra Maldita** | **Todas, el triple y también de día**; sobre todo Rastreras, Ojos Flotantes, Bocas, Ahorcados, Muchos Brazos y Gashadokuro |
@@ -37,7 +37,7 @@ Como mucho 16 por grupo (12 las que vuelan). Las que se suman por tu grado dan *
 
 Lo que necesita cada una (de noche, en el agua, tu grado) sigue mandando: las Polillas del Bosque de Cedros solo salen de noche y Tamamo-no-Mae solo con un hechicero de Grado 2 cerca. Ver [Mundo](Mundo).
 
-🆕 1.7: también nacen solas las nuevas de Grado 1 (Ubusunagami, la Semigrado 1 de Geto y la del Collar de Cabezas) y el **Portador del Dedo**, ahora de Grado Especial.
+También nacen solas las de Grado 1 Ubusunagami, la Semigrado 1 de Geto y la del Collar de Cabezas, y el **Portador del Dedo**, de Grado Especial.
 
 **No aparecen solas:** el Útero Maldito de Eishū (solo en el Reformatorio), las catástrofes (abajo), las que invocan otras (las cucarachas de Kurourushi), las maldiciones de Geto y la acompañante de la [gestación](Gestacion).
 
@@ -52,10 +52,10 @@ Lo que necesita cada una (de noche, en el agua, tu grado) sigue mandando: las Po
 No nacen al azar: **despiertan en su sitio** cuando se acerca un jugador de **Grado 2 o más** (a 24 bloques), a los pocos segundos de llegar. Cada sitio no vuelve a despertar la suya en **5 días de juego**.
 | Catástrofe | Sus sitios |
 |---|---|
-| **Jogo** | Portales en ruinas (también en el Nether) · 🆕 1.7 su **cráter** en las Laderas Volcánicas |
-| **Hanami** | Templos de la jungla · 🆕 1.7 su **árbol hueco** en el Bosque Primigenio |
-| **Mahito** | Cabañas de bruja, de noche · 🆕 1.7 sus **alcantarillas**, a cualquier hora |
-| **Dagon** | Océanos cálidos (si estás en el agua o en barca, poco probable) · 🆕 1.7 su **ruina sumergida** en el Arrecife del Desastre |
+| **Jogo** | Portales en ruinas (también en el Nether) · su **cráter** en las Laderas Volcánicas |
+| **Hanami** | Templos de la jungla · su **árbol hueco** en el Bosque Primigenio |
+| **Mahito** | Cabañas de bruja, de noche · sus **alcantarillas**, a cualquier hora |
+| **Dagon** | Océanos cálidos (si estás en el agua o en barca, poco probable) · su **ruina sumergida** en el Arrecife del Desastre |
 
 Al despertar avisan a los jugadores cercanos y **vigilan su sitio** (no se alejan más de 28 bloques). Dagon nace como **capullo** y Mahito trae 8 humanos transfigurados.
 
@@ -65,8 +65,8 @@ Solo existen para el **Grado Especial**. Hay dos formas de encontrarlos:
 
   | De día | De noche |
   |---|---|
-  | Yuta (35 %), 🆕 1.7 Maki (16 %), Gojo (el resto) | Kenjaku (25 %), Toji (11 %), Geto (32 %), Sukuna (32 %) |
-- **Guardianes:** cada jefe tiene su estructura con un **Altar del jefe**. Un jugador de Grado Especial a 10 bloques despierta a su guardián, más fuerte. Ver [Jefes](Jefes).
+  | Yuta (35 %), Maki (16 %), Gojo (el resto) | Kenjaku (25 %), Toji (11 %), Geto (32 %), Sukuna (32 %) |
+- **Guardianes:** cada jefe tiene su estructura con un **Altar del jefe**. Un jugador de Grado Especial lo despierta con **clic derecho al altar** y sale su guardián, más fuerte. Ver [Jefes](Jefes).
 
 ## Para servidores
 Todo esto se ajusta en `config/jjk.json` (secciones `Spirits`, `Sorcerer`, `Catastrophe` y `Boss`): probabilidades, distancias, topes y apagar la aparición natural de hechiceros, catástrofes o jefes. Ver [Guía para servidores](Guia-para-servidores).

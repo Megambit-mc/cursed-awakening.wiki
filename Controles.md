@@ -34,7 +34,7 @@ Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **G
 |---|---|
 | **Stats** | Tus 9 stats con el botón **+** (Shift = 5, Ctrl = 10), qué da cada punto y el daño de tu puño |
 | **Cacería** | Requisitos para el siguiente grado, tus muertes y la misión actual |
-| **Registro** 🆕 1.7 | Tu Registro de exorcismos: las maldiciones por grado y cuáles puedes gestar ([Gestación](Gestacion)) |
+| **Registro** | Tu Registro de exorcismos: las maldiciones por grado y cuáles puedes gestar ([Gestación](Gestacion)) |
 | **Técnica** | Tu Maestría y cada habilidad con sus cifras, requisitos y cómo mejora |
 | **Artes** | Todas las Artes Jujutsu con su estado |
 | **Votos** | Sellar y romper Votos Vinculantes |

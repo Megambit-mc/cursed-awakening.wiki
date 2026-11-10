@@ -1,6 +1,6 @@
-# Gestación de maldiciones 🆕 1.7
+# Gestación de maldiciones
 
-> **Llega con la 1.7 «The Cursed Update»** (en desarrollo). Todo el sistema es *inventado*: no sale en la serie.
+> Llegó con la 1.7 «The Cursed Update». Todo el sistema es *inventado*: no sale en la serie.
 
 Cualquier hechicero, **aunque no tenga técnica**, puede criar una maldición pequeña de un tipo que ya haya exorcizado. La alimentas con energía maldita guardada en **Tanques de CE**, residuos y tiempo; nace dentro de un **Orbe de Maldición** que, al romperlo, te da una **maldición acompañante**.
 

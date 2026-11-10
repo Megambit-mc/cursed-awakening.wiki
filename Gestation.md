@@ -1,6 +1,6 @@
-# Curse Gestation 🆕 1.7
+# Curse Gestation
 
-> **Coming in 1.7 "The Cursed Update"** (in development). The whole system is *original*: it isn't in the series.
+> Added in 1.7 "The Cursed Update". The whole system is *original*: it isn't in the series.
 
 Any sorcerer, **even without a technique**, can grow a small curse of a type they've already exorcised. You feed it with cursed energy stored in **CE Tanks**, residue and time; it's born inside a **Curse Orb** that, when you break it, gives you a **companion curse**.
 

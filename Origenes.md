@@ -8,7 +8,7 @@ Al entrar por primera vez el mod tira tu **nacimiento**: qué eres, qué genéti
 | **Hechicero Normal** | 45 % | 1 aptitud A (y una C), 20 puntos de nacimiento, técnica en el nivel 5 |
 | **Hechicero Talentoso** | 20 % | 1 S y 2 A (y una C), 30 puntos, técnica en el nivel 3 |
 | **Hechicero Prodigio** | 10 % | 2 S y 2 A (y una C), 40 puntos, técnica en el nivel 1 |
-| **Vasija Potencial** | 20 % | Sin CE ni técnica; progresa recibiendo a un espíritu anfitrión |
+| **Vasija Potencial** | 20 % | Con energía maldita pero sin técnica; progresa recibiendo a un espíritu anfitrión |
 | **Restricción Celestial** | 5 % | De **energía** (70 %) o de **cuerpo** (30 %) |
 
 Los **puntos de nacimiento** los repartes tú en **K → Stats**. Las **aptitudes** (S, A, B, C) cambian lo que rinde cada punto: ver [Progresión](Progresion). La CE inicial va de 200 a 300.
@@ -16,26 +16,26 @@ Los **puntos de nacimiento** los repartes tú en **K → Stats**. Las **aptitude
 ## Restricción Celestial
 | | De energía (como Toji) | De cuerpo (como Mechamaru) |
 |---|---|---|
-| **Energía** | **Ninguna**: sin técnica, RCT ni Sensing | Es un Hechicero Talentoso (técnica en el nivel 3) con CE máxima ×1,5 |
-| **Cuerpo** | 60 puntos en Físico (Físico S, Reforzamiento A); las herramientas malditas pegan mucho más | Frágil: −40 % de vida máxima y −15 % de velocidad |
+| **Energía** | **Ninguna**: sin técnica ni RCT; percibe con sus sentidos (X) | Es un Hechicero Talentoso (técnica en el nivel 3) con CE máxima ×1,5 |
+| **Cuerpo** | 30 de Físico al nacer, que sube solo hasta 300 (abajo); las herramientas malditas pegan mucho más | Frágil: −40 % de vida máxima y −15 % de velocidad |
 | **A cambio** | Invisible al Sensing y a los Seis Ojos; **el golpe garantizado de los dominios no la reconoce**; Artes del cuerpo gratis | Output, Producción y Control S; Barrera, Sensing y RCT A; área y alcance de las técnicas ×1,25 |
 
 Las **Artes del cuerpo** están en [Artes Jujutsu](Artes-Jujutsu). La **Funda de herramientas** tiene más huecos para ella ([Objetos](Objetos)).
 
-### 🆕 1.7: la Restricción de energía, rehecha
-- **Cuerpo celestial** *(inventado)*: siempre, sin CE, tienes lo que el Reforzamiento le da a un hechicero (velocidad, daño, salto y defensa), y sube con tu **Físico**.
-- **Solo Físico, y sube solo:** +2 por nivel y +3 por ascenso de grado, sin repartir puntos; llega hasta **300** (el resto de stats, la Suerte incluida, quedan bloqueadas; los pergaminos y reliquias de stat te dan Físico).
+### La Restricción de energía en detalle
+- **Cuerpo celestial** *(inventado)*: siempre, sin CE, tienes lo que el Reforzamiento le da a un hechicero (velocidad, daño, salto y defensa). Sube con tu **Físico** y crece con tu **grado** (×0,4 sin grado … ×1,2 en Grado Especial).
+- **Solo Físico, y sube solo:** naces con 30, +2 por nivel y +3 por ascenso de grado, sin repartir puntos; llega hasta **300** (el resto de stats, la Suerte incluida, quedan bloqueadas; los pergaminos y reliquias de stat te dan Físico).
 - **Tu cuerpo** se regenera (sin RCT), resiste los efectos dañinos y el empuje, y **no recibe daño por caída**.
 - **Sentidos (X):** hueles y oyes lo que te rodea sin CE, a través de paredes: las personas en blanco, todo lo demás en rojo ([Percepción](Percepcion)).
 - **Cruzas los Velos** (las barreras de dominio no).
 - Tu **Poder** (lo que cuenta para la dureza y la ventaja de grado) es el de un hechicero equilibrado de tu nivel, no tu Físico.
 - No puedes tener rasgos innatos ni ser especie Maldición (el objeto Seis Ojos no se abre contigo).
-- 7 **Artes del cuerpo** nuevas y fuera *Sentidos agudos*: ver [Artes Jujutsu](Artes-Jujutsu).
+- Sus **Artes del cuerpo**: ver [Artes Jujutsu](Artes-Jujutsu).
 
 ## Vasija Potencial
-Naces sin energía (30 puntos en Físico). Recibes **un solo** espíritu anfitrión, que te despierta la energía maldita y te presta su técnica.
+Recibes **un solo** espíritu anfitrión, que te presta su técnica.
 
-🆕 1.7: la Vasija **nace con energía maldita** (como un hechicero Normal) pero sin técnica: puedes usar el Reforzamiento, el Sensing, la Guardia y las Artes desde el principio mientras buscas anfitrión. Tu CE base pasa a ser la mayor entre la tuya y la de tu anfitrión, y el Sello de Separación te deja con tu propia energía. Tu rasgo latente despierta al recibir al anfitrión.
+La Vasija **nace con energía maldita** (como un hechicero Normal) pero sin técnica: puedes usar el Reforzamiento, el Sensing, la Guardia y las Artes desde el principio mientras buscas anfitrión. Tu CE base pasa a ser la mayor entre la tuya y la de tu anfitrión, y el Sello de Separación te deja con tu propia energía. Tu rasgo latente despierta al recibir al anfitrión.
 
 | Anfitrión | Reliquia | Técnica | Cómo progresa |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Naces sin energía (30 puntos en Físico). Recibes **un solo** espíritu anfitri
 | **Kenjaku** *(inventado como anfitrión)* | Cerebro de Kenjaku *(inventado)* | Espíritus Malditos + Antigravedad | Por Grado y Maestría |
 
 - Las reliquias se usan **manteniendo clic derecho 2 s**, solo siendo Vasija sin anfitrión (el dedo se come). Si comes un dedo sin ser su Vasija pierdes el 60 % de la vida máxima.
-- **Dónde:** dedos en el Portador del Dedo (50 %), maldiciones de Grado Especial (10 %), catástrofes y cofres de estructuras. Peine y demás reliquias en cofres, maldiciones de Grado Especial (3 %) y catástrofes (20 %). El Cerebro de Kenjaku, solo en el cofre de su guardián. 🆕 1.7: donde salen reliquias al azar, todas (dedo, peine y las demás) tienen la misma probabilidad, y el cofre de la azotea de la **Escuela Sugisawa** siempre tiene un dedo ([Mundo](Mundo)).
+- **Dónde:** dedos en el Portador del Dedo (50 %), maldiciones de Grado Especial (10 %), catástrofes y cofres de estructuras. Peine y demás reliquias en cofres, maldiciones de Grado Especial (3 %) y catástrofes (20 %). El Cerebro de Kenjaku, solo en el cofre de su guardián. Donde salen reliquias al azar, todas (dedo, peine y las demás) tienen la misma probabilidad, y el cofre de la azotea de la **Escuela Sugisawa** siempre tiene un dedo ([Mundo](Mundo)).
 - **Toma de control:** tras cada ★ Técnica Máxima o ◆ Dominio el espíritu manda 10 s (4 s con Control 100) y ataca solo, aliados incluidos. El voto **Pacto con el anfitrión** lo cambia ([Votos](Votos)).
 - **Sello de Separación** *(inventado)*: arranca al espíritu (mantener clic derecho 3 s). Pierdes su técnica y tu energía, conservas nivel y stats, y puedes recibir a otro. Sale en los cofres de los guardianes.
 

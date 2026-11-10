@@ -12,15 +12,15 @@
 | **Womb Laboratory** | Kenjaku | Buried underground; a hut on the surface leads down to it |
 | **Zen'in Dojo** | Toji Fushiguro | Plains and savannas |
 | **Shinjuku Ruins** | Yuta Okkotsu | Plains, forests and meadows |
-| 🆕 1.7 **Zen'in Clan Estate** | Awakened Maki Zen'in | Plains, meadows, forests, cherry groves, Cedar Forest and savanna |
+| **Zen'in Clan Estate** | Awakened Maki Zen'in | Plains, meadows, forests, cherry groves, Cedar Forest and savanna |
 
-- The altar only wakes up for a **Special Grade** player within 10 blocks; it tells everyone else what they're missing.
+- A **Special Grade** player wakes the guardian by **right-clicking the altar**, when ready. Everyone else is told what they're missing (once when entering its area and once when leaving).
 - The **Guardian** is the boss with **×1.5 health and ×1.2 damage**. If no player stays within 48 blocks for 30 s, it withdraws.
 - Beat it and a **chest** appears next to the altar (scrolls, a cursed tool, charged fragments, gems…; Gojo and Sukuna with extras) and the altar **rests for 7** in-game days.
 
-**Natural spawns:** only near **Special Grade** players in the Overworld (every minute, 2% per player). By day Gojo or Yuta comes (🆕 1.7: or Maki); by night, Kenjaku, Toji, Geto or Sukuna. The same player won't meet another one for 3 in-game days, and they come for that player.
+**Natural spawns:** only near **Special Grade** players in the Overworld (every minute, 2% per player). By day Gojo, Yuta or Maki comes; by night, Kenjaku, Toji, Geto or Sukuna. The same player won't meet another one for 3 in-game days, and they come for that player.
 
-**Awakened Maki Zen'in:** in 1.6 she only comes from her spawn egg. 🆕 1.7: she appears on her own **during the day** (sometimes instead of Gojo) and guards the **Zen'in Clan Estate** *(original)*: a walled compound with a main hall, a gravel courtyard, a pond, a training ground and the **clan armory** (a chest of cursed tools). Beating her guardian gives a chest full of Zen'in weapons. See [World](World).
+**Awakened Maki Zen'in** appears on her own **during the day** (sometimes instead of Gojo) and guards the **Zen'in Clan Estate** *(original)*: a walled compound with a main hall, a gravel courtyard, a pond, a training ground and the **clan armory** (a chest of cursed tools). Beating her guardian gives a chest full of Zen'in weapons. See [World](World).
 
 ## How they fight
 - **Three phases:** phase 2 starts below 66% health and the **final phase** below 33%. At each change they refill all their CE, heal a little and stay still and invulnerable for 1.5 s.
@@ -34,13 +34,13 @@
 |---|---|---|---|
 | **Satoru Gojo** | Limitless + Six Eyes | Phase 1 blindfolded; in phase 2 he takes it off (black T-shirt and grey trousers, as against Sukuna): no Hollow Purple or Unlimited Void (unless you open a domain). Final phase: **Hollow Purple at 200%**. After his domain or the Purple, his Infinity drops for a few seconds | **Six Eyes** + **Gojo's Blindfold** |
 | **Ryomen Sukuna** | Shrine + Ten Shadows (in Megumi's body) | Marks where you stand and **Kamutoke** lightning strikes it 1 s later: move. Learns the **World-Cutting Slash** after seeing Mahoraga's wheel turn twice (or in the final phase). Phase 2: **Heian form**. Finishes with **Fuga** | **Kamutoke** + 3–5 fingers + **Heart of the King of Curses** |
-| **Suguru Geto** | Cursed Spirit Manipulation | Fights with the **Playful Cloud**; phase 2 with the Night Parade. Final phase: **Maximum: Uzumaki**, stronger the more curses he has left: kill them first | **Orb of a Thousand Curses** 🆕 1.7 (formerly "Geto's Curse Orb") |
+| **Suguru Geto** | Cursed Spirit Manipulation | Fights with the **Playful Cloud**; phase 2 with the Night Parade. Final phase: **Maximum: Uzumaki**, stronger the more curses he has left: kill them first | **Orb of a Thousand Curses** (formerly "Geto's Curse Orb") |
 | **Kenjaku** | Cursed spirits + Anti-Gravity | Opens phase 2 with **Womb Profusion**: break its core, ★ the Womb *(original)*, to bring it down. Also finishes with Maximum: Uzumaki | **Prison Realm** |
 | **Toji Fushiguro** | None (Heavenly Restriction) | No CE: invisible to Sensing and domains don't recognise him. Switches to the **Inverted Spear of Heaven** against Infinity. Phase 2: yanks down flyers with his chain. Against a Ten Shadows player, nearly dead, he ends it himself | **Inverted Spear of Heaven** + **Inventory Worm** (with the Playful Cloud and Infinite Chain inside) |
 | **Yuta Okkotsu** | Copy | Phase 2: full Rika for 90 s (then he's exhausted); copies the first ability he sees you use. Finishes with **Pure Love Beam** | **Yuta's katana** + **Rika's Ring** |
 | **Awakened Maki Zen'in** | None (Heavenly Restriction) | Stores your damage in the **Dragon-Bone** and releases it in an announced charge. Phase 2: **Split Soul Katana**. Final phase, faster | **Dragon-Bone**, **Split Soul Katana** and **Maki's Glasses** |
 
-🆕 1.7: **Toji and Maki** use the new Body Arts: they throw a copy of their weapon from range (never point-blank), dash through you with Afterimages, parry with Deflect and fire Wind Strikes. They deflect arrows and, when Toji holds the **Inverted Spear**, he sometimes sends your technique orbs (Blue, Red…) back at you with their technique (about half the time, at most once every 15 s).
+**Toji and Maki** use the Body Arts: they throw a copy of their weapon from range (never point-blank), dash through you with Afterimages, parry with Deflect and fire Wind Strikes. They deflect arrows and, when Toji holds the **Inverted Spear**, he sometimes sends your technique orbs (Blue, Red…) back at you with their technique (about half the time, at most once every 15 s).
 
 When Geto or Kenjaku die, their curses with techniques **escape into the wild**.
 

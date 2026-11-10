@@ -61,7 +61,7 @@ El **Velo** (G3, Barrera 10, 40 CE) **no es un dominio**: una cúpula de bloques
 
 Cada técnica tiene el suyo: ver [Técnicas](Tecnicas).
 
-## Dominios de maldiciones 🆕 1.7
+## Dominios de maldiciones
 Las maldiciones de Grado Especial con nombre tienen **su propio dominio** *(inventados)*, con decorado propio dentro; la genérica sigue con el **Vientre Maldito**.
 | Dominio | Maldición | Dentro |
 |---|---|---|

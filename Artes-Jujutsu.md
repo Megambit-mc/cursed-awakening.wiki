@@ -59,9 +59,8 @@ Sin CE, la Restricción Celestial de energía tiene sus propias Artes, gratis:
 |---|---|---|
 | **Esquiva sobrehumana** | G4 | Salto rápido hacia delante (agachado, atrás) con un instante de invulnerabilidad. 3 s |
 | **Golpe de cuerpo entero** | G3 | Tu siguiente golpe pega mucho más y lanza lejos. 10 s |
-| **Sentidos agudos** | G2 | Brillan 10 s las presencias hostiles a 24 bloques. 30 s (🆕 1.7: se quita; la Restricción usa sus sentidos con X) |
 
-🆕 1.7: siete Artes del cuerpo nuevas, todas sin CE. La Esquiva sobrehumana llega más lejos cuanto más Físico tienes.
+Más Artes del cuerpo, todas sin CE (la Restricción percibe con sus sentidos, con X: ver [Percepción](Percepcion)). La Esquiva sobrehumana llega más lejos cuanto más Físico tienes.
 | Arte | Pide | Qué hace |
 |---|---|---|
 | **Sin presencia** (pasiva) | G4 | Agachado y quieto 2 s, los enemigos que te perseguían te pierden; tu primer golpe desde ahí hace el doble |

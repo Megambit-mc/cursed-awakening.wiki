@@ -84,7 +84,7 @@ Every command in the mod starts with **`/ce`** and is **for operators only** (pe
 
 **Traits:** `six_eyes`, `electric` (Electric Energy), `rough` (Rough Energy), `great_output`, `immense_reserve`, `lineage_gojo`, `lineage_zenin`, `lineage_inumaki`, `lineage_kamo`.
 
-## Exorcism Record 🆕 1.7
+## Exorcism Record
 | Command | What it does |
 |---|---|
 | `/ce exorcism` | Shows your Exorcism Record |

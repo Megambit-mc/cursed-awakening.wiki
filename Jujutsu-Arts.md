@@ -59,9 +59,8 @@ With no CE, energy Heavenly Restriction has its own free Arts:
 |---|---|---|
 | **Superhuman Dodge** | G4 | Quick leap forward (crouching, backwards) with a moment of invulnerability. 3 s |
 | **Full-Body Strike** | G3 | Your next hit hits much harder and knocks far. 10 s |
-| **Keen Senses** | G2 | Hostile presences within 24 blocks glow for 10 s. 30 s (🆕 1.7: removed; the Restriction uses its senses with X) |
 
-🆕 1.7: seven new Body Arts, all without CE. Superhuman Dodge goes farther the more Physical you have.
+More Body Arts, all without CE (the Restriction perceives with its senses, with X: see [Perception](Perception)). Superhuman Dodge goes farther the more Physical you have.
 | Art | Requires | What it does |
 |---|---|---|
 | **No Presence** (passive) | G4 | Crouch still for 2 s and enemies chasing you lose you; your first hit from there deals double |
