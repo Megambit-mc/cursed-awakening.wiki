@@ -3,7 +3,7 @@
 **Black Flash** (黒閃) is a melee hit where cursed energy connects at exactly the right instant: it hits much harder, gives you energy back and puts you in **the Zone**.
 
 ## How to get it
-- You need **Reinforcement on** (**R**) and a melee hit.
+- You need **Reinforcement on** (**R**) and a **charged** melee hit (90% of the attack bar) on a target that is no longer invulnerable from your last hit. Spam-clicking deals normal hits that can't be Black Flashes.
 - Every hit has **1% + 0.05% per Luck point**: at Luck 100, 6%.
 - **Effort** doesn't change it: you can be at 10% and still land it.
 
@@ -26,7 +26,7 @@
 | **Visuals** | Whoever lands it sees the screen go black with red lightning and the "黒閃 BLACK FLASH" title; people nearby see the impact |
 
 **Limits**
-- Between rivals of the same level, a Black Flash takes **at most 30%** of max health: it's a special moment, but it never kills on its own in one hit.
+- No hit takes more than **34%** of a player's max health, so a Black Flash never kills on its own in one hit (see [Progression](Progression#power-and-defense)).
 - A hit's multipliers (primed strike, affinity, technique, vows, Black Flash) count in full up to ×4 and at half above that. Example: a charged Ratio Strike (×4.5) with Black Flash (×2.5) would be ×11.25, but ends up at ×7.6.
 
 ## The Zone

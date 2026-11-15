@@ -1,6 +1,6 @@
 # Jujutsu Arts
 
-**Jujutsu Arts** are the universal abilities: they don't depend on your innate technique and any sorcerer, player or NPC, uses them under the same rules. They're in the **Arts** list (switch with **Z**, or hold **Z** and press **V** to use one without leaving your technique) and in **K → Arts**.
+**Jujutsu Arts** are the universal abilities: they don't depend on your innate technique and any sorcerer, player or NPC, uses them under the same rules. They're in the **Arts** list (switch with **Z**, or hold **Z** and press **V** to use one without leaving your technique) and in **K → Arts**, as an icon grid by group: click one to see its card (control, requirement, cost, figures and description).
 
 **Scaling rule:** energy kept on your body or weapon grows with **Reinforcement**; energy that leaves your body, with **Output**.
 
@@ -10,10 +10,10 @@
 | **Reinforcement** | R | Sorcerer | More speed, jump and damage, less damage taken. See [Cursed Energy](Cursed-Energy) |
 | **Weapon Imbuing** | Passive | G4 | With Reinforcement and a sword, axe, trident or mace: +10–50% damage and hurts G2+ spirits |
 | **Imbued Throw** | Passive | G4 | Arrows and tridents deal more damage, pierce 2 more enemies and count as cursed energy |
-| **Divergent Fist** | Passive | G3, Reinforcement 40 | Every hit leaves a second energy impact 0.3 s later (15–45% of the damage) |
+| **Divergent Fist** | Passive | G3, Reinforcement 40 | Every **charged** hit (90% of the attack bar) leaves a second energy impact 0.3 s later (15–45% of the damage) |
 | **CE Guard** | B (hold) | G4 | Blocks 40–75% of frontal damage |
 | **Black Flash** · **the Zone** | On hit | Reinforcement | See [Black Flash](Black-Flash) |
-| **CE Blast** | V (charge) | Level 5 | Energy projectile; scales with charge and Output |
+| **CE Blast** | V (charge) | Level 5 | A sphere of energy in your CE colour that grows as you charge it (white at full charge); scales with charge and Output |
 | **Aura Burst** | V | G3 | Pushes and damages around you and interrupts enemy charging. 40 CE, 20 s |
 | **Effort** · **Suppression** | Alt + scroll | — · G3, Control 30 | See [Cursed Energy](Cursed-Energy) |
 
@@ -46,10 +46,10 @@ All of this is explained in [Burnout and Brain Damage](Burnout-and-Brain-Damage)
 | Art | Use | Requires | What it does |
 |---|---|---|---|
 | **Veil** | V | G3, Barrier 10 | A black dome that traps and hides. 40 CE |
-| **Hollow Wicker Basket** | V | G3, Barrier 10 | Cancels the sure-hit; you stay still and can't attack. 3 CE/s |
-| **Simple Domain** | V | G2, Barrier 25 | Cancels the sure-hit and cuts whoever steps in. 6 CE/s |
-| **Falling Blossom Emotion** | Automatic | G1, Barrier 40 | Cancels the sure-hit and counterattacks. 10 CE/s |
-| **Domain Amplification** | V | SG, Control 60 | −50% technique damage taken; your hits go through Infinity and the Guard. No innate technique while it lasts. 12 CE/s |
+| **Hollow Wicker Basket** | V | G3, Barrier 10 | Cancels the sure-hit; hands in the seal: no walking, attacking, techniques or items (you can look and turn). 3 CE/s |
+| **Simple Domain** | V | G2, Barrier 25 | Cancels the sure-hit; only protects and breaks faster against stronger domains. 6 CE/s |
+| **Falling Blossom Emotion** | Automatic | G1, Barrier 40 | Cancels the sure-hit and cuts whatever touches it (technique orbs and the owner's summons). 10 CE/s |
+| **Domain Amplification** | V | SG, Control 60 | −50% technique damage taken and, separately, −50% to the sure-hit; your hits go through Infinity and the Guard. No innate technique while it lasts. 12 CE/s |
 
 How they work inside an enemy domain: [Domains](Domains).
 

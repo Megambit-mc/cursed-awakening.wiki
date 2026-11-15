@@ -25,7 +25,7 @@ La primera vez que entras a un mundo, el mod sortea quién eres. El chat te lo r
 | **Vasija Potencial** | 20 % | Nace con energía maldita pero sin técnica. Progresa recibiendo a un **espíritu anfitrión** (Sukuna, Ryu Ishigori, Uraume, el Ángel, Yorozu, Uro, Kenjaku o Kashimo) que le presta su técnica… y a veces toma el control |
 | **Restricción Celestial** | 5 % | Dos tipos: **de energía** (como Toji: sin CE ni técnica, pero un cuerpo enorme, invisible al Sensing y el golpe garantizado de los dominios no la reconoce; ver [Orígenes](Origenes)) o **de cuerpo** (como Mechamaru: un hechicero con el cuerpo frágil a cambio de mucha más CE y alcance) |
 
-Además puedes nacer con **rasgos** (Seis Ojos, Energía eléctrica, Reserva inmensa, un linaje como Gojo o Zenin…) y con un **potencial latente** oculto que despierta más adelante. Unos pocos nacen de especie **Maldición**.
+Además puedes nacer con **rasgos** (Seis Ojos, Energía eléctrica, Reserva inmensa, un linaje como Gojo o Zenin…) y con un **rasgo latente** que es tuyo desde que naces (el Prodigio tiene un segundo que despierta en Grado 2). Unos pocos nacen de especie **Maldición**.
 
 ## La técnica innata
 Al llegar al nivel que marca tu genética, despiertas una técnica al azar (las raras salen menos; los linajes ayudan). Cada técnica tiene habilidades básicas, intermedias y avanzadas, una **★ Técnica Máxima** y una **◆ Expansión de Dominio**, que se desbloquean con el **grado** y la **Maestría** (ver [Progresión](Progresion)).

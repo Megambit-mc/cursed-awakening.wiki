@@ -5,7 +5,7 @@ Cómo aparecen las maldiciones, los hechiceros NPC, las catástrofes y los jefes
 ## Maldiciones
 Nacen como cualquier monstruo del Overworld (comparten el límite de monstruos del juego). Cada intento pasa estos filtros:
 1. **Nunca en Pacífico.**
-2. **Su sitio:** algunas solo junto al agua o dentro de ella, de noche, bajo techo (cuevas, bosques cerrados, casas) o a cielo abierto. La mayoría, en cualquier sitio.
+2. **Su sitio:** algunas solo junto al agua o dentro de ella, de noche, bajo techo (cuevas, bosques cerrados, casas), a cielo abierto, **cerca de aldeas** (el Susurro) o **con lluvia** (la Mujer de la Lluvia). La mayoría, en cualquier sitio.
 3. **Luz:** a oscuras o de noche, siempre. De día, mucho menos: las de Grado 4 y 3 un 25 % de las veces y las demás un 12 %.
 4. **Tu grado:** las de Grado 4 y 3 salen siempre; las de **Grado 2**, si hay cerca (64 bloques) un hechicero de Grado 4 o más; las de **Grado 1**, de Grado 3 o más; las de **Grado Especial**, de Grado 2 o más. Un novato no se encuentra un Gashadokuro.
 5. **Límite por zona:** no nacen si ya hay muchas maldiciones a 48 bloques: 8 de día y 20 de noche.
@@ -29,13 +29,15 @@ Como mucho 16 por grupo (12 las que vuelan). Las que se suman por tu grado dan *
 | Bioma | Qué nace más |
 |---|---|
 | **Tierra Maldita** | **Todas, el triple y también de día**; sobre todo Rastreras, Ojos Flotantes, Bocas, Ahorcados, Muchos Brazos y Gashadokuro |
-| **Ciénaga de Residuos** | Mano del Desagüe, Rana, Ahogado del Río, Calamar y Gusano; raros Eso y Kechizu |
+| **Ciénaga de Residuos** | Mano del Desagüe, Sapo de Verrugas, Ahogado del Río, Calamar y Gusano de Boca Roja; raros Eso y Kechizu |
 | **Bosque de Cedros** | Polilla, Paraguas y Ahorcado; rara Tamamo-no-Mae |
 | **Bosque Primigenio** | Cucarachas (solo aquí nacen solas), Ciempiés, Araña de los Techos y Ko-Guy; raro Kurourushi |
-| **Laderas Volcánicas** | Mole Aplastante y Gran Ave; raro Akuro-o |
+| **Laderas Volcánicas** | Mole Aplastante y Pelícano Maldito; raro Akuro-o |
 | **Arrecife del Desastre** | Ahogado del Río y Calamar |
 
 Lo que necesita cada una (de noche, en el agua, tu grado) sigue mandando: las Polillas del Bosque de Cedros solo salen de noche y Tamamo-no-Mae solo con un hechicero de Grado 2 cerca. Ver [Mundo](Mundo).
+
+Las maldiciones de cada estructura (Sugisawa, el hospital, el cementerio, Eishū, el Altar de sellado…) están en [Mundo](Mundo); también necesitan cerca un hechicero de grado suficiente.
 
 También nacen solas las de Grado 1 Ubusunagami, la Semigrado 1 de Geto y la del Collar de Cabezas, y el **Portador del Dedo**, de Grado Especial.
 

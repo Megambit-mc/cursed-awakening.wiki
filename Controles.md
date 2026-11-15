@@ -1,6 +1,6 @@
 # Controles
 
-Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **Guía** de la pantalla K muestra siempre tus teclas actuales. Lo marcado con llega en la próxima versión ([Versiones](Versiones)).
+Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **Guía** de la pantalla K muestra siempre tus teclas actuales.
 
 ## Teclas
 | Tecla | Acción |
@@ -32,12 +32,19 @@ Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **G
 ## La Pantalla del Hechicero (K)
 | Pestaña | Qué tiene |
 |---|---|
-| **Stats** | Tus 9 stats con el botón **+** (Shift = 5, Ctrl = 10), qué da cada punto y el daño de tu puño |
+| **Stats** | Tus 9 stats con el botón **+** (Shift = 5, Ctrl = 10) y su aptitud, qué da cada punto y el daño de tu puño; tu **Poder** y tu **Defensa** ([Progresión](Progresion#poder-y-defensa)) y tu etapa de **flujo de energía maldita** ([Energía maldita](Energia-maldita#flujo-de-energía-maldita)). Pasa el ratón para el detalle |
 | **Cacería** | Requisitos para el siguiente grado, tus muertes y la misión actual |
-| **Registro** | Tu Registro de exorcismos: las maldiciones por grado y cuáles puedes gestar ([Gestación](Gestacion)) |
-| **Técnica** | Tu Maestría y cada habilidad con sus cifras, requisitos y cómo mejora |
-| **Artes** | Todas las Artes Jujutsu con su estado |
+| **Registro** | Tu Registro de exorcismos y el **bestiario**: las maldiciones por grado; haz clic en una que conozcas para ver su modelo 3D, dónde vive, qué hace y si se puede gestar ([Maldiciones](Maldiciones#bestiario)) |
+| **Técnica** | Tus habilidades en una cuadrícula de iconos con una ficha de detalle (costo, enfriamiento, mantenimiento, daño, requisitos); arriba, tu Maestría |
+| **Artes** | Las 36 Artes Jujutsu en una cuadrícula de iconos por grupo, con la misma ficha de detalle |
 | **Votos** | Sellar y romper Votos Vinculantes |
-| **Perfil** | Origen, genética, anfitrión, especie, rasgos y color de energía |
-| **Guía** | Tus teclas actuales |
+| **Perfil** | Tu origen como tarjeta con el emblema de tu técnica, tu grado y fichas de especie y rasgos; genética, anfitrión y color de energía |
+| **Guía** | Secciones plegables, con cada control dibujado como una tecla (tus teclas actuales) |
 | **Ajustes** | 4 páginas: **HUD**, **Objetivo**, **Estados** y **Efectos**; y el **balance del mod** (en tu mundo) |
+
+**Ajustes útiles:**
+- **Alto contraste** (Ajustes → HUD): los textos tenues se leen bien, los paneles son opacos y los bordes de casillas y tarjetas destacan. Solo afecta a la interfaz del mod.
+- **Tamaño de K y pantallas** (Ajustes → HUD, ×0,75 a ×1,5): agranda o encoge la pantalla K y las pantallas propias del mod (Altar de Gestación, Geto, Mesa del Titiritero, Tanque, Rika…) sin cambiar la escala de Minecraft.
+- **Tamaño de la ficha del objetivo** (Ajustes → Objetivo).
+
+**Pantallas propias:** cada menú del mod tiene la suya, con el panel de tinta del mod: el Altar de Gestación ([Gestación](Gestacion)), las maldiciones guardadas de Geto y el menú de Rika ([Invocaciones](Invocaciones)), el Tanque de CE y la Mesa del Titiritero ([Títeres](Titeres)), Cambiar de técnica del Trasplante de Cerebro (una tarjeta por cuerpo) y la defensa del acusado en Sentencia Mortal (Confesar / Negar / Callar con una barra de tiempo). La Mochila, la Funda, el Gusano de Inventario y el Almacén de Sombras también se abren con el panel del mod.

@@ -25,7 +25,7 @@ The first time you join a world, the mod rolls who you are. The chat sums it up 
 | **Potential Vessel** | 20% | Born with cursed energy but no technique. Grows by receiving a **host spirit** (Sukuna, Ryu Ishigori, Uraume, the Angel, Yorozu, Uro, Kenjaku or Kashimo) that lends you its technique… and sometimes takes over |
 | **Heavenly Restriction** | 5% | Two kinds: **energy** (like Toji: no CE or technique, but a huge body, invisible to Sensing, and domain sure-hits don't recognize you; see [Origins](Origins)) or **body** (like Mechamaru: a sorcerer with a frail body in exchange for much more CE and range) |
 
-You can also be born with **traits** (Six Eyes, Electric Energy, Immense Reserve, a lineage like Gojo or Zen'in…) and a hidden **latent potential** that awakens later. A few are born as the **Curse** species.
+You can also be born with **traits** (Six Eyes, Electric Energy, Immense Reserve, a lineage like Gojo or Zen'in…) and a **latent trait** that's yours from birth (the Prodigy has a second one that awakens at Grade 2). A few are born as the **Curse** species.
 
 ## Your innate technique
 When you reach the level your genetics set, you awaken a random technique (rare ones are less likely; lineages help). Each technique has basic, intermediate and advanced abilities, a **★ Maximum Technique** and a **◆ Domain Expansion**, unlocked by **grade** and **Mastery** (see [Progression](Progression)).

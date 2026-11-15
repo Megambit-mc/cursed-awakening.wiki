@@ -27,6 +27,8 @@ Each level gives **8 stat points** and each grade promotion **10 more**. Spend t
 ## Technique Mastery (M1 → M10)
 It grows **on its own** when you hit with your technique, and faster if you finish the target, if it's your grade or higher, or if you land a Black Flash. Each rank lowers your technique's cost, charge time and cooldown (at M10: −30%, −50% and −40%). **Mastery never adds damage:** it unlocks abilities.
 
+**Training Dummy:** to practise without hunting. Craft it with a hay bale on top, stick-wool-stick in the middle and a stick below. It **never loses health**, shows the real damage of every hit and the **combo total**, and trains your technique Mastery at half rate (up to 600 per in-game day). Sneak + right-click with an empty hand to pick it up.
+
 ## Grade
 | Promotion | Level | Kills | Mastery |
 |---|---|---|---|
@@ -49,8 +51,17 @@ Kills of a higher grade also count. Without an innate technique, no Mastery is r
 
 The **K → Technique** tab shows the next ability you can unlock and what's missing.
 
+## Power and Defense
+Everyone with cursed energy has a **Power**, and from it comes their **Defense**: the % of damage they don't take, always on.
+- **Players:** Power is the average of Output, Reinforcement, Physical and Barrier, and Defense comes from Reinforcement: ~71% at Grade 4, ~77% at Grade 3, ~81% at Grade 2, ~85% at Grade 1 and ~86% at Special Grade. Reinforcement switched on removes a bit more.
+- **Curses, sorcerer NPCs and bosses:** from their Power. **Wild Grade 4 and 3 curses have no Defense.**
+- **Summons:** their owner's Defense (Rika's never drops below a Special Grade curse's).
+- **Damage comes only from your stats** (Output, Physical, Mastery): no hidden bonuses for out-ranking your target. Against weaker foes, your edge is that you hit harder and they have less Defense.
+- **One-hit limit:** only **players and Rika** have one (no hit takes more than 34% of their max health; a Maximum Technique, 50%) and **bosses** (15%; Maximum Technique, 25%). Nobody else.
+- Your Power and Defense show in **K → Stats** (hover for details), and the Six Eyes show those of whoever you look at.
+
 ## Cursed energy (CE)
-- Your **max CE** grows with level and Production; **regeneration**, with Control and Production. **Sleeping** refills all your CE.
+- Your **max CE** grows with level and Production; **regeneration**, with Control and Production. **Sleeping** refills all your CE, and you **respawn** with a full bar after dying.
 - Each ability has a CE cost that Control and Mastery lower. It also costs 0.8% of your max CE, so an ability weighs about the same at every grade (around 30–45 CE).
 - At 0 you get **energy burnout**: see [Burnout and Brain Damage](Burnout-and-Brain-Damage).
 

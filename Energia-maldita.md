@@ -7,7 +7,7 @@ La **energía maldita (CE)** es el combustible de todo: técnicas, Artes, Reforz
 |---|---|
 | **CE máxima** | Lo que te tocó al nacer (200-300) + 25 por nivel + 50 por punto de **Producción** (tope 20 000) |
 | **Regeneración** | 0,5 + 0,05 por punto de **Control** + 0,2 por punto de **Producción**, cada segundo |
-| **Recarga total** | **Dormir** la noche |
+| **Recarga total** | **Dormir** la noche, o reaparecer tras morir |
 
 - Algunos rasgos cambian la reserva: **Reserva inmensa** ×2, **Simuriano** ×2,5 y la **Restricción Celestial de cuerpo** ×1,5. La **Restricción Celestial de energía** no tiene CE (ver [Orígenes](Origenes)).
 - Comida y objetos que devuelven CE: Onigiri +40, Dango +25, Ración del hechicero +15, Fragmento cargado +30. El **Cristal de amatista cargado** es una batería: guarda hasta 200 y te la devuelve (ver [Objetos](Objetos)).
@@ -29,8 +29,23 @@ Cubres el cuerpo de energía. Escala con la stat **Reforzamiento**.
 |---|---|
 | +20-100 % de velocidad, +30-200 % de salto, +2-10 de daño y +10-250 % de daño, hasta −30 % de daño recibido, sin daño de caída. Moverte no gasta hambre | 4-8 CE/s (hasta −75 % con Control). Con el **uniforme del Instituto** completo, −10 % |
 
+- Se ve como en el anime: **llamas del color de tu energía con contorno de tinta** (también en tu brazo en primera persona). Las de otros jugadores, hechiceros NPC y jefes solo las ves dentro de tu alcance de Sensing; la Restricción Celestial, solo con las Gafas de Maki puestas.
 - Con el Reforzamiento encendido ganas un **20 % más de EXP** y puedes conectar un [Destello Negro](Destello-Negro).
 - Quedarte sin CE con él encendido: 3 s de agotamiento de energía.
+
+### Flujo de energía maldita
+El Reforzamiento **empieza en los puños** y se extiende a medida que aprendes:
+| Etapa | Cómo fluye |
+|---|---|
+| **1 · Puños** | Solo en los puños |
+| **2 · A trozos** | Por partes del cuerpo, a ratos |
+| **3 · Cuerpo entero** | Todo el cuerpo |
+| **4 · Contenida** | Todo el cuerpo, sin derrochar |
+
+- Tu **Control** pone el techo (10 / 30 / 70 para pasar a la etapa 2, 3 y 4) y la **práctica** lo llena: 5, 20 y 60 minutos peleando con el Reforzamiento encendido.
+- Las etapas bajas dan menos velocidad, salto y reducción de daño, pero cuestan menos CE.
+- Al llegar a una etapa nueva la energía sube en anillos por tu cuerpo con su nombre en kanji. Tu etapa, el techo y la barra de práctica se ven en **K → Stats**, bajo Energía.
+- Los hechiceros NPC fluyen según su grado; los jefes, contenidos del todo.
 
 ## Guardia de CE (B, mantener)
 Levantas una barrera de energía delante de ti.

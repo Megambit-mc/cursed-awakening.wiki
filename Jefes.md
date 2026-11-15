@@ -34,13 +34,15 @@ Los **jefes** son los hechiceros más fuertes de la serie: usan las mismas técn
 |---|---|---|---|
 | **Satoru Gojo** | Ilimitado + Seis Ojos | Fase 1 con la venda; en la fase 2 se la quita (camiseta negra y pantalón gris, como contra Sukuna): sin Vacío Púrpura ni Vacío Infinito (salvo si abres un dominio). Fase final: **Vacío Púrpura al 200 %**. Tras su dominio o el Púrpura el Infinito cae unos segundos | **Seis Ojos** + **Venda de Gojo** |
 | **Ryomen Sukuna** | Santuario + Diez Sombras (en el cuerpo de Megumi) | Marca dónde estás y cae un rayo de **Kamutoke** 1 s después: muévete. Aprende el **Corte que Divide el Mundo** tras ver girar 2 veces la rueda de Mahoraga (o en la fase final). Fase 2: **forma Heian**. Cierra con **Fuga** | **Kamutoke** + 3-5 dedos + **Corazón del Rey de las Maldiciones** |
-| **Suguru Geto** | Espíritus Malditos | Pelea con la **Nube Juguetona**; fase 2 con el Desfile Nocturno. Fase final: **Uzumaki Máximo**, más fuerte cuantas más maldiciones le queden: mátalas antes | **Orbe de las Mil Maldiciones** (antes «Orbe de Maldición de Geto») |
+| **Suguru Geto** | Espíritus Malditos | Pelea con la **Nube Juguetona**; fase 2 con el Desfile Nocturno. Fase final: **Uzumaki Máximo**, más fuerte cuantas más maldiciones le queden: mátalas antes (cada una que exorcizas descansa 5 min en su almacén) | **Orbe de las Mil Maldiciones** (antes «Orbe de Maldición de Geto») |
 | **Kenjaku** | Espíritus Malditos + Antigravedad | Abre la fase 2 con **Profusión del Útero**: rompe su núcleo, ★ el Útero *(inventado)*, para derrumbarlo. También cierra con Uzumaki Máximo | **Reino Prisión** |
 | **Toji Fushiguro** | Ninguna (Restricción Celestial) | Sin CE: invisible al Sensing y los dominios no lo reconocen. Cambia a la **Lanza Invertida del Cielo** contra el Infinito. Fase 2: tira de quien vuela con la cadena. Contra un jugador de Diez Sombras, casi muerto, se rinde | **Lanza Invertida del Cielo** + **Gusano de Inventario** (con la Nube Juguetona y la Cadena Infinita dentro) |
 | **Yuta Okkotsu** | Copia | Fase 2: Rika completa 90 s (después queda agotado); copia la primera habilidad que te ve usar. Cierra con **Rayo de Amor Puro** | **Katana de Yuta** + **Anillo de Rika** |
 | **Maki Zen'in despertada** | Ninguna (Restricción Celestial) | Guarda tu daño en el **Hueso de Dragón** y lo suelta en una embestida anunciada. Fase 2: **Katana Partealmas**. Fase final, más rápida | **Hueso de Dragón**, **Katana Partealmas** y **Gafas de Maki** |
 
 **Toji y Maki** usan las Artes del cuerpo: lanzan una copia de su arma desde lejos (nunca a quemarropa), te atraviesan con Imágenes residuales, paran con Desvío y lanzan Golpes de viento. Desvían las flechas y, cuando Toji lleva la **Lanza Invertida**, a veces te devuelve tus esferas de técnica (Azul, Rojo…) con su técnica (más o menos la mitad de las veces, como mucho una cada 15 s).
+
+**Geto y Kenjaku se quedan sin maldiciones:** cada maldición suya que exorcizas descansa **5 minutos** en su almacén antes de volver, y su Uzumaki Máximo solo usa las que no descansan. Diezmar su ejército los debilita de verdad.
 
 Cuando Geto o Kenjaku mueren, sus maldiciones con técnica **escapan salvajes**.
 
@@ -54,7 +56,7 @@ Cuando Geto o Kenjaku mueren, sus maldiciones con técnica **escapan salvajes**.
 | **Seis Ojos** | Gojo | Te da el rasgo Seis Ojos si no lo tenías |
 | **Reino Prisión** | Kenjaku | Clic derecho a alguien a 6 bloques: sellado 5 s (los jefes, 1,5 s). Recarga 1 min |
 
-Las de stat sirven **una vez por jugador** (hasta el tope de 200); una segunda copia no hace nada. Las armas están en [Objetos](Objetos).
+Las de stat sirven **una vez por jugador** (hasta el tope de 200). Una reliquia que ya no te sirve (unos Seis Ojos que ya tienes, una cuyo poder ya absorbiste o una copia de más) se puede **ofrecer en el Altar de Gestación** a cambio de Residuo maldito, Núcleos de alma y EXP de hechicero ([Gestación](Gestacion)). Las armas están en [Objetos](Objetos).
 
 ## Ver también
 - [Maldiciones](Maldiciones) · [Dominios](Dominios) · [Objetos](Objetos) · [Técnicas](Tecnicas)

@@ -34,13 +34,15 @@
 |---|---|---|---|
 | **Satoru Gojo** | Limitless + Six Eyes | Phase 1 blindfolded; in phase 2 he takes it off (black T-shirt and grey trousers, as against Sukuna): no Hollow Purple or Unlimited Void (unless you open a domain). Final phase: **Hollow Purple at 200%**. After his domain or the Purple, his Infinity drops for a few seconds | **Six Eyes** + **Gojo's Blindfold** |
 | **Ryomen Sukuna** | Shrine + Ten Shadows (in Megumi's body) | Marks where you stand and **Kamutoke** lightning strikes it 1 s later: move. Learns the **World-Cutting Slash** after seeing Mahoraga's wheel turn twice (or in the final phase). Phase 2: **Heian form**. Finishes with **Fuga** | **Kamutoke** + 3–5 fingers + **Heart of the King of Curses** |
-| **Suguru Geto** | Cursed Spirit Manipulation | Fights with the **Playful Cloud**; phase 2 with the Night Parade. Final phase: **Maximum: Uzumaki**, stronger the more curses he has left: kill them first | **Orb of a Thousand Curses** (formerly "Geto's Curse Orb") |
+| **Suguru Geto** | Cursed Spirit Manipulation | Fights with the **Playful Cloud**; phase 2 with the Night Parade. Final phase: **Maximum: Uzumaki**, stronger the more curses he has left: kill them first (each one you exorcise rests 5 min in his storage) | **Orb of a Thousand Curses** (formerly "Geto's Curse Orb") |
 | **Kenjaku** | Cursed spirits + Anti-Gravity | Opens phase 2 with **Womb Profusion**: break its core, ★ the Womb *(original)*, to bring it down. Also finishes with Maximum: Uzumaki | **Prison Realm** |
 | **Toji Fushiguro** | None (Heavenly Restriction) | No CE: invisible to Sensing and domains don't recognise him. Switches to the **Inverted Spear of Heaven** against Infinity. Phase 2: yanks down flyers with his chain. Against a Ten Shadows player, nearly dead, he ends it himself | **Inverted Spear of Heaven** + **Inventory Worm** (with the Playful Cloud and Infinite Chain inside) |
 | **Yuta Okkotsu** | Copy | Phase 2: full Rika for 90 s (then he's exhausted); copies the first ability he sees you use. Finishes with **Pure Love Beam** | **Yuta's katana** + **Rika's Ring** |
 | **Awakened Maki Zen'in** | None (Heavenly Restriction) | Stores your damage in the **Dragon-Bone** and releases it in an announced charge. Phase 2: **Split Soul Katana**. Final phase, faster | **Dragon-Bone**, **Split Soul Katana** and **Maki's Glasses** |
 
 **Toji and Maki** use the Body Arts: they throw a copy of their weapon from range (never point-blank), dash through you with Afterimages, parry with Deflect and fire Wind Strikes. They deflect arrows and, when Toji holds the **Inverted Spear**, he sometimes sends your technique orbs (Blue, Red…) back at you with their technique (about half the time, at most once every 15 s).
+
+**Geto and Kenjaku run out of curses:** each of their curses you exorcise rests **5 minutes** in their storage before coming back, and their Maximum: Uzumaki only uses curses that aren't resting. Thinning their army really weakens them.
 
 When Geto or Kenjaku die, their curses with techniques **escape into the wild**.
 
@@ -54,7 +56,7 @@ When Geto or Kenjaku die, their curses with techniques **escape into the wild**.
 | **Six Eyes** | Gojo | Gives you the Six Eyes trait if you didn't have it |
 | **Prison Realm** | Kenjaku | Right-click someone within 6 blocks: sealed for 5 s (bosses, 1.5 s). 1 min recharge |
 
-Stat relics work **once per player** (up to the cap of 200); a second copy does nothing. Weapons are in [Items](Items).
+Stat relics work **once per player** (up to the cap of 200); a second copy does nothing. A relic you no longer need (Six Eyes you already have, one whose power you already absorbed or a spare copy) can be **offered at the Gestation Altar** for Cursed Residue, Soul Cores and sorcerer EXP ([Gestation](Gestation)). Weapons are in [Items](Items).
 
 ## See also
 - [Curses](Curses) · [Domains](Domains) · [Items](Items) · [Techniques](Techniques)

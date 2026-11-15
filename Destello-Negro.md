@@ -3,7 +3,7 @@
 El **Destello Negro** (黒閃) es un golpe cuerpo a cuerpo en el que la energía maldita conecta en el instante justo: pega mucho más fuerte, te devuelve energía y te mete en **la Zona**.
 
 ## Cómo conseguirlo
-- Hace falta tener el **Reforzamiento encendido** (**R**) y golpear cuerpo a cuerpo.
+- Hace falta tener el **Reforzamiento encendido** (**R**) y golpear cuerpo a cuerpo con un **ataque cargado** (90 % de la barra de ataque) a un objetivo que ya no esté invulnerable por tu golpe anterior. Con autoclic los golpes salen normales y no pueden ser Destello Negro.
 - Cada golpe tiene un **1 % + 0,05 % por punto de Suerte**: con Suerte 100, un 6 %.
 - El **Esfuerzo** no lo cambia: puedes ir al 10 % y seguir pudiendo conectarlo.
 
@@ -26,7 +26,7 @@ El **Destello Negro** (黒閃) es un golpe cuerpo a cuerpo en el que la energía
 | **Efecto** | Quien lo conecta ve la pantalla en negro con rayos rojos y el rótulo «黒閃 DESTELLO NEGRO»; los de alrededor ven el impacto |
 
 **Límites**
-- Entre rivales del mismo nivel, un Destello Negro quita **como mucho un 30 %** de la vida máxima: es un momento especial, pero nunca mata solo de un golpe.
+- Contra un jugador ningún golpe quita más del **34 %** de su vida máxima, así que un Destello Negro nunca mata solo de un golpe (ver [Progresión](Progresion#poder-y-defensa)).
 - Los multiplicadores de un golpe (golpe preparado, afinidad, técnica, votos, Destello Negro) cuentan enteros hasta ×4 y a la mitad por encima. Ejemplo: un Golpe Proporcional cargado (×4,5) con Destello Negro (×2,5) sería ×11,25, pero queda en ×7,6.
 
 ## La Zona

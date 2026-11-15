@@ -1,6 +1,6 @@
 # Artes Jujutsu
 
-Las **Artes Jujutsu** son las habilidades universales: no dependen de tu técnica innata y las usa cualquier hechicero, jugador o NPC, con las mismas reglas. Están en la lista **Artes** (cambias con **Z**, o mantén **Z** y pulsa **V** para usar una sin salir de tu técnica) y en **K → Artes**.
+Las **Artes Jujutsu** son las habilidades universales: no dependen de tu técnica innata y las usa cualquier hechicero, jugador o NPC, con las mismas reglas. Están en la lista **Artes** (cambias con **Z**, o mantén **Z** y pulsa **V** para usar una sin salir de tu técnica) y en **K → Artes**, como cuadrícula de iconos por grupo: haz clic en una para ver su ficha (control, requisito, costo, cifras y descripción).
 
 **Regla de escalado:** la energía pegada al cuerpo o al arma sube con **Reforzamiento**; la que sale del cuerpo, con **Output**.
 
@@ -10,10 +10,10 @@ Las **Artes Jujutsu** son las habilidades universales: no dependen de tu técnic
 | **Reforzamiento** | R | Hechicero | Más velocidad, salto y daño, menos daño recibido. Ver [Energía maldita](Energia-maldita) |
 | **Imbuir arma** | Pasiva | G4 | Con Reforzamiento y espada, hacha, tridente o maza: +10-50 % de daño y daña a espíritus G2+ |
 | **Lanzamiento imbuido** | Pasiva | G4 | Flechas y tridentes con más daño, atraviesan 2 enemigos más y cuentan como energía maldita |
-| **Puño Divergente** | Pasiva | G3, Reforzamiento 40 | Cada golpe deja un segundo impacto de energía 0,3 s después (15-45 % del daño) |
+| **Puño Divergente** | Pasiva | G3, Reforzamiento 40 | Cada golpe **cargado** (90 % de la barra de ataque) deja un segundo impacto de energía 0,3 s después (15-45 % del daño) |
 | **Guardia de CE** | B (mantener) | G4 | Bloquea el 40-75 % del daño frontal |
 | **Destello Negro** · **La Zona** | Al golpear | Reforzamiento | Ver [Destello Negro](Destello-Negro) |
-| **Disparo de CE** | V (carga) | Nivel 5 | Proyectil de energía; escala con carga y Output |
+| **Disparo de CE** | V (carga) | Nivel 5 | Esfera de energía del color de tu CE que crece al cargarla (blanca a carga completa); escala con carga y Output |
 | **Estallido de aura** | V | G3 | Empuja y daña alrededor e interrumpe la carga enemiga. 40 CE, 20 s |
 | **Esfuerzo** · **Supresión** | Alt + rueda | — · G3, Control 30 | Ver [Energía maldita](Energia-maldita) |
 
@@ -46,10 +46,10 @@ Todo esto se explica en [Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebr
 | Arte | Uso | Pide | Qué hace |
 |---|---|---|---|
 | **Velo** | V | G3, Barrera 10 | Cúpula negra que encierra y esconde. 40 CE |
-| **Canasta de Mimbre Hueca** | V | G3, Barrera 10 | Anula el golpe garantizado; quieto y sin atacar. 3 CE/s |
-| **Dominio Simple** | V | G2, Barrera 25 | Anula el golpe garantizado y corta a quien entra. 6 CE/s |
-| **Emoción de Pétalos Caídos** | Automática | G1, Barrera 40 | Anula el golpe garantizado y contraataca. 10 CE/s |
-| **Amplificación de Dominio** | V | GE, Control 60 | −50 % de daño de técnica recibido; tus golpes atraviesan el Infinito y la Guardia. Sin técnica innata mientras dura. 12 CE/s |
+| **Canasta de Mimbre Hueca** | V | G3, Barrera 10 | Anula el golpe garantizado; manos en el sello: sin andar, atacar, técnicas ni objetos (sí mirar y girar). 3 CE/s |
+| **Dominio Simple** | V | G2, Barrera 25 | Anula el golpe garantizado; solo protege y se gasta antes contra dominios más fuertes. 6 CE/s |
+| **Emoción de Pétalos Caídos** | Automática | G1, Barrera 40 | Anula el golpe garantizado y corta lo que la toca (esferas de técnica e invocaciones del dueño). 10 CE/s |
+| **Amplificación de Dominio** | V | GE, Control 60 | −50 % de daño de técnica recibido y, aparte, −50 % al golpe garantizado; tus golpes atraviesan el Infinito y la Guardia. Sin técnica innata mientras dura. 12 CE/s |
 
 Cómo funcionan dentro de un dominio enemigo: [Dominios](Dominios).
 

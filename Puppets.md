@@ -4,6 +4,7 @@ With **Cursed Corpse** (Masamichi Yaga's technique, shared by Mechamaru and Pand
 
 ## The Puppeteer's Workbench
 - **Recipe:** string, wool, planks and a crafting table.
+- Right-click opens its **screen**: the puppet cores as a small tree (Yaga Doll → Combat Puppet and Anomalous Corpse → Ultimate Mechamaru) with how many you carry, and a crafting-style recipe with your materials, CE and, for Ultimate Mechamaru, the full CE Tank; anything missing shows in red.
 - At it you make **cores** (items) from materials and **your own CE**:
 
 | Core | Materials | CE | Puppet |
@@ -24,8 +25,8 @@ With **Cursed Corpse** (Masamichi Yaga's technique, shared by Mechamaru and Pand
 
 ## CE Tank
 - **Recipe:** iron, glass and amethyst.
-- Stores up to **1,000 CE**. Right-click to give it 100 of your CE; crouch + right-click to see how much it holds.
-- Your puppets within 16 blocks **draw from the tank** instead of your CE. **Only puppets use it.**
+- Stores up to **1,000 CE**. Right-click to give it 100 of your CE; crouch + right-click opens its screen (gauge, charge +100/+1000/All and what uses it nearby). Tanks that touch form one storage ([Gestation](Gestation#ce-tanks)).
+- Your puppets within 16 blocks **draw from the tank** instead of your CE. The Gestation Altar and the Workbench also use it.
 - You need a full one next to the Workbench to make the Mechamaru Ultimate Mode Core.
 
 ## The abilities

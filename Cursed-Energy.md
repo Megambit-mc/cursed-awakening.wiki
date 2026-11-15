@@ -7,7 +7,7 @@
 |---|---|
 | **Max CE** | What you rolled at birth (200–300) + 25 per level + 50 per **Production** point (cap 20,000) |
 | **Regeneration** | 0.5 + 0.05 per **Control** point + 0.2 per **Production** point, every second |
-| **Full refill** | **Sleeping** through the night |
+| **Full refill** | **Sleeping** through the night, or respawning after death |
 
 - Some traits change your reserve: **Immense Reserve** ×2, **Simurian** ×2.5 and **body Heavenly Restriction** ×1.5. **Energy Heavenly Restriction** has no CE at all (see [Origins](Origins)).
 - Food and items that give CE back: Onigiri +40, Dango +25, Sorcerer's Ration +15, Charged Fragment +30. The **Charged Amethyst Crystal** is a battery: it stores up to 200 and gives it back (see [Items](Items)).
@@ -29,8 +29,23 @@ You coat your body in energy. It scales with the **Reinforcement** stat.
 |---|---|
 | +20–100% speed, +30–200% jump, +2–10 damage and +10–250% damage, up to −30% damage taken, no fall damage. Moving doesn't use hunger | 4–8 CE/s (up to −75% with Control). With the full **Jujutsu High uniform**, −10% |
 
+- It looks like the anime: **flames of your energy colour wrapped in black ink** (also on your arm in first person). Other players', sorcerer NPCs' and bosses' flames only show within your Sensing range; Heavenly Restriction only with Maki's Glasses on.
 - With Reinforcement on you earn **20% more EXP** and can land a [Black Flash](Black-Flash).
 - Running out of CE with it on: 3 s of energy burnout.
+
+### Cursed energy flow
+Reinforcement **starts out in your fists** and spreads as you learn:
+| Stage | How it flows |
+|---|---|
+| **1 · Fists** | Only in your fists |
+| **2 · Patchy** | Parts of your body, on and off |
+| **3 · Whole body** | Your whole body |
+| **4 · Contained** | Whole body, nothing wasted |
+
+- Your **Control** sets the cap (10 / 30 / 70 to reach stages 2, 3 and 4) and **practice** fills it in: 5, 20 and 60 minutes of fighting with Reinforcement on.
+- Lower stages give less speed, jump and damage reduction but cost less CE.
+- Reaching a new stage makes your energy surge in rings up your body with the stage's name in kanji. Your stage, cap and practice bar show in **K → Stats**, under Energy.
+- Sorcerer NPCs flow by grade; bosses are fully contained.
 
 ## CE Guard (hold B)
 You raise an energy barrier in front of you.

@@ -17,6 +17,8 @@ While you hold **X** you see the outline of presences around you, even through w
 
 A **Vessel** shows in its host's color (with Sukuna, pinkish crimson; with Ryu, light blue; without a host, dim cyan).
 
+**Other people's Reinforcement** (flames of their energy colour wrapped in ink) only shows **within your Sensing range**, without holding X. A Heavenly Restriction's only shows with **Maki's Glasses** on.
+
 ## Reserve reading
 While Sensing, **look at someone** (player, NPC, curse or disaster curse) and you'll feel their energy, without numbers. It shows in the **target card** (top left by default; change it in **K → Settings → Target**), never under your crosshair.
 
@@ -37,7 +39,7 @@ Passive Art (**Sensing 40**): you see a **▲** in their energy color over anyon
 ## Six Eyes
 An extremely rare innate trait (0.5% at birth; ×4 with the Gojo lineage; you can also get it from the **Six Eyes** item Gojo drops).
 - **Free Sensing**, twice as far and always detailed.
-- **Six Eyes panel** in the target card: from whoever you look at within 32 blocks you see name, grade and species, health, **remaining CE**, technique and Mastery, **what they're using** (Reinforcement, RCT, Guard, defenses, what they're charging), their **state** (domain, burnout, Zone, suppression, Brain Damage, Effort) and their stats, including their **latent** traits.
+- **Six Eyes panel** in the target card: from whoever you look at within 32 blocks you see name, grade and species, health, **remaining CE**, technique and Mastery, **what they're using** (Reinforcement, RCT, Guard, defenses, what they're charging), their **state** (domain, burnout, Zone, suppression, Brain Damage, Effort), their **Power and Defense** (summons show their owner's) and their stats, including their **latent** traits.
 - Choose how much it shows in **K → Settings**: **Brief** (name, health and CE), **Normal** (+ what they're doing) or **Full** (+ who they are and their stats).
 - Energy Heavenly Restriction can't be read with the Six Eyes either.
 - Also: everything costs half the CE, +15 domain refinement and burnout doesn't switch Infinity off (see [Origins](Origins)).

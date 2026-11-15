@@ -5,7 +5,7 @@ How curses, sorcerer NPCs, disaster curses and bosses appear.
 ## Curses
 They spawn like any Overworld monster (they share the game's monster cap). Each attempt goes through these checks:
 1. **Never on Peaceful.**
-2. **Their spot:** some only near or inside water, at night, under a roof (caves, dense forests, houses) or under open sky. Most, anywhere.
+2. **Their spot:** some only near or inside water, at night, under a roof (caves, dense forests, houses), under open sky, **near villages** (the Whisper) or **while it rains** (the Rain Woman). Most, anywhere.
 3. **Light:** in the dark or at night, always. In daylight, much less: Grade 4 and 3 curses 25% of the time and the rest 12%.
 4. **Your grade:** Grade 4 and 3 curses always spawn; **Grade 2**, if a Grade 4+ sorcerer is nearby (64 blocks); **Grade 1**, Grade 3+; **Special Grade**, Grade 2+. A beginner won't meet a Gashadokuro.
 5. **Local cap:** none spawn if there are already many curses within 48 blocks: 8 by day and 20 at night.
@@ -29,13 +29,15 @@ At most 16 per group (12 for flying ones). The extras that join because of your 
 | Biome | What spawns more |
 |---|---|
 | **Cursed Wasteland** | **Every curse, three times as often and in daylight too**; especially Crawling Curses, Floating Eyes, Mouth Curses, Hanged Men, Many-Armed Curses and Gashadokuro |
-| **Residue Marsh** | Drain Hand, Cursed Frog, River Drowned, Cursed Squid and Cursed Worm; rarely Eso and Kechizu |
+| **Residue Marsh** | Drain Hand, Warty Toad, River Drowned, Cursed Squid and Red-Mouthed Worm; rarely Eso and Kechizu |
 | **Cedar Forest** | Cursed Moth, Cursed Umbrella and Cursed Hanged Man; rarely Tamamo-no-Mae |
 | **Primeval Forest** | Cockroaches (the only place they spawn on their own), Cursed Centipede, Ceiling Spider and Ko-Guy; rarely Kurourushi |
-| **Volcanic Slopes** | Crushing Hulk and Great Cursed Bird; rarely Akuro-o |
+| **Volcanic Slopes** | Crushing Hulk and Cursed Pelican; rarely Akuro-o |
 | **Disaster Reef** | River Drowned and Cursed Squid |
 
 What each curse needs (night, water, your grade) still applies: Cedar Forest moths only come out at night and Tamamo-no-Mae only with a Grade 2 sorcerer nearby. See [World](World).
+
+The curses of each structure (Sugisawa, the hospital, the cemetery, Eishu, the Sealing altar…) are listed in [World](World); they also need a sorcerer of high enough grade nearby.
 
 The Grade 1 curses Ubusunagami, Geto's Semi-Grade 1 Curse and the Head Necklace Curse, and the Special Grade **Finger Bearer**, also spawn on their own.
 

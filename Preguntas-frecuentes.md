@@ -1,7 +1,7 @@
 # Preguntas frecuentes
 
 **¿Qué versión es la actual?**
-La **1.7.0 — The Cursed Update** (9 nov 2026), en CurseForge (Modrinth sigue en revisión). Ver [Versiones](Versiones).
+La **1.7.1 — The Bestiary Update** (15 nov 2026), en CurseForge (Modrinth sigue en revisión). Ver [Versiones](Versiones).
 
 **¿Funciona en Forge o NeoForge?**
 No, solo en **Fabric** 1.21.1.
@@ -25,10 +25,13 @@ Cámbialas en *Opciones → Controles → JJK*. La pestaña **Guía** de la pant
 En español e inglés; sigue el idioma de Minecraft. Si quieres traducirlo a otro, abre una idea en [Discussions](https://github.com/Megambit-mc/cursed-awakening/discussions).
 
 **¿Las técnicas rompen mi mundo?**
-Algunas destruyen terreno. Se desactiva con `/gamerule jjkTerrainDamage false`. Los dominios restauran siempre lo que ocupan. Ver [Guía para servidores](Guia-para-servidores).
+Algunas destruyen terreno, y las más fuertes (Sukuna, Yuki, Jogo…) a escala de calamidad, repartido en varios ticks para no trabar el servidor; el hielo de Uraume se derrite solo a los ~2 minutos. Se desactiva con `/gamerule jjkTerrainDamage false`. Los dominios restauran siempre lo que ocupan. Ver [Guía para servidores](Guia-para-servidores).
 
 **¿Puedo meterlo en un modpack?**
 Sí. Lo ideal es que el modpack descargue el mod desde la página oficial de [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) o de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk), así siempre llega la versión correcta.
+
+**¿Funciona con EMI o REI?**
+Sí, con los dos (opcionales): recetas de la Mesa del Titiritero, del yunque de herramientas malditas y páginas de información. En la 1.7.0 EMI no mostraba recetas con el mod instalado; está arreglado desde la 1.7.1.
 
 **¿Hay comandos?**
 Solo para operadores, para probar y administrar: ver [Comandos](Comandos).

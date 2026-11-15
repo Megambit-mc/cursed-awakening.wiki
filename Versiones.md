@@ -2,15 +2,31 @@
 
 | Versión | Estado | Fecha |
 |---|---|---|
-| **1.7.0 — The Cursed Update** | ✅ **Publicada** (la que se descarga) | 9 nov 2026 |
+| **1.7.1 — The Bestiary Update** | ✅ **Publicada** (la que se descarga) | 15 nov 2026 |
+| 1.7.0 — The Cursed Update | Anterior | 9 nov 2026 |
 | 1.6.0 — The Arsenal Update | Anterior | 6 nov 2026 |
 | 1.5.0 — The Awakening Update | Anterior | 2 nov 2026 |
-| 1.7.1 — The Bestiary Update | 📋 En diseño: más maldiciones y comportamientos | — |
-| 1.8 | 📋 Planeada: misiones, historia y facciones | — |
+| 1.8 — The Jujutsu High Update | 📋 En diseño: la Escuela de Tokio, la historia, misiones y reputación | — |
 
 **Descarga:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). La página de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) está **en revisión**: hasta que la aprueben dice «Project not found». La lista completa de cambios está en el [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) (en inglés) y lo que falta, en los [hitos](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
 > **Si jugaste la 1.4 o la 1.5:** el juego se cerraba al entrar a un mundo porque faltaba una librería dentro del mod. Está arreglado desde la 1.6.0.
+
+## 1.7.1 — The Bestiary Update (publicada el 15 nov)
+La segunda mitad de la actualización de las maldiciones. Los mundos de la 1.7.0 sirven; las estructuras rehechas solo salen en **chunks nuevos**.
+- **[Bestiario](Maldiciones#bestiario): 50 maldiciones nuevas**, cada una con su modelo: 12 del Desfile de los Cien Demonios (el Bagre Gigante que nada por el cielo, el Gaki del Hambre que crece con cada persona que mata…), 18 más del anime (el Oni de Piedra de Kenjaku, el Samurái Maldito, la Maldición Vendada, el Nenshō de fuego azul de Geto…) y 20 nacidas de los miedos humanos *(inventadas)*: El que te Sigue, la Maldición del Espejo, la Mujer de la Lluvia y tres de Grado Especial con dominio propio. Comportamientos nuevos, **huevos de aparición** para las 95, tamaños distintos y ficha de bestiario en **K → Registro**.
+- **Pelícano Maldito:** la Maldición Voladora de Geto lleva hasta 3 jugadores. Nombres como en el anime: Sapo de Verrugas, Gusano de Boca Roja, Pelícano Maldito.
+- **[Calamidades](Tecnicas#calamidades):** Sukuna corta edificios y su Santuario abierto arrasa anillo a anillo; Uraume congela el campo de batalla; el Meteorito, el Uzumaki, el Azul y la Bestia Mítica Ámbar destrozan a gran escala.
+- **[Furia Estelar](Tecnicas#furia-estelar) rehecha:** Masa Virtual de 0 a 5, Bola y Envoltura de Garuda (con modelo nuevo) y un Agujero Negro que lo arrasa todo.
+- **Ni una partícula de Minecraft:** cada técnica, dominio, Arte, shikigami, jefe, maldición, objeto y bloque usa efectos propios de tinta y color. El Reforzamiento son llamas de tu color y la Técnica Inversa brilla en blanco.
+- **[Pantallas nuevas](Controles#la-pantalla-del-hechicero-k):** K renovada (Técnica y Artes en cuadrícula, Perfil, Guía, Poder y Defensa), pantalla propia para cada menú (Altar, Geto, Rika, Tanque, Mesa, Trasplante, juicio), alto contraste y tamaño de pantallas.
+- **[Poder sencillo](Progresion#poder-y-defensa):** todos tienen una **Defensa** visible; sin bonos ocultos por superar en grado; límite de un golpe solo para jugadores, Rika y jefes. **Sin abuso del autoclic:** el Destello Negro y los efectos al golpear piden el ataque cargado.
+- **[Defensas contra dominios](Dominios#defensas) como en el canon** y el **[flujo de energía maldita](Energia-maldita#flujo-de-energía-maldita)** que crece contigo.
+- **[Lugares](Mundo) rehechos:** la Escuela Sugisawa de 3 plantas, el Reformatorio Eishū amurallado, el Puente Yasohachi, el cementerio de un templo y el hospital; estructuras más raras y separadas.
+- **Muñeco de entrenamiento**, grados para la ropa maldita, más usos del Residuo maldito, **ofrenda de reliquias**, «Se consigue» en cada objeto, rasgos latentes de nacimiento y una misión propia para la Vasija.
+- **Balance:** invocaciones con la Defensa de su dueño y que recuerdan sus heridas, Rika como Reina de las Maldiciones, Geto y Kenjaku jefes que se quedan sin maldiciones, CE llena al reaparecer.
+- **[Comandos](Comandos)** con jugador opcional (`/ce grade set 5 Steve`), servidor mucho más ligero, compatible con **REI**.
+- **Arreglos:** armas de un filo con el filo hacia abajo y la Lanza Invertida de pie ([#2](https://github.com/Megambit-mc/cursed-awakening/issues/2)); EMI vuelve a mostrar recetas; el arco de Kamo apunta a la mira.
 
 ## 1.7.0 — The Cursed Update (publicada el 9 nov)
 Más maldiciones, más mundo y más para la Manipulación de Espíritus Malditos:
@@ -22,7 +38,6 @@ Más maldiciones, más mundo y más para la Manipulación de Espíritus Malditos
 - **[Restricción Celestial de energía](Origenes) rehecha:** Cuerpo celestial sin CE, Físico que sube solo hasta 300, sentidos con X, regeneración, sin daño por caída, cruza los Velos y **7 Artes del cuerpo** nuevas ([Artes Jujutsu](Artes-Jujutsu)). Toji y Maki también las usan.
 - **La Vasija nace con energía maldita** y las reliquias de anfitrión salen todas con la misma probabilidad.
 - **[Maldiciones](Maldiciones):** cuatro de la serie que faltaban (Útero Maldito de Eishū, Ubusunagami, la Semigrado 1 de Geto y la del Collar de Cabezas), el Portador del Dedo pasa a Grado Especial, **enjambres que crecen con tu grado** y aspecto nuevo para muchas.
-- **Poder abrumador:** con dos grados de ventaja exorcizas de un golpe a las maldiciones débiles.
 - **Primeros minutos más fáciles:** las maldiciones de Grado 4 y 3 sin dureza, con ataques a distancia cada 10 s como mucho; las voladoras no se alejan del suelo (salvo para alcanzarte).
 - **Guardianes según tu grado:** los de las estructuras solo salen con un jugador de grado suficiente cerca, y el guardián de las estructuras de jefe se despierta con **clic derecho al altar**.
 - **Geto, más fuerte:** almacén y maldiciones fuera sin límite, que crecen con él; tandas con Mayús + Liberar; escudo de maldiciones; se traga los Orbes de Maldición. Su reliquia pasa a llamarse **Orbe de las Mil Maldiciones**.

@@ -25,6 +25,7 @@ Los que tienen arma en la serie la llevan (Nanami su hoja, Mei Mei su hacha, Yut
 - **Distancia:** los de técnicas a distancia te mantienen a 6-14 bloques; los de cuerpo a cuerpo van a por ti. Esquivan proyectiles y cargas (más cuanto más alto su grado).
 - **Solo saben lo que podrían saber:** descubren tu Infinito al ver que los detiene, tu técnica al verla y que eres Restricción Celestial cuando su dominio no te afecta. Si nunca lo han visto, actúan como si no lo tuvieras.
 - **Defensas:** dentro de tu dominio responden con el suyo o con una defensa (Pétalos Caídos, Dominio Simple o Canasta) y van a por ti. Contra un Infinito que ya conocen, usan la Amplificación de Dominio.
+- **Reforzamiento:** se ve como llamas de su color (solo dentro de tu alcance de Sensing) y su flujo de energía depende de su grado: los de grado bajo apenas refuerzan los puños.
 - **Energía:** apagan los interruptores caros cuando se quedan sin CE, se curan con la RCT por debajo del 60 % de vida y se retiran si pueden curarse.
 
 ## Ver también

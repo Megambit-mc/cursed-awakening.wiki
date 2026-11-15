@@ -1,6 +1,6 @@
 # Objetos y herramientas malditas
 
-Las **herramientas malditas** son armas cargadas de energía que cualquiera puede usar; además hay armas de la serie, equipo, comida maldita y objetos de ritual. Todos están en la pestaña creativa **Jujutsu Kaisen**.
+Las **herramientas malditas** son armas cargadas de energía que cualquiera puede usar; además hay armas de la serie, equipo, comida maldita y objetos de ritual. Todos están en la pestaña creativa **Jujutsu Kaisen**, y la descripción de cada uno dice **dónde se consigue** (receta, jefe, cofres, maldiciones o NPC, misiones…).
 
 ## Herramientas malditas
 - **Siempre cuentan como energía maldita**: dañan a los espíritus de Grado 2 o más.
@@ -33,7 +33,7 @@ Se mejoran las imbuidas, el kunai de cobre, la cadena corta de cobre y la hoja c
 | **Hacha de batalla de Mei Mei** | Pesada y lenta; afinidad con Manipulación de Cuervos |
 | **Asesino de Demonios** | Cuchillo ligero y rápido, ×1,5 contra G4 y G3; la herramienta de entrada |
 | **Naginata de Maki** | Más alcance; barre a los que están junto al golpeado |
-| **Espada Negra** · **Hoja corta de las sombras** *(nombre inventado)* | De Megumi; salen del Almacén de Sombras |
+| **Espada Negra** · **Hoja corta de las sombras** *(nombre inventado)* | De Megumi; salen del Almacén de Sombras y también como herramientas malditas al azar, así que puede tenerlas quien no tiene las Diez Sombras |
 | **Katana de Miwa** | ×1,4 con el Dominio Simple activo |
 | **Revólver de Mai** | Clic derecho: bala de CE (con Construcción, más barata y fuerte) |
 | **Arco de Kamo** | Con Manipulación de Sangre, flechas más fuertes de energía |
@@ -41,6 +41,8 @@ Se mejoran las imbuidas, el kunai de cobre, la cadena corta de cobre y la hoja c
 | **Guitarra de Gakuganji** | Clic derecho: onda de sonido en cono |
 | **Clavos de Nobara** *(inventados)* | 16 con un lingote de hierro y un pedernal; Clavos los gasta primero y pegan más |
 | **Fragmento del enemigo** | Con Muñeco de Paja, el Martillo de Nobara a veces arranca un trozo de a quien golpeas. En la otra mano, la Resonancia le llega esté donde esté en la dimensión |
+
+Las armas de un filo (katanas de Yuta, Miwa y Kusakabe, machete de Nanami, Asesino de Demonios, Hueso de Dragón y la hoja corta de Megumi) se agarran con el filo hacia abajo, y la **Lanza Invertida del Cielo** va de pie en la mano con la punta larga arriba.
 
 La **Espada del Verdugo** de Higuruma brilla en la oscuridad (en la mano, en el suelo y en la ejecución gigante).
 
@@ -51,11 +53,18 @@ La **Espada del Verdugo** de Higuruma brilla en la oscuridad (en la mano, en el 
 |---|---|
 | **Uniforme del Instituto** | Cada pieza −8 % del daño de maldiciones; completo, el Reforzamiento gasta −10 % |
 | **Ropa de renegado** | Cada pieza −8 % del daño de hechiceros; completa, el Sensing ajeno solo te ve a 12 bloques |
+
+**Grados de la ropa maldita** *(inventado)*: el uniforme del Instituto y la ropa de renegado se suben de grado en el **yunque con Residuo maldito**, de Grado 4 a Grado Especial. Cada grado acerca su defensa a la de la netherita, le da más durabilidad y sube su reducción contra maldiciones o hechiceros (hasta −40 % con el conjunto completo de Grado Especial).
+
+| Objeto | Efecto |
+|---|---|
 | **Armadura de cobre** | Defensa del hierro y −12 % de daño eléctrico por pieza; se oxida (encérala con un panal) |
 | **Coraza maldita** | Absorbe el 50 % del daño de técnica con su carga |
 | **Gafas de Maki** · **Gafas de visión maldita** | Las maldiciones cercanas brillan |
 | **Venda de Gojo** | Con los Seis Ojos, todo cuesta un 10 % menos |
-| **Mochila** · **Funda de herramientas** *(inventada)* | 27 huecos que van contigo · armas sin ocupar la barra rápida (más huecos al ascender, de 3 a 7, con Restricción de 5 a 9; en la otra mano solo cambia de arma agachado) |
+| **Mochila** · **Funda de herramientas** *(inventada)* | 27 huecos que van contigo · armas sin ocupar la barra rápida (más huecos al ascender, de 3 a 7, con Restricción de 5 a 9; en la otra mano solo cambia de arma agachado). Se abren con el panel del mod, igual que el Gusano de Inventario y el Almacén de Sombras |
+| **Medidor de energía maldita** | Se fabrica; lee tu CE o la de una criatura (ya no da CE) |
+| **Muñeco de entrenamiento** | Heno, palos y lana. No pierde vida, enseña el daño de cada golpe y el combo y entrena la Maestría ([Progresión](Progresion)) |
 | **Garfio** | Te lanza hacia un bloque a 24 bloques |
 
 ## Consumibles y rituales
@@ -67,14 +76,16 @@ La **Espada del Verdugo** de Higuruma brilla en la oscuridad (en la mano, en el 
 ## Gestación
 | Objeto | Para qué |
 |---|---|
-| **Residuo maldito** | Lo sueltan las maldiciones de Grado 4-2 y los Núcleos de residuos; material de la gestación |
-| **Tanque de CE** | Guarda energía maldita; los que se tocan forman un depósito de hasta 27 (ya existía para los [títeres](Titeres)) |
+| **Residuo maldito** | Lo sueltan las maldiciones de Grado 4-2 y los Núcleos de residuos. Material de la gestación; además: clic derecho a un Tanque de CE (+100 CE), clic derecho a tu acompañante para curarla (uno cada 5 s), grados de la ropa maldita y recetas de Sal purificadora fuerte, Talismán de sello, Talismán de Velo y Catalizador de amatista |
+| **Tanque de CE** | Guarda energía maldita; los que se tocan forman un depósito de hasta 27 que **se llena como uno solo**, por capas (ya existía para los [títeres](Titeres)). Agachado + clic derecho abre su pantalla |
 | **Altar de Gestación** | 3 Residuos malditos, 2 fragmentos de amatista, un Tanque de CE y 3 de pizarra profunda pulida. Gesta una maldición de tu Registro |
 | **Orbe de Maldición** | Lo que sale del altar: rómpelo y tendrás una maldición acompañante |
 
 Cómo funciona todo: [Gestación](Gestacion).
 
-Reliquias de jefe y de anfitrión: [Jefes](Jefes) y [Orígenes](Origenes).
+**Huevos de aparición:** cada una de las 95 maldiciones tiene el suyo, en la pestaña creativa del mod y en la de huevos.
+
+Reliquias de jefe y de anfitrión: [Jefes](Jefes) y [Orígenes](Origenes). Las reliquias de jefe que ya no te sirven se ofrecen en el Altar de Gestación ([Gestación](Gestacion)).
 
 ## Ver también
 - [Jefes](Jefes) · [Maldiciones](Maldiciones) · [Títeres](Titeres) · [Energía maldita](Energia-maldita)

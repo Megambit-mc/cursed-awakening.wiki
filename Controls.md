@@ -1,6 +1,6 @@
 # Controls
 
-All keys can be changed in *Options → Controls → JJK*. The **Guide** tab of the K screen always shows your current keys. Anything marked comes in the next version ([Versions](Versions)).
+All keys can be changed in *Options → Controls → JJK*. The **Guide** tab of the K screen always shows your current keys.
 
 ## Keys
 | Key | Action |
@@ -32,12 +32,19 @@ All keys can be changed in *Options → Controls → JJK*. The **Guide** tab of 
 ## The Sorcerer Screen (K)
 | Tab | What's in it |
 |---|---|
-| **Stats** | Your 9 stats with the **+** button (Shift = 5, Ctrl = 10), what each point gives and your punch damage |
+| **Stats** | Your 9 stats with the **+** button (Shift = 5, Ctrl = 10) and their aptitude, what each point gives and your punch damage; your **Power** and **Defense** ([Progression](Progression#power-and-defense)) and your **cursed energy flow** stage ([Cursed Energy](Cursed-Energy#cursed-energy-flow)). Hover for details |
 | **Hunt** | Requirements for the next grade, your kills and the current mission |
-| **Record** | Your Exorcism Record: curses by grade and which ones you can gestate ([Gestation](Gestation)) |
-| **Technique** | Your Mastery and every ability with its numbers, requirements and how it scales |
-| **Arts** | Every Jujutsu Art and its status |
+| **Record** | Your Exorcism Record and the **bestiary**: curses by grade; click one you know to see its 3D model, where it lives, what it does and whether you can gestate it ([Curses](Curses#bestiary)) |
+| **Technique** | Your abilities as an icon grid with a detail card (cost, cooldown, upkeep, damage, requirements); your Mastery on top |
+| **Arts** | The 36 Jujutsu Arts as an icon grid by group, with the same detail card |
 | **Vows** | Seal and break Binding Vows |
-| **Profile** | Origin, genetics, host, species, traits and energy color |
-| **Guide** | Your current keys |
+| **Profile** | Your origin as a card with your technique's emblem, grade badge and chips for species and traits; genetics, host and energy colour |
+| **Guide** | Collapsible sections, with each control drawn as a key (your current keys) |
 | **Settings** | 4 pages: **HUD**, **Target**, **Statuses** and **Effects**; and the **mod balance** (in your world) |
+
+**Handy settings:**
+- **High contrast** (Settings → HUD): faint text becomes easy to read, panels turn opaque and slot and card borders stand out. It only affects the mod's interface.
+- **K and mod screens size** (Settings → HUD, ×0.75 to ×1.5): makes the K screen and the mod's own screens (Gestation Altar, Geto, Puppet Workbench, CE Tank, Rika…) smaller or bigger without changing Minecraft's GUI scale.
+- **Target card size** (Settings → Target).
+
+**Own screens:** every mod menu has its own, on the mod's ink panel: the Gestation Altar ([Gestation](Gestation)), Geto's stored curses and Rika's menu ([Summons](Summons)), the CE Tank and the Puppet Workbench ([Puppets](Puppets)), Brain Transplant's technique switch (one card per body) and the accused's defence in Death Sentence (Confess / Deny / Stay silent with a timer bar). The Backpack, Tool Pouch, Inventory Worm and Shadow Storage also open on the mod's panel.

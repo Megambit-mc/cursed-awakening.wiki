@@ -27,6 +27,8 @@ Cada nivel da **8 puntos de stat** y cada ascenso de grado **10 más**. Se repar
 ## Maestría de técnica (M1 → M10)
 Sube **sola** al acertar con tu técnica, y más rápido si rematas al objetivo, si es de un grado igual o mayor al tuyo o si conectas un Destello Negro. Cada rango baja el costo, el tiempo de carga y el enfriamiento de tu técnica (en M10: −30 %, −50 % y −40 %). **La Maestría nunca da daño:** desbloquea habilidades.
 
+**Muñeco de entrenamiento:** para practicar sin cazar. Se fabrica con una bala de heno arriba, palo-lana-palo en medio y un palo abajo. **Nunca pierde vida**, enseña el daño real de cada golpe y el **total del combo**, y entrena la Maestría de tu técnica a mitad de ritmo (hasta 600 por día de juego). Agachado + clic derecho con la mano vacía para recogerlo.
+
 ## Grado
 | Ascenso | Nivel | Muertes | Maestría |
 |---|---|---|---|
@@ -49,8 +51,17 @@ Las muertes de un grado más alto también cuentan. Si no tienes técnica innata
 
 La pestaña **K → Técnica** muestra arriba la siguiente habilidad que puedes desbloquear y qué te falta.
 
+## Poder y Defensa
+Todo el que tiene energía maldita tiene un **Poder**, y de él sale su **Defensa**: el % de daño que no recibe, siempre activo.
+- **Jugadores:** el Poder es la media de Output, Reforzamiento, Físico y Barrera, y la Defensa sale del Reforzamiento: ~71 % en Grado 4, ~77 % en Grado 3, ~81 % en Grado 2, ~85 % en Grado 1 y ~86 % en Grado Especial. El Reforzamiento encendido quita además un poco más.
+- **Maldiciones, hechiceros NPC y jefes:** por su Poder. Las **maldiciones salvajes de Grado 4 y 3 no tienen Defensa**.
+- **Invocaciones:** la Defensa de su dueño (Rika, nunca menos que una maldición de Grado Especial).
+- **El daño sale solo de tus stats** (Output, Físico, Maestría): no hay bonos ocultos por superar en grado al objetivo. Contra los de abajo, tu ventaja es que pegas más y ellos tienen menos Defensa.
+- **Límite de un golpe:** solo lo tienen los **jugadores y Rika** (ningún golpe les quita más del 34 % de su vida máxima; una Técnica Máxima, el 50 %) y los **jefes** (15 %; Técnica Máxima, 25 %). Nadie más.
+- Tu Poder y tu Defensa se ven en **K → Stats** (pasa el ratón para el detalle), y los Seis Ojos muestran los de quien miras.
+
 ## Energía maldita (CE)
-- Tu **CE máxima** crece con el nivel y la Producción; la **regeneración**, con el Control y la Producción. **Dormir** recarga toda la CE.
+- Tu **CE máxima** crece con el nivel y la Producción; la **regeneración**, con el Control y la Producción. **Dormir** recarga toda la CE, y al **reaparecer** tras morir vuelves con la barra llena.
 - Cada habilidad tiene un costo de CE que el Control y la Maestría rebajan. Además cuesta un 0,8 % de tu CE máxima, así que una habilidad pesa más o menos lo mismo en todos los grados (unos 30-45 CE).
 - Si llegas a 0 entras en **agotamiento de energía**: ver [Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebral).
 

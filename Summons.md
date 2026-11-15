@@ -4,7 +4,9 @@
 
 ## Common rules
 - **Upkeep:** they drain CE per second while out (up to −50% with Control). **The longer they're out, the more they cost:** +50% per minute (triple at 4 min). Putting them away and back doesn't reset the clock unless they stay stored for 1 min.
-- **They grow with you:** their health rises with your level and Control (up to ×3) and their hits carry part of your technique power. High-health ones (over 200: Mahoraga, Agito, Max Elephant, Rika, Geto's curses…) inherit less toughness, so a strong technique takes them down in a couple of hits.
+- **Several at once cost more:** each extra summon with upkeep makes all of them 50% more expensive (three out = twice the upkeep each).
+- **They grow with you:** they have **your Defense** and their health grows with your Output's power (×1 to ×3); their hits carry part of your technique power. Against an equal-grade attacker small shikigami take about 8 techniques, bigger ones about 12, Mahoraga about 20 and Rika about 60. Geto's curses keep their grade's health and Defense.
+- **They remember their wounds:** dismissing a hurt shikigami (or one of Geto's curses) no longer heals it: it comes back as hurt as it left and recovers fully after 60 s stored.
 - **Burnout:** the ones you brought out before **stay out** when your technique burns out (for example when closing your domain); you just can't summon more until it ends.
 - **They follow you:** if they fall behind they run faster; stuck for 3 s, they slip back to your side through the shadows. They vanish if you get more than 64 blocks away.
 - **Infinity** stops their physical effects (tongue, holding, knocking down, pushing…).
@@ -37,7 +39,7 @@ Toad, Ox, Deer, Tiger, Elephant, Great Serpent and Mahoraga have to be **tamed**
 - The **Great Serpent** is a survival ritual: 20 s of ambushes (a shadow under your feet warns you).
 
 ## Mahoraga
-**★ Mahoraga** (350 CE): a giant golem (570–600 health) that regenerates 1% per second.
+**★ Mahoraga** (350 CE): a giant golem that regenerates 1% per second. Its wheel turns with a golden ring and a 「適応」 title naming what it adapted to.
 - **Mahoraga's Wheel:** for each damage type (hits, projectiles, fire, explosions and each technique separately) it turns after taking 12% of its health of that type: **−11% per turn**, up to 8 turns (−88%), and it heals 4%. Every summon starts from zero. Against Infinity it turns by hitting it; at 8 turns it goes through.
 - **Sword of Extermination** (every 8 s): **exterminates** normal and Special Grade curses; ×5 against disaster curses and bosses.
 - Since 1.6: it doesn't burn out your technique, it's faster, **smashes blocks** on the way to its target, inherits your Wheel's adaptations and, once fully adapted to an enemy domain, **breaks it**.
@@ -51,8 +53,10 @@ Toad, Ox, Deer, Tiger, Elephant, Great Serpent and Mahoraga have to be **tamed**
 ## Other summons
 | Summon | Technique | Notes |
 |---|---|---|
-| **Rika** | Copy | Phase 1: no time limit or upkeep, but **wild** (attacks whatever is nearby). Phase 2: 5 min and a CE store. In phase 2 she only attacks whoever attacks or threatens Yuta and nearby curses |
-| **Geto's curses** | Cursed Spirit Manipulation | You absorb weakened curses and bring them out with Release. No limit on storage or curses out, they grow with your power, crouch + Release brings out a batch and a nearby curse takes 40% of each hit for you. Absorb while looking at one of yours sends it back to storage (crouching, all of them); the menu (crouch + Absorb with no curses out) picks Uzumaki with the weakest or the strongest and has "Recall all" |
+| **Rika** | Copy | Phase 1: no time limit or upkeep, but **wild** (attacks whatever is nearby). Phase 2: 5 min and a CE store. In phase 2 she only attacks whoever attacks or threatens Yuta and nearby curses. **Queen of Curses:** her Power is 100 + 40% of Yuta's, her Defense never drops below a Special Grade curse's and her strikes scale with her Power against curses, sorcerers and bosses (not players), twice as hard against non-boss curses: even with a low-grade Yuta she beats Special Grade curses like the Finger Bearer. Her menu has its own screen (repertoire, domain, library with the real icons and storage) |
+| **Geto's curses** | Cursed Spirit Manipulation | You absorb weakened curses and bring them out with Release. No limit on storage or curses out, they grow with your power, crouch + Release brings out a batch and a nearby curse takes 40% of each hit for you. Absorb while looking at one of yours sends it back to storage (crouching, all of them); The menu (crouch + Absorb with no curses out) is an **inventory screen** by grade with each curse's spawn egg, how many you can release and a cooldown sweep on resting ones; click one to see its model and pick it for Release. At the bottom: Automatic, Uzumaki (weakest or strongest) and Recall |
+| **Flying Curse** | Cursed Spirit Manipulation | The **Cursed Pelican** from *Jujutsu Kaisen 0*: flies with its body level and carries **up to 3 players** in a row (others hop on behind with right-click; only Geto steers, and if he gets off, everyone does). Without the Pelican stored, the **Cursed Ray** carries one |
+| **Garuda** | Star Rage | A serpent of bone-white vertebrae with a skull with glowing orange eyes, two metal prongs on its snout and lavender crystal blades along its back. It comes out of your hand, lashes like a whip and can curl into a ball or coil around someone. See [Techniques](Techniques#star-rage) |
 | **Puppets** | Cursed Corpse | See [Puppets](Puppets) |
 | **Ryu** | Auspicious Beasts | Stays as a shikigami |
 | **Crows** | Black Bird Manipulation | Three crows that dive at your enemy |

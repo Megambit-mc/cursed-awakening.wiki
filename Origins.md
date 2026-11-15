@@ -28,14 +28,16 @@ The **Body Arts** are in [Jujutsu Arts](Jujutsu-Arts). The **Tool Pouch** has mo
 - **Your body** regenerates (no RCT), resists harmful effects and knockback, and **takes no fall damage**.
 - **Senses (X):** you smell and hear what's around you without CE, through walls: people in white, everything else in red ([Perception](Perception)).
 - **You walk through Veils** (domain barriers, no).
-- Your **Power** (what counts for toughness and grade advantage) is that of a balanced sorcerer of your level, not your Physical.
+- Your **Power** (where your Defense comes from) is that of a balanced sorcerer of your level, not your Physical ([Progression](Progression#power-and-defense)).
 - You can't have innate traits or be of the Curse species (the Six Eyes item won't open for you).
 - Its **Body Arts**: see [Jujutsu Arts](Jujutsu-Arts).
 
 ## Potential Vessel
 You receive **a single** host spirit, which lends you its technique.
 
-Vessels are **born with cursed energy** (like a Normal sorcerer) but no technique: you can use Reinforcement, Sensing, Guard and the Arts from the start while you look for a host. Your base CE becomes the higher of yours and your host's, and the Severance Seal leaves you with your own energy. Your latent trait awakens when you receive your host.
+Vessels are **born with cursed energy** (like a Normal sorcerer) but no technique: you can use Reinforcement, Sensing, Guard and the Arts from the start while you look for a host. Your base CE becomes the higher of yours and your host's, and the Severance Seal leaves you with your own energy. Your latent trait is yours from birth, like any sorcerer's.
+
+**Institute mission: Receive a host.** After reaching Grade 4, the Vessel gets its own mission step: eat a Sukuna's Finger or another host relic (the roof of Sugisawa High School always has a sealed finger). It unlocks the "Use your technique" step that Vessels used to skip.
 
 | Host | Relic | Technique | How it progresses |
 |---|---|---|---|
@@ -64,7 +66,9 @@ Vessels are **born with cursed energy** (like a Normal sorcerer) but no techniqu
 | **Immense Reserve** | 2% | ×2 max CE |
 | **Gojo / Zenin / Inumaki / Kamo lineage** | 6% each | ×4 chance of their technique when awakening (Kamo pays half the blood) |
 
-**Latent potential:** you're also born with 1 hidden trait ("???" in the Profile; Prodigy, 2; Heavenly Restriction, none). The 1st awakens with your innate technique (a Vessel, when receiving its host) and the 2nd on reaching **Grade 2**.
+**Latent potential:** you're also born with 1 latent trait (Prodigy, 2; Heavenly Restriction, none). The 1st (Six Eyes, Electric Energy, Rough Energy…) is **yours from birth**; existing characters receive it when they join. The Prodigy's 2nd awakens on reaching **Grade 2**. The innate technique still awakens at level 5, 3 or 1 depending on your genetics.
+
+Your origin shows in **K → Profile** as a card with your technique's emblem, your grade badge and coloured chips for species and traits.
 
 ## Species
 | Species | How | Effect |

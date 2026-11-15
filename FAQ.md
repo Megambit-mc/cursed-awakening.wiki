@@ -1,7 +1,7 @@
 # FAQ
 
 **What's the current version?**
-**1.7.0 — The Cursed Update** (Nov 9, 2026), on CurseForge (Modrinth is still under review). See [Versions](Versions).
+**1.7.1 — The Bestiary Update** (Nov 15, 2026), on CurseForge (Modrinth is still under review). See [Versions](Versions).
 
 **Does it work on Forge or NeoForge?**
 No, only on **Fabric** 1.21.1.
@@ -25,10 +25,13 @@ Change them in *Options → Controls → JJK*. The **Guide** tab of the K screen
 English and Spanish; it follows Minecraft's language. If you'd like to translate it, post an idea in [Discussions](https://github.com/Megambit-mc/cursed-awakening/discussions).
 
 **Will techniques wreck my world?**
-Some destroy terrain. Turn it off with `/gamerule jjkTerrainDamage false`. Domains always restore what they cover. See the [Server Guide](Server-Guide).
+Some destroy terrain, and the strongest (Sukuna, Yuki, Jogo…) on a calamity scale, spread over several ticks so the server doesn't freeze; Uraume's ice melts on its own after about 2 minutes. Turn it off with `/gamerule jjkTerrainDamage false`. Domains always restore what they cover. See the [Server Guide](Server-Guide).
 
 **Can I put it in a modpack?**
 Yes. Ideally the modpack downloads it from the official [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk) or [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page, so everyone gets the right version.
+
+**Does it work with EMI or REI?**
+Yes, with both (optional): Puppet Workbench recipes, cursed tool anvil recipes and info pages. In 1.7.0 EMI showed no recipes with the mod installed; it's fixed since 1.7.1.
 
 **Are there commands?**
 Only for operators, for testing and running a server: see [Commands](Commands).

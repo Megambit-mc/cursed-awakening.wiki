@@ -19,7 +19,9 @@ Your **innate technique** is what makes you unique: a set of abilities that unlo
 - **Incantation** (Art, G2): charge crouched and still for twice as long for +40%.
 - **Output** raises the damage of all your techniques (×3 at Output 100) and the **size** of those that release energy (from ×0.6 to ×1.5 radius and reach).
 - **Mastery** makes the technique cheaper and unlocks abilities, but **never adds damage**. See [Progression](Progression).
-- The **K → Technique** screen shows each ability's numbers, what it requires and what the next one is missing.
+- The **K → Technique** screen shows your abilities as an **icon grid** (locked ones greyed out, active ones marked); click one to see its card: cost, cooldown, upkeep, damage and other figures, what it requires and its description.
+- **On-hit effects** (prepared strikes, Blue's pull, Blood, Hakari's jackpot…) only trigger with a **charged attack** (90% of the attack bar) on a target that is no longer invulnerable from your last hit: spam-clicking deals normal hits.
+- What you fire comes **from your hand** (Granite Blast from your forehead, Kashimo's Bolt from his body), not your eyes, and no technique uses Minecraft particles any more: they all have the mod's own ink-and-colour effects.
 
 ## Maximum Technique (★) and Domain Expansion (◆)
 | | Requires | What makes it special |
@@ -38,6 +40,23 @@ Some abilities do something else if you use them **while holding Shift**, with n
 - **Construction:** Liquid Metal as a **jet** *(original)*.
 - **Disaster Tides:** with the domain open, you teleport where you look.
 - Piloted **Ultimate Mechamaru**: Shift + ability key fires the Ultimate Cannon.
+
+## Calamities
+The strongest techniques **wreck the terrain on a large scale**, spread over several ticks so the server doesn't freeze. Everything scales with your Output.
+- **Shrine (Sukuna):** Dismantle and the Spiderweb slice through walls and whole buildings; the **World-Cutting Slash** is twice as long and four times as tall. The open Malevolent Shrine razes everything from the center outwards, ring by ring (up to 70 blocks, like a fully charged Hollow Purple: Blast), and **Fuga** inside it (or right after) becomes a thermobaric explosion whose fire front sweeps the whole zone.
+- **Ice Formation (Uraume):** **Glacial Era** sends a wave of ice up to 45 blocks out (more with Output) that coats the ground, rooftops and walls, freezes water, chills anyone it reaches and raises 14 giant ice spikes (5–15 blocks). Frost Calm coats its cone, every Ice Fall icicle stays stuck as a spike and Silent Tundra coats its interior. The ice **melts on its own after about 2 minutes**, never traps anyone and disappears if the server restarts.
+- **Disaster Flames (Jogo):** the **Meteor** sends out a shockwave that knocks down every building and tree left standing around the crater.
+- **Cursed Spirit Manipulation (Geto):** **Uzumaki** razes a tunnel along its beam (wider the stronger the curses) and bursts at the end.
+- **Limitless (Gojo):** a fully charged **Blue** and **Directed Blue** rip out whole structures. Hollow Purple: Blast no longer leaves a pillar under your feet.
+- **Mythical Beast Amber (Kashimo):** during the transformation lightning keeps striking nearby, blasting craters.
+- **Star Rage (Yuki):** see below.
+
+## Star Rage
+Yuki's technique was reworked in 1.7.1:
+- **Virtual Mass** is a **0–5** counter: each use adds a level (costs CE and raises upkeep) and **Shift** releases it. Each level gives **+12% to your strikes and +8% to Star Rage techniques** and makes you heavier (no more slowness). From level 3 your strikes open craters and send targets through walls. Turning it on shows 「質量」 and strikes with mass shake the ground with a shockwave, cracks and 「ドン」.
+- With **Garuda** out you get two new moves: **Garuda Ball** (kick it through the terrain) and **Garuda Wrap** (it coils around the target, cracks the ground and holds them still for 2 s + 0.2 s per Mass level, 3 s at most). Garuda comes out of your hand.
+- **Star Impact** grows with your mass and leaves a crater up to 10 blocks wide.
+- **Gravity** is now part of the **Black Hole**, which pulls in everything within 40+ blocks for 10 s, spins an accretion disc and swallows the terrain in that radius. Its damage grows with your mass; **at mass 5 it kills everyone** (bosses lose half their health) piercing Infinity… **and you too**.
 
 ## Switching abilities
 | Key | What it does |
@@ -64,7 +83,7 @@ Switching while charging cancels the charge without spending CE. More in [Contro
 | **Disaster Plants** | Hanami | Legendary | Roots, CE-stealing buds and flowers |
 | **Disaster Tides** | Dagon | Legendary | Fish swarms, waves and tsunamis |
 | **Idle Transfiguration** | Mahito | Legendary | Touches the soul and reshapes the body |
-| **Judgeman** | Higuruma | Rare | His domain is a trial; outside it, the gavel |
+| **Judgeman** | Higuruma | Rare | His domain is a trial (the accused picks Confess, Deny or Stay silent on screen; the verdicts show for everyone); outside it, the gavel |
 | **Shrine** | Sukuna | Legendary | Dismantle, Cleave, Fuga and Malevolent Shrine |
 | **Straw Doll** | Nobara | Common | Nails and resonance at a distance |
 | **Boogie Woogie** | Todo | Common | One clap and you swap places |
@@ -72,15 +91,15 @@ Switching while charging cancels the charge without spending CE. More in [Contro
 | **Construction** | Mai, Yorozu | Rare | Creates weapons, bullets and liquid metal |
 | **Angel** | Hana Kurusu | Legendary | Light that cancels and confiscates techniques |
 | **Mythical Beast Amber** | Kashimo | Rare | Electricity; its ★ can only be used once in your life |
-| **Star Rage** | Yuki | Legendary | Virtual mass, Garuda and a black hole |
-| **Ice Formation** | Uraume | Rare | Freezes the target |
+| **Star Rage** | Yuki | Legendary | Virtual Mass from 0 to 5, Garuda and a black hole ([above](#star-rage)) |
+| **Ice Formation** | Uraume | Rare | Freezes the target and the battlefield |
 | **Comedian** | Takaba | Rare | Gags that raise your Mood |
 | **Sky Manipulation** | Uro | Rare | Uses the sky as a surface |
 | **Black Bird Manipulation** | Mei Mei | Rare | Crows that attack for you, and her axe |
 | **Auspicious Beasts** | Ino | Common | Beasts of the mask; alternating them hits harder |
 | **Love Rendezvous** | Kirara | Common | Stars that keep others from getting close |
 | **Cursed Corpse** | Yaga | Common | Puppets that fight for you ([Puppets](Puppets)) |
-| **Brain Transplant** | Kenjaku | Legendary | Takes the body of whoever it kills; never rolled when awakening |
+| **Brain Transplant** | Kenjaku | Legendary | Takes the body of whoever it kills (the spot is marked only for you for 30 s and taken from the HUD bar); never rolled when awakening |
 | **Idle Death Gamble** | Hakari | Rare | Fever and an immortal jackpot |
 | **Kenjaku** | Boss Kenjaku | Unique | Boss only: cursed spirits and anti-gravity |
 

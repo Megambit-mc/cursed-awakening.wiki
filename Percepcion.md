@@ -17,6 +17,8 @@ Mientras mantienes **X** ves el contorno de las presencias a tu alrededor, aunqu
 
 Una **Vasija** se ve del color de su anfitrión (con Sukuna, carmesí rosado; con Ryu, azul claro; sin anfitrión, cian apagado).
 
+**El Reforzamiento de los demás** (llamas del color de su energía con contorno de tinta) solo se ve **dentro de tu alcance de Sensing**, sin necesidad de mantener X. Al de la Restricción Celestial de energía solo lo ves con las **Gafas de Maki** puestas.
+
 ## Lectura de reservas
 Mientras usas el Sensing, **mira a alguien** (jugador, NPC, maldición o catástrofe) y sentirás su energía, sin cifras. Sale en la **ficha del objetivo** (arriba a la izquierda por defecto; se cambia en **K → Ajustes → Objetivo**), nunca bajo la mira.
 
@@ -37,7 +39,7 @@ Arte pasivo (**Sensing 40**): ves un **▲** del color de su energía sobre quie
 ## Seis Ojos
 Rasgo innato rarísimo (0,5 % al nacer; ×4 con el Linaje Gojo; también se obtiene con el objeto **Seis Ojos** que suelta Gojo).
 - **Sensing gratis**, el doble de lejos y siempre detallado.
-- **Panel de los Seis Ojos** en la ficha del objetivo: de lo que miras a 32 bloques o menos ves nombre, grado y especie, vida, **CE restante**, técnica y Maestría, **qué está usando** (Reforzamiento, RCT, Guardia, defensas, qué carga), su **estado** (dominio, agotamiento, Zona, supresión, Daño cerebral, Esfuerzo) y sus stats, incluidos sus rasgos **latentes**.
+- **Panel de los Seis Ojos** en la ficha del objetivo: de lo que miras a 32 bloques o menos ves nombre, grado y especie, vida, **CE restante**, técnica y Maestría, **qué está usando** (Reforzamiento, RCT, Guardia, defensas, qué carga), su **estado** (dominio, agotamiento, Zona, supresión, Daño cerebral, Esfuerzo), su **Poder y Defensa** (las invocaciones, las de su dueño) y sus stats, incluidos sus rasgos **latentes**.
 - Cuánto enseña se elige en **K → Ajustes**: **Breve** (nombre, vida y CE), **Normal** (+ qué hace) o **Completo** (+ quién es y stats).
 - La Restricción Celestial de energía tampoco se lee con los Seis Ojos.
 - Además: todo cuesta la mitad de CE, +15 de refinamiento de dominio y el agotamiento no apaga el Infinito (ver [Orígenes](Origenes)).

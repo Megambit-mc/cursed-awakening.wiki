@@ -2,7 +2,7 @@
 
 Todos los comandos del mod empiezan por **`/ce`** y son **solo para operadores** (nivel de permiso 2; en un mundo de un jugador, con los trucos activados). Un jugador normal no necesita ninguno: todo se hace con las teclas y la pantalla **K**.
 
-> **Actúan sobre quien los escribe.** Ninguno acepta un jugador como objetivo. Para probar algo en otro jugador, tiene que escribirlo él siendo operador.
+> **Jugador opcional al final:** los comandos que tocan a un jugador aceptan uno o varios al final: `/ce grade set 5 Steve`, `/ce setstat all 200 @a`, `/ce stats @p`. Sin él actúan sobre quien los escribe. Quien lo escribe ve a quién se aplicó y el jugador cambiado recibe un aviso con el comando; las consultas (`get`, `stats`, `grade`, `mastery`, `color`, `fingers`, `quest`, `exorcism` sin más) no avisan. Desde la consola del servidor funcionan indicando el jugador. **No lo llevan** `/ce npc`, `/ce config`, `/ce balance` ni `/ce technique list`.
 
 Lo que va entre `< >` es obligatorio; lo que va entre `[ ]`, opcional; `a|b` = una de las dos.
 

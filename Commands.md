@@ -2,7 +2,7 @@
 
 Every command in the mod starts with **`/ce`** and is **for operators only** (permission level 2; in singleplayer, with cheats on). A regular player doesn't need any: everything is done with the keys and the **K** screen.
 
-> **They act on whoever types them.** None of them takes a player as a target. To test something on another player, they have to type it themselves as an operator.
+> **Optional player at the end:** commands that touch a player accept one or more at the end: `/ce grade set 5 Steve`, `/ce setstat all 200 @a`, `/ce stats @p`. Without it they act on whoever types them. Whoever types it sees who was changed and the changed player gets a notice with the command; queries (`get`, `stats`, `grade`, `mastery`, `color`, `fingers`, `quest`, `exorcism` alone) don't notify. They also work from the server console by naming the player. **Not for** `/ce npc`, `/ce config`, `/ce balance` or `/ce technique list`.
 
 `< >` is required; `[ ]` is optional; `a|b` = one of the two.
 

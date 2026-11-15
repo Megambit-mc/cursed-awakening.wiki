@@ -25,6 +25,7 @@ Those who have a weapon in the series carry it (Nanami his blade, Mei Mei her ax
 - **Range:** ranged users keep you at 6–14 blocks; melee users come for you. They dodge projectiles and charged attacks (more the higher their grade).
 - **They only know what they could know:** they find out about your Infinity when it stops them, your technique when they see it and that you're a Heavenly Restriction when their domain doesn't affect you. If they've never seen it, they act as if you didn't have it.
 - **Defenses:** inside your domain they answer with theirs or a defense (Falling Blossom Emotion, Simple Domain or Hollow Wicker Basket) and come for you. Against an Infinity they already know about, they use Domain Amplification.
+- **Reinforcement:** shows as flames of their colour (only within your Sensing range) and their energy flow depends on their grade: low-grade ones barely reinforce their fists.
 - **Energy:** they switch off expensive toggles when low on CE, heal with RCT below 60% health and retreat if they can heal.
 
 ## See also

@@ -2,7 +2,7 @@
 
 Un RPG de Jujutsu Kaisen para **Fabric 1.21.1**. Naces hechicero, Restricción Celestial o Vasija; despiertas una técnica innata; la dominas combatiendo contra espíritus malditos y asciendes de Grado 4 a Grado Especial hasta desplegar tu propia Expansión de Dominio.
 
-> **Versión actual: 1.7.0 — The Cursed Update** (publicada el 9 nov 2026). Ver [Versiones](Versiones).
+> **Versión actual: 1.7.1 — The Bestiary Update** (publicada el 15 nov 2026). Ver [Versiones](Versiones).
 
 ## Empieza aquí
 1. **[Primeros pasos](Primeros-pasos):** instalar, tu origen y tu primera hora.
@@ -18,7 +18,7 @@ Un RPG de Jujutsu Kaisen para **Fabric 1.21.1**. Naces hechicero, Restricción C
 - **[Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebral):** qué pasa después de una Técnica Máxima o un dominio.
 
 ## Mundo
-- **[Maldiciones](Maldiciones)**, **[Jefes](Jefes)**, **[Hechiceros NPC](Hechiceros-NPC)** y **[Objetos](Objetos)**
+- **[Maldiciones](Maldiciones)** (con el bestiario de las 95), **[Jefes](Jefes)**, **[Hechiceros NPC](Hechiceros-NPC)** y **[Objetos](Objetos)**
 - **[Aparición](Aparicion):** cuándo y dónde sale cada cosa.
 - **[Mundo](Mundo):** biomas malditos, nidos y lugares guardados.
 

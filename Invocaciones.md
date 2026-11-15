@@ -4,7 +4,9 @@ Las **invocaciones** luchan a tu lado: los shikigamis de las **Diez Sombras**, R
 
 ## Reglas comunes
 - **Mantenimiento:** gastan CE por segundo mientras están fuera (hasta −50 % con Control). **Cuanto más tiempo fuera, más caro:** +50 % por minuto (a los 4 min, el triple). Guardarlas y sacarlas no reinicia el reloj salvo que pasen 1 min guardadas.
-- **Crecen contigo:** su vida sube con tu nivel y tu Control (hasta ×3) y sus golpes llevan parte de tu potencia de técnica. Las de mucha vida (más de 200: Mahoraga, Agito, Elefante, Rika, las maldiciones de Geto…) heredan menos dureza, así que una técnica fuerte las tumba en un par de golpes.
+- **Varias a la vez cuestan más:** cada invocación de más con mantenimiento encarece a todas un 50 % (tres fuera = el doble cada una).
+- **Crecen contigo:** tienen **tu Defensa** y su vida crece con la potencia de tu Output (×1 a ×3); sus golpes llevan parte de tu potencia de técnica. Contra un atacante de su grado aguantan unas 8 técnicas las pequeñas, unas 12 las grandes, unas 20 Mahoraga y unas 60 Rika. Las maldiciones de Geto tienen la vida y la Defensa de su grado.
+- **Recuerdan sus heridas:** guardar un shikigami herido (o una maldición de Geto) ya no lo cura: vuelve igual de herido y se recupera del todo tras 60 s guardado.
 - **Agotamiento:** las que sacaste antes **siguen fuera** cuando tu técnica se agota (por ejemplo al cerrar tu dominio); solo no puedes sacar más hasta que pase.
 - **Te siguen:** si se quedan atrás corren más; atascadas 3 s, vuelven a tu lado por la sombra. Se disipan si te alejas más de 64 bloques.
 - **El Infinito** para sus efectos físicos (lengua, sujetar, derribar, empujar…).
@@ -37,9 +39,9 @@ Sapo, Buey, Ciervo, Tigre, Elefante, Gran Serpiente y Mahoraga hay que **domarlo
 - La **Gran Serpiente** es de supervivencia: 20 s de emboscadas (una sombra bajo tus pies avisa).
 
 ## Mahoraga
-**★ Mahoraga** (350 CE): gólem gigante (570-600 de vida) que se regenera un 1 % por segundo.
+**★ Mahoraga** (350 CE): gólem gigante que se regenera un 1 % por segundo. Su rueda gira con un anillo dorado y el rótulo 「適応」 con lo que adaptó.
 - **Rueda de adaptación:** por cada tipo de daño (golpes, proyectiles, fuego, explosiones y cada técnica por separado) gira al recibir el 12 % de su vida en ese tipo: **−11 % por giro**, hasta 8 giros (−88 %), y se cura un 4 %. Cada invocación empieza de cero. Contra el Infinito gira al golpearlo; con 8 giros lo atraviesa.
-- **Espada de la Extinción** (cada 8 s): **extermina** a las maldiciones normales y de Grado Especial; ×5 a catástrofes y jefes.
+- **Espada de Exterminio** (cada 8 s): **extermina** a las maldiciones normales y de Grado Especial; ×5 a catástrofes y jefes.
 - Desde la 1.6: no agota tu técnica, es más rápido, **rompe bloques** de camino a su objetivo, hereda las adaptaciones de tu Rueda y, adaptado del todo a un dominio enemigo, **lo rompe**.
 - **Domado** es un interruptor: lucha mientras pagues su mantenimiento (30 CE/s, el más caro de la técnica). Úsalo otra vez para devolverlo a la sombra.
 - **Ritual abierto:** ataca a todo lo cercano y cualquiera puede ayudar. Su poder es el 70 % del tuyo, como mínimo uno muy alto: casi imposible antes de Grado Especial.
@@ -51,8 +53,10 @@ Sapo, Buey, Ciervo, Tigre, Elefante, Gran Serpiente y Mahoraga hay que **domarlo
 ## Otras invocaciones
 | Invocación | Técnica | Notas |
 |---|---|---|
-| **Rika** | Copia | Fase 1: sin límite ni mantenimiento, pero **salvaje** (ataca lo que tenga cerca). Fase 2: 5 min y almacén de CE. En fase 2 solo ataca a quien ataca o amenaza a Yuta y a las maldiciones cercanas |
-| **Maldiciones de Geto** | Espíritus Malditos | Absorbes maldiciones debilitadas y las sacas con Liberar. Almacén y maldiciones fuera sin límite, crecen con tu poder, Liberar agachado saca una tanda y una cercana te cubre el 40 % de cada golpe. Absorber mirando a una tuya la devuelve al almacén (agachado, todas); el menú (agachado + Absorber sin maldiciones fuera) elige Uzumaki con las débiles o las fuertes y tiene «Retirar todas» |
+| **Rika** | Copia | Fase 1: sin límite ni mantenimiento, pero **salvaje** (ataca lo que tenga cerca). Fase 2: 5 min y almacén de CE. En fase 2 solo ataca a quien ataca o amenaza a Yuta y a las maldiciones cercanas. **Reina de las Maldiciones:** su Poder es 100 + 40 % del de Yuta, su Defensa nunca baja de la de una maldición de Grado Especial y sus golpes pesan según su Poder contra maldiciones, hechiceros y jefes (no contra jugadores), el doble contra maldiciones que no son jefes: aun con un Yuta de grado bajo vence a maldiciones de Grado Especial como el Portador del Dedo. Su menú tiene pantalla propia (repertorio, dominio, biblioteca con los iconos de verdad y almacén) |
+| **Maldiciones de Geto** | Espíritus Malditos | Absorbes maldiciones debilitadas y las sacas con Liberar. Almacén y maldiciones fuera sin límite, crecen con tu poder, Liberar agachado saca una tanda y una cercana te cubre el 40 % de cada golpe. Absorber mirando a una tuya la devuelve al almacén (agachado, todas). El menú (agachado + Absorber sin maldiciones fuera) es una **pantalla de inventario** por grado con el huevo de cada maldición, cuántas puedes sacar y un barrido en las que descansan; haz clic en una para ver su modelo y elegirla para Liberar. Abajo: Automático, Uzumaki (débiles o fuertes) y Retirar |
+| **Maldición Voladora** | Espíritus Malditos | El **Pelícano Maldito** de *Jujutsu Kaisen 0*: vuela con el cuerpo horizontal y lleva **hasta 3 jugadores** en fila (los demás suben detrás con clic derecho; solo Geto lo dirige y si baja, bajan todos). Sin el Pelícano guardado, la **Raya Maldita** lleva a uno |
+| **Garuda** | Furia Estelar | Una serpiente de vértebras blanco hueso con cráneo de ojos naranjas que brillan, dos púas de metal en el hocico y cuchillas de cristal lavanda en el lomo. Sale de tu mano, se estira como un látigo y se puede hacer bola o enroscarse en alguien. Ver [Técnicas](Tecnicas#furia-estelar) |
 | **Títeres** | Manipulación de Cadáveres | Ver [Títeres](Titeres) |
 | **Ryu** | Bestias Auspiciosas | Se queda como shikigami |
 | **Cuervos** | Manipulación de Cuervos | Tres cuervos que se lanzan contra tu enemigo |

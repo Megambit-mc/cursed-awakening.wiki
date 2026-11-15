@@ -1,9 +1,9 @@
 <p align="center"><b>Jujutsu Kaisen: Cursed Awakening</b> — Fabric 1.21.1</p>
 
-<p align="center">✅ <b>1.7.0 — The Cursed Update</b> (released Nov 9 · publicada el 9 nov)</p>
+<p align="center">✅ <b>1.7.1 — The Bestiary Update</b> (released Nov 15 · publicada el 15 nov)</p>
 
 ## 🇬🇧 English
-Welcome to the wiki! Start with **[Getting Started](Getting-Started)**, then check the **[Controls](Controls)**. The wiki describes the released version, 1.7.0.
+Welcome to the wiki! Start with **[Getting Started](Getting-Started)**, then check the **[Controls](Controls)**. The wiki describes the released version, 1.7.1.
 
 **Basics:** [Getting Started](Getting-Started) · [Controls](Controls) · [Progression](Progression) · [Burnout and Brain Damage](Burnout-and-Brain-Damage)
 
@@ -14,7 +14,7 @@ Welcome to the wiki! Start with **[Getting Started](Getting-Started)**, then che
 **More:** [Server Guide](Server-Guide) · [Commands](Commands) · [Versions](Versions) · [FAQ](FAQ)
 
 ## 🇪🇸 Español
-¡Bienvenido a la wiki! Empieza por **[Primeros pasos](Primeros-pasos)** y luego mira los **[Controles](Controles)**. La wiki describe la versión publicada, la 1.7.0.
+¡Bienvenido a la wiki! Empieza por **[Primeros pasos](Primeros-pasos)** y luego mira los **[Controles](Controles)**. La wiki describe la versión publicada, la 1.7.1.
 
 **Lo básico:** [Primeros pasos](Primeros-pasos) · [Controles](Controles) · [Progresión](Progresion) · [Agotamiento y Daño cerebral](Agotamiento-y-Dano-cerebral)
 

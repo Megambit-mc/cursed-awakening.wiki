@@ -2,15 +2,31 @@
 
 | Version | Status | Date |
 |---|---|---|
-| **1.7.0 — The Cursed Update** | ✅ **Released** (the one you download) | Nov 9, 2026 |
+| **1.7.1 — The Bestiary Update** | ✅ **Released** (the one you download) | Nov 15, 2026 |
+| 1.7.0 — The Cursed Update | Previous | Nov 9, 2026 |
 | 1.6.0 — The Arsenal Update | Previous | Nov 6, 2026 |
 | 1.5.0 — The Awakening Update | Previous | Nov 2, 2026 |
-| 1.7.1 — The Bestiary Update | 📋 In design: more curses and behaviours | — |
-| 1.8 | 📋 Planned: missions, story and factions | — |
+| 1.8 — The Jujutsu High Update | 📋 In design: Tokyo Jujutsu High, the story, missions and reputation | — |
 
 **Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). The [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page is **under review**: until it's approved it says "Project not found". The full list of changes is in the [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) and what's left, in the [milestones](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
 > **If you played 1.4 or 1.5:** the game crashed when joining a world because a library was missing from the mod. It's fixed since 1.6.0.
+
+## 1.7.1 — The Bestiary Update (released Nov 15)
+The second half of the curse update. 1.7.0 worlds work; rebuilt structures only appear in **new chunks**.
+- **[Bestiary](Curses#bestiary): 50 new curses**, each with its own model: 12 from the Night Parade of a Hundred Demons (the Giant Catfish that swims through the sky, the Hungry Gaki that grows with every person it kills…), 18 more from the anime (Kenjaku's Stone Oni, the Cursed Samurai, the Bandaged Curse, Geto's blue-flame Nensho…) and 20 born from human fears *(original)*: The Follower, the Mirror Curse, the Rain Woman and three Special Grades with their own domain. New behaviours, **spawn eggs** for all 95, different sizes and a bestiary entry in **K → Record**.
+- **Cursed Pelican:** Geto's Flying Curse carries up to 3 players. Names as in the anime: Warty Toad, Red-Mouthed Worm, Cursed Pelican.
+- **[Calamities](Techniques#calamities):** Sukuna slices through buildings and his open Shrine razes ring by ring; Uraume freezes the battlefield; Meteor, Uzumaki, Blue and Mythical Beast Amber wreck things on a large scale.
+- **[Star Rage](Techniques#star-rage) reworked:** Virtual Mass from 0 to 5, Garuda Ball and Garuda Wrap (with a new Garuda model) and a Black Hole that levels everything.
+- **Not a single Minecraft particle:** every technique, domain, Art, shikigami, boss, curse, item and block uses the mod's own ink-and-colour effects. Reinforcement is flames of your colour and Reverse Cursed Technique glows white.
+- **[New screens](Controls#the-sorcerer-screen-k):** a renewed K (Technique and Arts as grids, Profile, Guide, Power and Defense), its own screen for every menu (Altar, Geto, Rika, Tank, Workbench, Brain Transplant, trial), high contrast and screen size.
+- **[Simpler power](Progression#power-and-defense):** everyone has a visible **Defense**; no hidden bonuses for out-ranking; one-hit limits only for players, Rika and bosses. **No autoclicker abuse:** Black Flash and on-hit effects need a charged attack.
+- **[Anti-domain techniques](Domains#defenses) as in the source** and a **[cursed energy flow](Cursed-Energy#cursed-energy-flow)** that grows with you.
+- **[Places](World) rebuilt:** a 3-storey Sugisawa High, a walled Eishu Reformatory, Yasohachi Bridge, a temple graveyard and the hospital; structures rarer and spread out.
+- **Training Dummy**, cursed clothing grades, more uses for Cursed Residue, **relic offering**, "Obtained from" on every item, latent traits from birth and the Vessel's own mission.
+- **Balance:** summons with their owner's Defense that remember their wounds, Rika as Queen of Curses, boss Geto and Kenjaku running out of curses, full CE on respawn.
+- **[Commands](Commands)** with an optional player (`/ce grade set 5 Steve`), a much lighter server, **REI** support.
+- **Fixes:** single-edged weapons held edge down and the Inverted Spear upright ([#2](https://github.com/Megambit-mc/cursed-awakening/issues/2)); EMI shows recipes again; Kamo's bow aims at the crosshair.
 
 ## 1.7.0 — The Cursed Update (released Nov 9)
 More curses, more world and more for Cursed Spirit Manipulation:
@@ -22,7 +38,6 @@ More curses, more world and more for Cursed Spirit Manipulation:
 - **[Energy Heavenly Restriction](Origins) reworked:** Celestial Body without CE, Physical that rises on its own up to 300, senses with X, regeneration, no fall damage, walks through Veils and **7 new Body Arts** ([Jujutsu Arts](Jujutsu-Arts)). Toji and Maki use them too.
 - **Vessels are born with cursed energy** and host relics are all equally likely.
 - **[Curses](Curses):** four missing ones from the series (Eishu Cursed Womb, Ubusunagami, Geto's Semi-Grade 1 Curse and the Head Necklace Curse), the Finger Bearer becomes Special Grade, **swarms that grow with your grade** and new looks for many.
-- **Overwhelming power:** two grades above, you exorcise weak curses in one blow.
 - **Easier first minutes:** Grade 4 and 3 curses without toughness, with ranged attacks at most every 10 s; flying ones stay close to the ground (unless they're reaching you).
 - **Guardians by grade:** structure guardians only appear with a player of a high enough grade nearby, and a boss structure's guardian wakes with a **right-click on the altar**.
 - **A stronger Geto:** no limit on storage or curses out, and they grow with him; batches with Shift + Release; a curse shield; he swallows Curse Orbs. His relic is renamed **Orb of a Thousand Curses**.

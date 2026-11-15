@@ -4,6 +4,7 @@ Con la **Manipulación de Cadáveres** (la técnica de Masamichi Yaga, que compa
 
 ## La Mesa del Titiritero
 - **Receta:** cuerda, lana, tablones y una mesa de trabajo.
+- Clic derecho abre su **pantalla**: los núcleos como un pequeño árbol (Muñeco de Yaga → Títere de Combate y Cadáver Anómalo → Mega Mechamaru) con cuántos llevas, y una receta como la de la mesa de trabajo con tus materiales, la CE y, para el Mega Mechamaru, el Tanque lleno; lo que falta sale en rojo.
 - En ella fabricas **núcleos** (objetos) con materiales y **tu propia CE**:
 
 | Núcleo | Materiales | CE | Títere |
@@ -24,8 +25,8 @@ Los **Núcleos de alma** los sueltan las maldiciones de Grado 2 (10 %), Grado 1 
 
 ## Tanque de CE
 - **Receta:** hierro, cristal y amatista.
-- Guarda hasta **1000 CE**. Clic derecho le pasas 100 de tu CE; agachado + clic derecho ves cuánta tiene.
-- Tus títeres a 16 bloques o menos **gastan del tanque** en vez de tu CE. **Solo lo usan los títeres.**
+- Guarda hasta **1000 CE**. Clic derecho le pasas 100 de tu CE; agachado + clic derecho abre su pantalla (medidor, cargar +100/+1000/Todo y qué lo usa cerca). Los que se tocan forman un depósito ([Gestación](Gestacion#tanques-de-ce)).
+- Tus títeres a 16 bloques o menos **gastan del tanque** en vez de tu CE. También lo usan el Altar de Gestación y la Mesa.
 - Hace falta uno lleno junto a la Mesa para fabricar el núcleo de Mega Mechamaru.
 
 ## Las habilidades
