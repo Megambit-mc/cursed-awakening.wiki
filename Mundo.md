@@ -5,7 +5,7 @@
 Las maldiciones nacen del miedo de la gente, y cada bioma maldito es un miedo. En ellos nacen muchas más maldiciones (ver [Aparición](Aparicion)).
 
 ## Biomas malditos *(inventados)*
-Aparecen como manchas dentro de biomas normales.
+Aparecen como manchas dentro de biomas normales. 🆕 *1.8:* ahora son **más raros** (solo salen en chunks nuevos): tendrás que viajar más para encontrar uno.
 | Bioma | Dentro de | Cómo es | Qué nace más |
 |---|---|---|---|
 | **Tierra Maldita** | llanuras, taigas, bosque oscuro y sabana (rara: una mancha suelta, nunca varias juntas) | Hierba gris violácea, árboles muertos, ceniza y niebla oscura | **Todas** las maldiciones, el triple, **también de día** |

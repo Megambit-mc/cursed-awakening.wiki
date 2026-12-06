@@ -19,8 +19,8 @@ Las **invocaciones** luchan a tu lado: los shikigamis de las **Diez Sombras**, R
 | **Sapo** | G3·M2 | Atrapa con la lengua; te saca de apuros con poca vida |
 | **Escape de Conejos** | G3·M3 | 25 conejos atraen a los enemigos; tú ganas velocidad |
 | **Buey Perforante** · **Funeral del Tigre** | G2·M4 | Embestida en línea · salto que derriba |
-| **Nue** | G2·M5 | Ave que lanza rayos; **se puede montar** |
-| **Ciervo Redondo** | G2·M6 | Cura y apaga las técnicas de los enemigos pegados a él |
+| **Nue** | G2·M5 | Ave que lanza rayos; **se puede montar**. 🆕 *1.8:* modelo nuevo (máscara ósea, alas con chispas); sale de la sombra abriendo las alas |
+| **Ciervo Redondo** | G2·M6 | Cura y apaga las técnicas de los enemigos pegados a él. 🆕 *1.8:* modelo nuevo (astas ramificadas, cuatro ojos); planta las patas y baja las astas mientras cura |
 | **Elefante Máximo** | G1·M7 | Se queda a tu lado y lanza un diluvio cada 15 s (mantenimiento muy caro) |
 | **Gran Serpiente** | G1·M8 | Brota bajo el enemigo, lo sujeta y lo muerde |
 | **★ Mahoraga** | GE·M9 | Ver abajo |

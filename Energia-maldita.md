@@ -30,6 +30,7 @@ Cubres el cuerpo de energía. Escala con la stat **Reforzamiento**.
 | +20-100 % de velocidad, +30-200 % de salto, +2-10 de daño y +10-250 % de daño, hasta −30 % de daño recibido, sin daño de caída. Moverte no gasta hambre | 4-8 CE/s (hasta −75 % con Control). Con el **uniforme del Instituto** completo, −10 % |
 
 - Se ve como en el anime: **llamas del color de tu energía con contorno de tinta** (también en tu brazo en primera persona). Las de otros jugadores, hechiceros NPC y jefes solo las ves dentro de tu alcance de Sensing; la Restricción Celestial, solo con las Gafas de Maki puestas.
+- 🆕 *1.8:* la **regeneración natural** ya no gasta hambre por la vida que no cura, así que con daño pequeño y constante la comida dura mucho más.
 - Con el Reforzamiento encendido ganas un **20 % más de EXP** y puedes conectar un [Destello Negro](Destello-Negro).
 - Quedarte sin CE con él encendido: 3 s de agotamiento de energía.
 
@@ -46,6 +47,18 @@ El Reforzamiento **empieza en los puños** y se extiende a medida que aprendes:
 - Las etapas bajas dan menos velocidad, salto y reducción de daño, pero cuestan menos CE.
 - Al llegar a una etapa nueva la energía sube en anillos por tu cuerpo con su nombre en kanji. Tu etapa, el techo y la barra de práctica se ven en **K → Stats**, bajo Energía.
 - Los hechiceros NPC fluyen según su grado; los jefes, contenidos del todo.
+
+### Movilidad reforzada
+🆕 *Llega en la 1.8 · inventado (no sale del canon).* Con el **Reforzamiento encendido** te mueves como los hechiceros en Shibuya, sin teclas nuevas. Viene con el Reforzamiento (lo tiene todo hechicero) y sale en **K → Artes**.
+| Movimiento | Cómo | Costo |
+|---|---|---|
+| **Dash** | Doble toque de **W, A, S o D**: un impulso corto hacia ese lado | 8 CE, 1 s entre dos |
+| **Doble salto** | **Saltar en el aire** | 6 CE, uno por salto |
+| **Correr por paredes** | En el aire, mantén **W** junto a una pared que tengas al lado: la recorres casi sin caer (1,5-3 s por salto). **Saltar** te impulsa desde ella y te devuelve el doble salto; **agacharte** o soltar W te baja | 3 CE/s |
+
+- Todo es más fuerte con el stat **Reforzamiento** y tu **etapa del flujo** (más flojo en la etapa 1).
+- No funciona mientras puedes volar (creativo o técnicas de vuelo, que usan el doble salto para despegar).
+- 🆕 *1.8:* unas **marcas bajo la mira** enseñan cuánto te queda de pared, si aún tienes el doble salto y cuándo está listo el dash. Se apagan en **K → Ajustes → Estados** (*Movilidad bajo la mira*).
 
 ## Guardia de CE (B, mantener)
 Levantas una barrera de energía delante de ti.

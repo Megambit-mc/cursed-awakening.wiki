@@ -8,7 +8,8 @@
 | Art | Use | Requires | What it does |
 |---|---|---|---|
 | **Reinforcement** | R | Sorcerer | More speed, jump and damage, less damage taken. See [Cursed Energy](Cursed-Energy) |
-| **Weapon Imbuing** | Passive | G4 | With Reinforcement and a sword, axe, trident or mace: +10–50% damage and hurts G2+ spirits |
+| **◆ Reinforced Mobility** 🆕 *1.8, original* | With R on: double-tap W/A/S/D · jump in mid-air · W next to a wall | Sorcerer + Reinforcement | Short dash (8 CE), double jump (6 CE) and wall running (3 CE/s). See [Cursed Energy](Cursed-Energy#reinforced-mobility) |
+| **Weapon Imbuing** | Passive | G4 | With Reinforcement and a sword, axe, trident or mace: +10–50% damage and hurts G2+ spirits. 🆕 *1.8:* the weapon's aura flares when you imbue it and gives off sparks of your CE colour |
 | **Imbued Throw** | Passive | G4 | Arrows and tridents deal more damage, pierce 2 more enemies and count as cursed energy |
 | **Divergent Fist** | Passive | G3, Reinforcement 40 | Every **charged** hit (90% of the attack bar) leaves a second energy impact 0.3 s later (15–45% of the damage) |
 | **CE Guard** | B (hold) | G4 | Blocks 40–75% of frontal damage |

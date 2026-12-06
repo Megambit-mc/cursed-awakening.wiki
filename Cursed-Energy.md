@@ -30,6 +30,7 @@ You coat your body in energy. It scales with the **Reinforcement** stat.
 | +20–100% speed, +30–200% jump, +2–10 damage and +10–250% damage, up to −30% damage taken, no fall damage. Moving doesn't use hunger | 4–8 CE/s (up to −75% with Control). With the full **Jujutsu High uniform**, −10% |
 
 - It looks like the anime: **flames of your energy colour wrapped in black ink** (also on your arm in first person). Other players', sorcerer NPCs' and bosses' flames only show within your Sensing range; Heavenly Restriction only with Maki's Glasses on.
+- 🆕 *1.8:* **natural regeneration** no longer costs hunger for health it doesn't actually heal, so taking small, constant damage no longer drains your food.
 - With Reinforcement on you earn **20% more EXP** and can land a [Black Flash](Black-Flash).
 - Running out of CE with it on: 3 s of energy burnout.
 
@@ -46,6 +47,18 @@ Reinforcement **starts out in your fists** and spreads as you learn:
 - Lower stages give less speed, jump and damage reduction but cost less CE.
 - Reaching a new stage makes your energy surge in rings up your body with the stage's name in kanji. Your stage, cap and practice bar show in **K → Stats**, under Energy.
 - Sorcerer NPCs flow by grade; bosses are fully contained.
+
+### Reinforced Mobility
+🆕 *Coming in 1.8 · original (not from the source).* With **Reinforcement on** you move like the sorcerers in Shibuya, with no new keys. It comes with Reinforcement (every sorcerer has it) and shows in **K → Arts**.
+| Move | How | Cost |
+|---|---|---|
+| **Dash** | Double-tap **W, A, S or D**: a short burst that way | 8 CE, 1 s between dashes |
+| **Double jump** | Press **jump in mid-air** | 6 CE, once per jump |
+| **Wall run** | In mid-air, keep **W** pressed next to a wall at your side: you run along it barely falling (1.5–3 s per jump). **Jump** kicks you off it and gives your double jump back; **crouch** or let go of W to drop | 3 CE/s |
+
+- Everything is stronger with the **Reinforcement** stat and your **flow stage** (weaker at stage 1).
+- It doesn't work while you can fly (creative or flight techniques, which use double jump to take off).
+- 🆕 *1.8:* small **marks under the crosshair** show how long you can keep running on a wall, whether you still have your double jump and when your dash is ready. Turn them off in **K → Settings → Statuses** (*Mobility under crosshair*).
 
 ## CE Guard (hold B)
 You raise an energy barrier in front of you.

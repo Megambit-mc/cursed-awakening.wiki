@@ -5,7 +5,7 @@
 Curses are born from human fear, and each cursed biome is a fear. Far more curses are born in them (see [Spawning](Spawning)).
 
 ## Cursed biomes *(original)*
-They appear as patches inside normal biomes.
+They appear as patches inside normal biomes. 🆕 *1.8:* they're **rarer** now (they only generate in new chunks): expect to travel further to find one.
 | Biome | Inside | What it's like | What spawns more |
 |---|---|---|---|
 | **Cursed Wasteland** | plains, taigas, dark forest and savanna (rare: a single patch, never several next to each other) | Grey-violet grass, dead trees, ash and dark fog | **Every** curse, three times as often, **even in daylight** |

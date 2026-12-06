@@ -23,6 +23,7 @@
 | **Burnout** | Cuts both burnouts (technique and energy) |
 | **The Zone** | Starts at once |
 | **Mastery** | +50 Mastery XP if the hit was from your technique |
+| **Crater** 🆕 *1.8* | If the target is standing on the ground, a small crater opens under their feet (up to 24 blocks, nothing harder than ore; the blocks drop as items). Only where terrain damage is allowed |
 | **Visuals** | Whoever lands it sees the screen go black with red lightning and the "黒閃 BLACK FLASH" title; people nearby see the impact |
 
 **Limits**

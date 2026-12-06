@@ -23,6 +23,8 @@ tiempo que el agotamiento que querías saltarte.
 | **Daño cerebral II** (y estar atrapado en el Vacío Infinito) | Además, **moverte y atacar**, y activar **cualquier cosa**: Artes, RCT, Guardia y defensas de dominio (tampoco saltan los Pétalos Caídos; la Canasta o el Dominio Simple encendidos se deshacen) | Nada: quedas a merced del rival unos segundos. La RCT no lo acorta |
 | **Confiscación** (Juicio del Juez, sello del Ángel) | Técnica innata, copias y dominio | Artes, RCT, Reforzamiento |
 
+🆕 *1.8:* el **daño cerebral** (y quedarte dormido por el Habla Maldita) le quita el color a la pantalla, menos que el Vacío Infinito, con una viñeta que late: un pulso en las sienes con el daño cerebral y párpados pesados al dormir. Sigue el ajuste *Atmósfera*.
+
 En cualquier Burnout puedes **terminar** algo que ya estaba activo (cerrar tu dominio, detonar un Púrpura).
 
 ---

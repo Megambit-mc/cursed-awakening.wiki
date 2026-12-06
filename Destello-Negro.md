@@ -23,6 +23,7 @@ El **Destello Negro** (黒閃) es un golpe cuerpo a cuerpo en el que la energía
 | **Agotamiento** | Corta los dos Burnouts (de técnica y de energía) |
 | **La Zona** | Se activa al momento |
 | **Maestría** | +50 de XP de Maestría si el golpe era de tu técnica |
+| **Cráter** 🆕 *1.8* | Si el golpeado está en el suelo, se abre un cráter pequeño bajo sus pies (hasta 24 bloques, nada más duro que una mena; los bloques sueltan su objeto). Solo donde se permite dañar el terreno |
 | **Efecto** | Quien lo conecta ve la pantalla en negro con rayos rojos y el rótulo «黒閃 DESTELLO NEGRO»; los de alrededor ven el impacto |
 
 **Límites**

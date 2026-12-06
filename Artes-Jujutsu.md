@@ -8,7 +8,8 @@ Las **Artes Jujutsu** son las habilidades universales: no dependen de tu técnic
 | Arte | Uso | Pide | Qué hace |
 |---|---|---|---|
 | **Reforzamiento** | R | Hechicero | Más velocidad, salto y daño, menos daño recibido. Ver [Energía maldita](Energia-maldita) |
-| **Imbuir arma** | Pasiva | G4 | Con Reforzamiento y espada, hacha, tridente o maza: +10-50 % de daño y daña a espíritus G2+ |
+| **◆ Movilidad reforzada** 🆕 *1.8, inventado* | Con R encendido: doble toque de W/A/S/D · saltar en el aire · W junto a una pared | Hechicero + Reforzamiento | Dash corto (8 CE), doble salto (6 CE) y correr por paredes (3 CE/s). Ver [Energía maldita](Energia-maldita#movilidad-reforzada) |
+| **Imbuir arma** | Pasiva | G4 | Con Reforzamiento y espada, hacha, tridente o maza: +10-50 % de daño y daña a espíritus G2+. 🆕 *1.8:* el aura del arma da un fogonazo al imbuirla y suelta chispas del color de tu CE |
 | **Lanzamiento imbuido** | Pasiva | G4 | Flechas y tridentes con más daño, atraviesan 2 enemigos más y cuentan como energía maldita |
 | **Puño Divergente** | Pasiva | G3, Reforzamiento 40 | Cada golpe **cargado** (90 % de la barra de ataque) deja un segundo impacto de energía 0,3 s después (15-45 % del daño) |
 | **Guardia de CE** | B (mantener) | G4 | Bloquea el 40-75 % del daño frontal |
