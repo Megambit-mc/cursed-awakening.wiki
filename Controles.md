@@ -38,7 +38,7 @@ Todas las teclas se cambian en *Opciones → Controles → JJK*. La pestaña **G
 |---|---|
 | **Stats** | Tus 9 stats con el botón **+** (Shift = 5, Ctrl = 10) y su aptitud, qué da cada punto y el daño de tu puño; tu **Poder** y tu **Defensa** ([Progresión](Progresion#poder-y-defensa)) y tu etapa de **flujo de energía maldita** ([Energía maldita](Energia-maldita#flujo-de-energía-maldita)). Pasa el ratón para el detalle |
 | **Técnica** | Tus habilidades en una cuadrícula de iconos con una ficha de detalle (costo, enfriamiento, mantenimiento, daño, requisitos); arriba, tu Maestría. 🆕 *1.8:* un conmutador **Cuadrícula \| Árbol** ([Progresión](Progresion)); las bloqueadas cuyo grado ya cumples enseñan «M6» (la Maestría que te falta) y el **siguiente desbloqueo** lleva marco dorado |
-| **Artes** | Las 36 Artes Jujutsu en una cuadrícula de iconos por grupo, con la misma ficha de detalle. 🆕 *1.8:* cada grupo cuenta cuántas tienes |
+| **Artes** | Las 45 Artes Jujutsu en una cuadrícula de iconos por grupo, con la misma ficha de detalle. 🆕 *1.8:* cada grupo cuenta cuántas tienes |
 | **Votos** | Sellar y romper Votos Vinculantes |
 | **Cacería** | Requisitos para el siguiente grado y tus muertes |
 | **Diario** 🆕 *1.8* | La historia en curso, tu encargo actual, tu reputación con el Instituto y las misiones terminadas |

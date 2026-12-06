@@ -83,7 +83,7 @@ La **Espada del Verdugo** de Higuruma brilla en la oscuridad (en la mano, en el 
 
 Cómo funciona todo: [Gestación](Gestacion).
 
-**Huevos de aparición:** cada una de las 95 maldiciones tiene el suyo, en la pestaña creativa del mod y en la de huevos.
+**Huevos de aparición:** cada una de las 96 maldiciones tiene el suyo, en la pestaña creativa del mod y en la de huevos.
 
 Reliquias de jefe y de anfitrión: [Jefes](Jefes) y [Orígenes](Origenes). Las reliquias de jefe que ya no te sirven se ofrecen en el Altar de Gestación ([Gestación](Gestacion)).
 

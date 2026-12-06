@@ -83,7 +83,7 @@ Higuruma's **Executioner's Sword** glows in the dark (in your hand, on the groun
 
 How it all works: [Gestation](Gestation).
 
-**Spawn eggs:** each of the 95 curses has its own, in the mod's creative tab and the Spawn Eggs tab.
+**Spawn eggs:** each of the 96 curses has its own, in the mod's creative tab and the Spawn Eggs tab.
 
 Boss and host relics: [Bosses](Bosses) and [Origins](Origins). Boss relics you no longer need can be offered at the Gestation Altar ([Gestation](Gestation)).
 

@@ -38,7 +38,7 @@ All keys can be changed in *Options → Controls → JJK*. The **Guide** tab of 
 |---|---|
 | **Stats** | Your 9 stats with the **+** button (Shift = 5, Ctrl = 10) and their aptitude, what each point gives and your punch damage; your **Power** and **Defense** ([Progression](Progression#power-and-defense)) and your **cursed energy flow** stage ([Cursed Energy](Cursed-Energy#cursed-energy-flow)). Hover for details |
 | **Technique** | Your abilities as an icon grid with a detail card (cost, cooldown, upkeep, damage, requirements); your Mastery on top. 🆕 *1.8:* a **Grid \| Tree** switch ([Progression](Progression)); locked abilities whose grade you already meet show «M6» (the Mastery you still need) and the **next unlock** has a gold frame |
-| **Arts** | The 36 Jujutsu Arts as an icon grid by group, with the same detail card. 🆕 *1.8:* each group shows how many you have |
+| **Arts** | The 45 Jujutsu Arts as an icon grid by group, with the same detail card. 🆕 *1.8:* each group shows how many you have |
 | **Vows** | Seal and break Binding Vows |
 | **Hunt** | Requirements for the next grade and your kills |
 | **Journal** 🆕 *1.8* | The story in progress, your current contract, your reputation with the Institute and the quests you've finished |
