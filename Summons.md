@@ -19,8 +19,8 @@
 | **Toad** | G3·M2 | Grabs with its tongue; pulls you out of trouble when you're low |
 | **Rabbit Escape** | G3·M3 | 25 rabbits draw enemies away; you gain speed |
 | **Piercing Ox** · **Tiger Funeral** | G2·M4 | Charge in a straight line · a pounce that knocks down |
-| **Nue** | G2·M5 | A bird that throws lightning; **you can ride it**. 🆕 *1.8:* new model (bone mask, wings with crackling sparks); it bursts out of the shadow spreading its wings |
-| **Round Deer** | G2·M6 | Heals and switches off the techniques of enemies right next to it. 🆕 *1.8:* new model (branching antlers, four eyes); it plants its legs and lowers its antlers while it heals |
+| **Nue** | G2·M5 | A bird that throws lightning; **you can ride it**. New model (bone mask, wings with crackling sparks); it bursts out of the shadow spreading its wings |
+| **Round Deer** | G2·M6 | Heals and switches off the techniques of enemies right next to it. New model (branching antlers, four eyes); it plants its legs and lowers its antlers while it heals |
 | **Max Elephant** | G1·M7 | Stays by your side and unleashes a deluge every 15 s (very expensive upkeep) |
 | **Great Serpent** | G1·M8 | Bursts up under the enemy, holds it and bites |
 | **★ Mahoraga** | SG·M9 | See below |

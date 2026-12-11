@@ -49,7 +49,7 @@ Kills of a higher grade also count. Without an innate technique, no Mastery is r
 | **★ Maximum Technique** | G1 · M7 |
 | **◆ Domain Expansion** | Special Grade · M10 |
 
-The **K → Technique** tab shows the next ability you can unlock and what's missing. 🆕 *1.8:* its **Grid | Tree** switch shows your abilities as a tree, grouped by the grade that unlocks them (G4 → Special Grade), with how many you have of each step and, on hover, what each one needs. It's only a guide: no extra perks.
+The **K → Technique** tab shows the next ability you can unlock and what's missing. Its **Grid | Tree** switch shows your abilities as a tree, grouped by the grade that unlocks them (G4 → Special Grade), with how many you have of each step and, on hover, what each one needs. It's only a guide: no extra perks.
 
 ## Power and Defense
 Everyone with cursed energy has a **Power**, and from it comes their **Defense**: the % of damage they don't take, always on.

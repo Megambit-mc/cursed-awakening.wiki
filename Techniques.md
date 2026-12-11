@@ -59,7 +59,7 @@ Yuki's technique was reworked in 1.7.1:
 - **Gravity** is now part of the **Black Hole**, which pulls in everything within 40+ blocks for 10 s, spins an accretion disc and swallows the terrain in that radius. Its damage grows with your mass; **at mass 5 it kills everyone** (bosses lose half their health) piercing Infinity… **and you too**.
 
 ## Poses
-🆕 *1.8:* using, charging or holding a technique plays a pose (you see it from the third-person view and other players see it too):
+Using, charging or holding a technique plays a pose (you see it from the third-person view and other players see it too):
 - **Gestures of their own:** Shrine slashes and chops by hand, Blood Manipulation presses its palms together, Boogie Woogie claps (and fakes a clap with Feint), Cursed Speech raises a hand to the mouth, Ratio strikes with its blade, Kashimo throws charged punches.
 - **Ten Shadows hand signs:** each shikigami and shadow move has its own shadow-puppet sign (dog, Nue, toad, serpent, rabbit, elephant, deer, ox, tiger, Mahoraga…).
 - **Domains:** every Domain Expansion makes one of seven hand signs adjusted to its technique.

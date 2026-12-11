@@ -60,7 +60,7 @@ El **Velo** (G3, Barrera 10, 40 CE) **no es un dominio**: una cúpula de bloques
 | **Vacío Infinito** | Ilimitado | Daño cerebral II a todos. **Mayús**: versión de 0,2 s sin cúpula |
 | **Santuario Malévolo** | Santuario | Cerrado (*inventado*) o, con **Mayús** y Barrera 60, abierto: arrasa todo **desde el centro hacia fuera**, anillo a anillo, hasta el suelo (hasta 70 bloques). La **Fuga** dentro (o justo después) es una explosión termobárica que recorre toda la zona |
 | **Jardín Sombrío de Quimeras** | Diez Sombras | Incompleto: pantano que hunde; duplica tus shikigamis |
-| **Sentencia Mortal** | Técnica del Juez | Un juicio: el culpable pierde su técnica |
+| **Juicio Mortal** | Técnica del Juez | Un juicio: el culpable pierde su técnica |
 | **Profusión del Útero** | Trasplante de Cerebro | Abierto; golpe garantizado de la técnica que posees |
 | **Vientre Maldito** | Maldiciones de Grado Especial | 5 de daño por segundo y Lentitud II |
 

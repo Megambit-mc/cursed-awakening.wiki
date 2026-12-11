@@ -49,7 +49,7 @@ Las muertes de un grado más alto también cuentan. Si no tienes técnica innata
 | **★ Técnica Máxima** | G1 · M7 |
 | **◆ Expansión de Dominio** | Grado Especial · M10 |
 
-La pestaña **K → Técnica** muestra arriba la siguiente habilidad que puedes desbloquear y qué te falta. 🆕 *1.8:* su conmutador **Cuadrícula | Árbol** enseña tus habilidades como un árbol, agrupadas por el grado que las desbloquea (G4 → Grado Especial), con cuántas tienes de cada escalón y, al pasar el ratón, qué pide cada una. Solo informa: no da ventajas extra.
+La pestaña **K → Técnica** muestra arriba la siguiente habilidad que puedes desbloquear y qué te falta. Su conmutador **Cuadrícula | Árbol** enseña tus habilidades como un árbol, agrupadas por el grado que las desbloquea (G4 → Grado Especial), con cuántas tienes de cada escalón y, al pasar el ratón, qué pide cada una. Solo informa: no da ventajas extra.
 
 ## Poder y Defensa
 Todo el que tiene energía maldita tiene un **Poder**, y de él sale su **Defensa**: el % de daño que no recibe, siempre activo.

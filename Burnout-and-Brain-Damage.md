@@ -20,7 +20,7 @@ Your innate technique is a muscle: the big ones (**Maximum Technique** and **Dom
 | **Brain damage II** (and being trapped in Unlimited Void) | Also **moving and attacking**, and activating **anything**: Arts, RCT, Guard and domain defenses (Falling Blossom Emotion doesn't trigger either; an active Basket or Simple Domain falls apart) | Nothing: you're at your rival's mercy for a few seconds. RCT doesn't shorten it |
 | **Confiscation** (Judgeman's verdict, the Angel's seal) | Innate technique, copies and domain | Arts, RCT, Reinforcement |
 
-🆕 *1.8:* **brain damage** (and being put to sleep by Cursed Speech) drains the colour from your screen, less than the Unlimited Void, with a pulsing vignette: a throbbing pulse at the temples with brain damage, heavy eyelids when asleep. It follows the *Atmosphere* setting.
+**Brain damage** (and being put to sleep by Cursed Speech) drains the colour from your screen, less than the Unlimited Void, with a pulsing vignette: a throbbing pulse at the temples with brain damage, heavy eyelids when asleep. It follows the *Atmosphere* setting.
 
 In any burnout you can still **finish** something already active (close your domain, detonate a Purple).
 

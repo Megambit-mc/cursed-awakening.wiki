@@ -2,15 +2,19 @@
 
 | Versión | Estado | Fecha |
 |---|---|---|
-| **1.7.1 — The Bestiary Update** | ✅ **Publicada** (la que se descarga) | 15 nov 2026 |
+| **1.8.0 — The Jujutsu High Update** | ✅ **Publicada** (la que se descarga) | 10 dic 2026 |
+| 1.7.1 — The Bestiary Update | Anterior | 15 nov 2026 |
 | 1.7.0 — The Cursed Update | Anterior | 9 nov 2026 |
 | 1.6.0 — The Arsenal Update | Anterior | 6 nov 2026 |
 | 1.5.0 — The Awakening Update | Anterior | 2 nov 2026 |
-| 1.8 — The Jujutsu High Update | 📋 En diseño: la Escuela de Tokio, la historia, misiones y reputación | — |
+| 1.9 — The Exchange Event Update | 🛠️ En desarrollo: Kioto y el Evento de Intercambio, el arco de las Pinturas de la Muerte | — |
 
-**Descarga:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). La página de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) está **en revisión**: hasta que la aprueben dice «Project not found». La lista completa de cambios está en el [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) (en inglés) y lo que falta, en los [hitos](https://github.com/Megambit-mc/cursed-awakening/milestones).
+**Descarga:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). La página de [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) está **en revisión**: hasta que la aprueben dice «Project not found». La lista completa de cambios está en el [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) (desde la 1.8, en inglés y español) y lo que falta, en los [hitos](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
 > **Si jugaste la 1.4 o la 1.5:** el juego se cerraba al entrar a un mundo porque faltaba una librería dentro del mod. Está arreglado desde la 1.6.0.
+
+## 1.8.0 — The Jujutsu High Update (publicada el 10 dic)
+La actualización de la historia: la Escuela de Hechicería de Tokio con sus maestros, un prólogo en orden canon para cada tipo de jugador, el arco del Cine, encargos diarios bajo un Velo, once Expansiones de Dominio con interior propio, la técnica Medusa, el Nuevo Estilo de Sombras, la energía maldita como un aura, más movilidad con el Reforzamiento (dash, doble salto, correr por paredes), un HUD más claro y configurable, shikigamis rehechos y 120 poses del jugador. Los mundos de la 1.7.1 funcionan; las estructuras nuevas solo salen en **chunks nuevos**. Lista completa en el [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md).
 
 ## 1.7.1 — The Bestiary Update (publicada el 15 nov)
 La segunda mitad de la actualización de las maldiciones. Los mundos de la 1.7.0 sirven; las estructuras rehechas solo salen en **chunks nuevos**.

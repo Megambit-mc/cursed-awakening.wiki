@@ -2,15 +2,19 @@
 
 | Version | Status | Date |
 |---|---|---|
-| **1.7.1 — The Bestiary Update** | ✅ **Released** (the one you download) | Nov 15, 2026 |
+| **1.8.0 — The Jujutsu High Update** | ✅ **Released** (the one you download) | Dec 10, 2026 |
+| 1.7.1 — The Bestiary Update | Previous | Nov 15, 2026 |
 | 1.7.0 — The Cursed Update | Previous | Nov 9, 2026 |
 | 1.6.0 — The Arsenal Update | Previous | Nov 6, 2026 |
 | 1.5.0 — The Awakening Update | Previous | Nov 2, 2026 |
-| 1.8 — The Jujutsu High Update | 📋 In design: Tokyo Jujutsu High, the story, missions and reputation | — |
+| 1.9 — The Exchange Event Update | 🛠️ In development: Kyoto and the Goodwill Event, the Death Painting arc | — |
 
 **Download:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cursed-awakening-jjk). The [Modrinth](https://modrinth.com/mod/cursed-awakening-jjk) page is **under review**: until it's approved it says "Project not found". The full list of changes is in the [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md) and what's left, in the [milestones](https://github.com/Megambit-mc/cursed-awakening/milestones).
 
 > **If you played 1.4 or 1.5:** the game crashed when joining a world because a library was missing from the mod. It's fixed since 1.6.0.
+
+## 1.8.0 — The Jujutsu High Update (released Dec 10)
+The story update: Tokyo Jujutsu High with its teachers, a prologue in canon order for every kind of player, the Cinema arc, daily jobs under a Veil, eleven Domain Expansions with their own interior, the Jellyfish technique, the New Shadow Style, cursed energy as an aura, faster movement with Reinforcement (dash, double jump, wall run), a cleaner and fully configurable HUD, remodelled shikigami and 120 player poses. 1.7.1 worlds work; new structures only appear in **new chunks**. Full list in the [CHANGELOG](https://github.com/Megambit-mc/cursed-awakening/blob/main/CHANGELOG.md).
 
 ## 1.7.1 — The Bestiary Update (released Nov 15)
 The second half of the curse update. 1.7.0 worlds work; rebuilt structures only appear in **new chunks**.

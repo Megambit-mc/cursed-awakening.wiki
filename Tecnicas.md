@@ -59,8 +59,8 @@ La técnica de Yuki se rehízo en la 1.7.1:
 - La **Gravedad** pasa a ser parte del **Agujero Negro**, que atrae todo en 40 bloques o más durante 10 s, gira con su disco de acreción y se traga el terreno en ese radio. Su daño crece con tu masa; **con masa 5 mata a todos** (los jefes pierden la mitad de su vida) atravesando el Infinito… **y a ti también**.
 
 ## Poses
-🆕 *1.8:* al usar, cargar o mantener una técnica haces una pose (la ves en tercera persona y también la ven los demás):
-- **Gestos propios:** Santuario corta y tajea con la mano, la Manipulación de Sangre junta las palmas, Boogie Woogie da palmadas (y finge una con la Finta), el Habla Maldita se lleva la mano a la boca, Proporción golpea con su hoja y Kashimo lanza puñetazos cargados.
+Al usar, cargar o mantener una técnica haces una pose (la ves en tercera persona y también la ven los demás):
+- **Gestos propios:** Santuario corta y tajea con la mano, la Manipulación de Sangre junta las palmas, Boogie Woogie da palmadas (y finge una con la Finta), el Discurso Maldito se lleva la mano a la boca, Proporción golpea con su hoja y Kashimo lanza puñetazos cargados.
 - **Sellos de las Diez Sombras:** cada shikigami y cada movimiento de sombra tiene su sombra chinesca (perro, Nue, sapo, serpiente, conejo, elefante, ciervo, buey, tigre, Mahoraga…).
 - **Dominios:** cada Expansión de Dominio hace uno de siete sellos, ajustado a su técnica.
 - Las demás comparten siete poses más fluidas (lanzar, cargar, soltar, mantener, alternar, Técnica Máxima y Dominio). Los **hechiceros NPC y los jefes** con cuerpo humano hacen las mismas poses.
